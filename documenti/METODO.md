@@ -61,6 +61,7 @@ python3 strumenti/mappa.py info index.html
 python3 strumenti/mappa.py aggiorna index.html nuovo.html nuovi/
 python3 strumenti/mappa.py punti nuovo.html dati/punti_blocco1.csv                     # errori 0
 python3 strumenti/mappa.py confronta index.html nuovo.html dati/maschera_italia.geojson # differenze 0
+python3 strumenti/mappa.py anelli nuovo.html                                              # bordi non chiusi 0
 # 3. mettere confine_verificato: true alle schede controllate
 python3 strumenti/schede.py nuovo.html finale.html dati/schede_italia.json 1
 ```
@@ -68,9 +69,10 @@ In `aggiorna`, dentro un file le zone successive sovrascrivono le precedenti. Il
 
 ## 8. Un blocco è chiuso quando
 - `punti`: errori 0
+- `anelli`: bordi non chiusi 0 (altrimenti la pagina disegna linee diagonali)
 - `confronta`: differenze fuori maschera 0
 - nessun buco: in ogni anno del blocco l'Italia di oggi è tutta assegnata
-- la pagina si apre senza errori e la scheda mostra la spunta giusta
+- la pagina vera, guardata in uno screenshot per ogni anno rivisto, non ha linee strane; si apre senza errori e la scheda mostra la spunta giusta
 - FONTI_CONFINI.md aggiornato
 
 Un criterio che fallisce ha **un solo** tentativo di correzione. Poi si scrive il limite e ci si ferma.

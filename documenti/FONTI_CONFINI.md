@@ -6,7 +6,7 @@ Registro unico, a partire dal 30/12/2026. Ogni confine nuovo o corretto deve ave
 | area | blocco | anni | stato |
 |---|---|---|---|
 | Italia | 1 | 1850–2025 | **chiuso il 30/12/2026** (punti 0 errori, fuori maschera 0, nessun buco ≥5 km²); Benevento, Pontecorvo, Tenda e Briga, Moncenisio, Valle Stretta, Chaberton e Fiume in APPROX; limiti noti in «Aperto» |
-| Italia | 2 | 1800–1845 | da fare |
+| Italia | 2 | 1800–1845 | **chiuso il 30/12/2026**: punti 0 errori su 392, fuori maschera 0, bordi non chiusi 0; linee napoleoniche APPROX |
 
 Area di lavoro: Italia di oggi più Savoia, Nizza, Briga, Tenda, Moncenisio, Istria, Fiume e Zara.
 
@@ -48,9 +48,30 @@ Area di lavoro: Italia di oggi più Savoia, Nizza, Briga, Tenda, Moncenisio, Ist
 | WP-PARMA | Wikipedia, Parma and Piacenza | 1800–1802 | estratto | https://en.wikipedia.org/wiki/Duchy_of_Parma_and_Piacenza |
 | WP-BENEVENTO | Wikipedia, Benevento (Napoleonic) | 1806–1815 | estratto | https://en.wikipedia.org/wiki/Principality_of_Benevento_(Napoleonic) |
 | WP-LISTA | Wikipedia, List of historical states of Italy | quadro generale | estratto | https://en.wikipedia.org/wiki/List_of_historical_states_of_Italy |
-| OHM | OpenHistoricalMap | geometrie 1800–1860 e territori ceduti | **no** | https://overpass-turbo.openhistoricalmap.org |
+| OHM | OpenHistoricalMap, API Overpass (CC0): admin_level 2 con end_date 1800–1949, poi geometria completa per id | linee napoleoniche 1800–1810 | sì | https://overpass-api.openhistoricalmap.org/api/interpreter |
 | FN-1812 | Fondation Napoléon, carta dei 134 dipartimenti nel 1812 | dipartimenti 1810 | **no** | https://www.napoleon.org/histoire-des-2-empires/cartes/carte-des-134-departements-francais-en-1812/ |
 | ASIRN | Atlante storico dell'Italia rivoluzionaria e napoleonica, École française de Rome, 2013 | riferimento 1796–1815 | **no** (volume) | — |
+| WP-LIGURE | Wikipedia, Ligurian Republic | 1797–giugno 1805 | sì | https://en.wikipedia.org/wiki/Ligurian_Republic |
+| WP-NIZZA | Wikipedia, County of Nice | annessione 31/1/1793 | sì | https://en.wikipedia.org/wiki/County_of_Nice |
+| WP-MONTBLANC | Wikipedia, Mont-Blanc (department) | annessione della Savoia 27/11/1792 | sì | https://en.wikipedia.org/wiki/Mont-Blanc_(department) |
+| WP-TOSCANA | Wikipedia, Grand Duchy of Tuscany | 1801, 1815, 1847 | sì | https://en.wikipedia.org/wiki/Grand_Duchy_of_Tuscany |
+| TESI-EMPOLI | W. Ruggeri, tesi sulla Mairie di Empoli | ritorno dei francesi in Toscana, ottobre 1800 | estratto | https://www.dellastoriadempoli.it |
+| CRON-ELBA | Cronologia dell'Elba | Portoferraio ancora toscana a fine 1800 | estratto | https://www.centotredicesimo.org/wp-content/uploads/2015/02/cronologia_elba.pdf |
+| UNITS-TRIESTE | Tesi di dottorato, Univ. Trieste (openstarts); destini-imperiali.com; guida degli Archivi di Stato | Trieste francese dal 19/11/1805 al 4/3/1806 | estratto | https://www.openstarts.units.it |
+| UNITS-ISTRIA | G. de Totto (openstarts) | francesi in Istria dal 26/11/1805 | estratto | https://www.openstarts.units.it |
+| RS-FVG | Regione Storia FVG, Ottocento | Gorizia, Trieste 1805–06 | estratto | https://www.regionestoriafvg.eu/tematiche/tema/273/Ottocento |
+| WP-INSORG | it.wikipedia, Insorgenza tirolese | francesi a Trento 22/11/1805, poi bavaresi | estratto | https://it.wikipedia.org/wiki/Insorgenza_tirolese |
+| BCT-TRENTO | Biblioteca comunale di Trento, archivio storico | possesso bavarese, inizio 1806 | estratto | https://archiviostorico.bibcom.trento.it/creators/167 |
+| WP-TIROLO | Wikipedia, County of Tyrol | 1803, 1805–1814 | estratto | https://en.wikipedia.org/wiki/County_of_Tyrol |
+| WP-STIROLO | Wikipedia, History of South Tyrol | trattato di Parigi 28/2/1810 | estratto | https://en.wikipedia.org/wiki/History_of_South_Tyrol |
+| WP-ILLIRIA | Wikipedia, Illyrian Provinces | Schönbrunn 14/10/1809 | sì | https://en.wikipedia.org/wiki/Illyrian_Provinces |
+| WP-TARO | Wikipedia, Taro (department) | Parma annessa nel 1808 | estratto | https://en.wikipedia.org/wiki/Taro_(department) |
+| WP-PARMA-FERD | Wikipedia, Ferdinand I, Duke of Parma | morte del duca 9/10/1802 | estratto | https://en.wikipedia.org/wiki/Ferdinand_I,_Duke_of_Parma |
+| WP-LUCCAREP | Wikipedia, Republic of Lucca | occupazioni 1799–1800 | estratto | https://en.wikipedia.org/wiki/Republic_of_Lucca |
+| WP-PIOMBINO | Wikipedia, Principality of Piombino | 1801, 1805, 1815 | estratto | https://en.wikipedia.org/wiki/Principality_of_Piombino |
+| SAN-MARCHE | Inventari SAN (ASAn 676, ASMc 869) | decreto 20/4/1808: Metauro, Musone, Tronto | estratto | https://inventari-san.cultura.gov.it |
+| GEN-UMBRIA | Genealogy Umbria, Gubbio | Gubbio nel Metauro, non nel Trasimeno | estratto | https://genealogy-umbria.github.io/muni_pages/gubbio.html |
+| WS-MASSA-1806 | fr.wikisource, Statut impérial 30/3/1806 | Massa, Carrara, Garfagnana a Lucca e Piombino | estratto | https://fr.wikisource.org |
 | MAPPA-2025 | contorno già presente nella mappa | coste, San Marino, confini attuali | sì | `index.html` |
 | MORGAN-1945 | Linea Morgan: accordo di Belgrado (9/6/1945), Duino (20/6/1945) | scheda Zona A | estratto | https://en.wikipedia.org/wiki/Morgan_Line ; https://history.state.gov/historicaldocuments/frus1945v04/d1107 |
 | FRUS-AREE | Promemoria francese, 1946: San Bernardo 3 km², Moncenisio 80, Thabor–Chaberton 61, Tenda e Briga 580 | controllo delle superfici | sì | https://history.state.gov/historicaldocuments/frus1946v02/d7 |
@@ -71,6 +92,17 @@ Costruite con `strumenti/costruisci_I1.py`; i file applicati sono in `nuovi/`.
 - **APPROX** piccole toppe lungo il vecchio confine alpino, per non lasciare celle senza Stato o francesi a nord di Briga.
 - Lunigiana: la mappa coincide già con la divisione per comuni del 1844; nessuna modifica. Le frazioni non sono state controllate.
 
+### Geometrie del blocco 2
+Costruite con `strumenti/blocco2.py`; i file applicati sono in `nuovi/1800–1845.geojson`. Il contorno (coste, confini esterni) è quello del 1850 dentro la maschera.
+- Confini rimasti stabili: linee ISTAT/1850 (le linee OHM dello stesso confine differivano di circa 1.000 km² in totale).
+- **APPROX** linee napoleoniche da OHM (`dati/ohm_blocco2.geojson`): Sesia, Po, Adige (1800 e 1805), Piombino, Presidi, Tirolo del Sud 1810, Isonzo 1810.
+- **APPROX** da comuni di oggi (`dati/comuni_blocco2.geojson`): Lucca, Lunigiana, Massa e Carrara, Garfagnana, Guastalla, Legazioni, Marche 1808, Polesine, Benevento, Pontecorvo, Tenda e Briga, Portoferraio e Porto Longone (1800).
+- 1805, Friuli austriaco, Gorizia, Trieste: confine ISTAT (la linea OHM metteva Cervignano dalla parte veneta).
+- Carta FN-1812 e voci dei singoli dipartimenti: **confronto non fatto**.
+
+### Schede del blocco 2
+Ricontrollate (date principali): ligure, francia-1800, toscana-1800, venezia-1805, francia-1805, illirico, baviera-1810, subalpina, cisalpina, parma-1800, lucca-rep, italia-nap-1805, etruria, lucca-piombino, italia-nap-1810, sicilia, napoli-1800, napoli-1810, napoli-1815, massa, lucca-ducato, toscana-1815, duesicilie-1820. Nuove: tirolo-1805, litorale-1805, austria-1805. Le altre hanno il `testo_verificato` di partenza. Le tre nuove hanno ora punti di controllo a Trento, Bolzano e Trieste.
+
 ### Schede del blocco 1: date ricontrollate
 sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, italia-1865, italia-1870, ah-1870, italia-1920, fiume-1920, italia-1925, italia-1945, zonaA-1945, sanmarino, francia-1860. Le altre del blocco (in particolare italia-rep, tltA, tltB) non sono state ricontrollate: il loro `testo_verificato` è quello di partenza.
 
@@ -79,6 +111,9 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 ## 3. Passaggi di stato
 | data | territorio | da → a | fonte | prima mappa |
 |---|---|---|---|---|
+| ottobre 1800 | Toscana, Lucca | occupazione francese | TESI-EMPOLI, WP-LUCCAREP | 1800 |
+| 19–26/11/1805 | Veneto, Trentino, Trieste, Istria | Austria → occupazione francese (e bavarese in Tirolo) | UNITS-TRIESTE, UNITS-ISTRIA, WP-INSORG | 1805 |
+| 14/10/1809 | Gorizia, Trieste, Istria, Fiume | → Province Illiriche | WP-ILLIRIA | 1810 |
 | 7/9/1800 | Novarese, a est della Sesia | Piemonte → Cisalpina | ASNO-SESIA | 1800 |
 | 21/3/1801 | Toscana | granducato → Regno d'Etruria | WP-ETRURIA | 1805 |
 | 11/9/1802 | Piemonte | Rep. Subalpina → Francia | WS-ITA | 1805 |
@@ -132,8 +167,12 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 - 1915: parti di Ampezzo e del Friuli austriaco occupate dall'Italia dal maggio 1915. Ora sono segnate austriache.
 - 1940: piccola zona di Mentone occupata dall'Italia.
 - Repubblica di Cospaia (fino al 1826) e Città del Vaticano: troppo piccole per la griglia.
-- 1805: chi amministrava Trento, Trieste e l'Istria il 31 dicembre.
-- Mappe 1800–1845: fuori dall'Italia l'Europa resta «Not yet researched», quindi Francia e Austria appariranno solo in parte.
+- 31/12/1805 (risolto, regola 2): Veneto di terraferma, Trento, Trieste e Istria erano occupati dai francesi (in Tirolo poi dai bavaresi). Venezia città aveva ancora gli austriaci fino a gennaio 1806 ed è segnata con il resto del Veneto. La contea di Pisino è segnata occupata come il resto del litorale.
+- Punto di controllo «Piombino» spostato a 10,60 E 42,97 N: quello iniziale cadeva in mare (errore di chi ha scritto i punti, non della mappa).
+- 31/12/1800: Mantova fortezza ancora austriaca (ceduta a inizio 1801), segnata Cisalpina; Trento segnata austriaca (francesi dal 7/1/1801).
+- Elba 1805–1810 segnata tutta francese. Feudi estensi di Lunigiana segnati Modena già nel 1815. Casola toscana fino al 1841/1849. Aggiustamenti Parma–Modena del 1847 sull'Enza ignorati.
+- 1815–1845: Francia, Svizzera e Monaco dentro l'area sono senza scheda; lo stesso vale per la Svizzera nel 1800–1810.
+- Mappe 1800–1845: fuori dall'area di lavoro l'Europa resta «Not yet researched», quindi Francia e Austria appariranno solo in parte.
 - Confine italo-francese del 1860–1947: non sono disegnate le zone italiane dell'alta Tinée, Vésubie e Roya (Mollières, Piena, Libri ecc.), circa 300 km² (580 nel promemoria francese contro 270 disegnati).
 - Il confine Italia–Francia della mappa è spostato di 1–5 km verso ovest rispetto a ISTAT e ai comuni, anche negli anni recenti. Corrette solo le zone cedute nel 1947.
 - 1945 e 1950: Gorizia città risulta jugoslava (la linea è circa 1 km a ovest). Era così già nella pagina di partenza. La scheda zonaA-1945 resta senza spunta.
@@ -142,3 +181,6 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 - 1950, Zona B di Trieste: contorno grossolano, con un bordo rettilineo a sud. Spunta verde tolta nel controllo del 30/12/2026.
 - 1945, Zona A: disegnata solo fino a circa 46,0 N. Da confrontare con il tracciato della Linea Morgan lungo l'alto Isonzo.
 - Controllo del 30/12/2026 con ISTAT 1951: lungo il confine francese 376 km² in più e 105 in meno, lungo quello orientale 20 in più e 223 in meno. Differenza media intorno a 1 km.
+- Controllo del blocco 2 (30/12/2026): pezzi sotto gli 8 km² assegnati allo Stato vicino (al massimo 137 km² per anno). Corretti nel 1800–1810 la zona di Bazzano e Valsamoggia (101 km², era pontificia), il confine dell'Ossola e la Capraia (ligure nel 1800). Le correzioni sono in `index.html`, non nei file di `nuovi/`.
+- 1810: 33 km² in Lunigiana (9,78 E 44,25 N) segnati Regno d'Italia dentro l'Impero francese: da verificare.
+- 1800–1810: confronto con la carta dei dipartimenti del 1812 (FN-1812) ancora da fare.

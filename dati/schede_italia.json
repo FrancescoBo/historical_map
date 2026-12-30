@@ -7,7 +7,9 @@
   "French Empire": "France",
   "Illyrian Provinces (French Empire)": "Illyrian Provinces",
   "Habsburg Monarchy": "Austrian Empire",
-  "Kingdom of Naples (Napoleonic)": "Kingdom of Naples"
+  "Kingdom of Naples (Napoleonic)": "Kingdom of Naples",
+  "Tyrol (French and Bavarian occupation)": "Kingdom of Bavaria",
+  "Austrian Littoral (French occupation)": "Austrian Empire"
  },
  "schede": [
   {
@@ -566,7 +568,7 @@
     "ASIRN"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -588,7 +590,7 @@
     "ASIRN"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -606,11 +608,12 @@
    "fonti": [
     "WP-LISTA",
     "OHM",
-    "ASIRN"
+    "ASIRN",
+    "WP-LIGURE"
    ],
-   "testo_verificato": false,
-   "confine_verificato": false,
-   "da_verificare": "date 1797 e giugno 1805"
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
   },
   {
    "id": "francia-1800",
@@ -627,11 +630,13 @@
    "fonti": [
     "WS-ITA",
     "OHM",
-    "ASIRN"
+    "ASIRN",
+    "WP-NIZZA",
+    "WP-MONTBLANC"
    ],
-   "testo_verificato": false,
-   "confine_verificato": false,
-   "da_verificare": "date di annessione 1792/1793; confine del Lemano"
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
   },
   {
    "id": "asburgo-1800",
@@ -651,8 +656,8 @@
     "ASIRN"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
-   "da_verificare": "Trento: principato vescovile fino al 1803; linea di armistizio al 31/12/1800"
+   "confine_verificato": true,
+   "da_verificare": ""
   },
   {
    "id": "parma-1800",
@@ -664,16 +669,17 @@
    "wiki": "Duchy of Parma and Piacenza",
    "periodo": "until 1802",
    "prima": "Before: ruled by the Bourbons of Parma.",
-   "cambio": "Change: Duke Ferdinand kept the throne under French military governors. Future: occupied by France on 9 October 1802.",
+   "cambio": "Change: Duke Ferdinand kept the throne under French military governors. Future: French administrator after his death (9 October 1802), annexation in 1808.",
    "spunta": 2,
    "fonti": [
     "WS-ITA",
     "WP-PARMA",
     "OHM",
-    "ASIRN"
+    "ASIRN",
+    "WP-PARMA-FERD"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -686,16 +692,18 @@
    "wiki": "Grand Duchy of Tuscany",
    "periodo": "until 1801",
    "prima": "Before: ruled by the Habsburg-Lorraine family.",
-   "cambio": "Change: under French occupation since the autumn of 1800. Future: ceded with the Treaty of Lunéville (9 February 1801) and turned into the Kingdom of Etruria.",
+   "cambio": "Change: under French occupation since October 1800. Future: ceded with the Treaty of Lunéville (9 February 1801) and turned into the Kingdom of Etruria.",
    "spunta": 2,
    "fonti": [
     "WS-ITA",
     "OHM",
-    "ASIRN"
+    "ASIRN",
+    "WP-TOSCANA",
+    "TESI-EMPOLI"
    ],
-   "testo_verificato": false,
-   "confine_verificato": false,
-   "da_verificare": "data di inizio dell'occupazione francese del 1800"
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
   },
   {
    "id": "lucca-rep",
@@ -707,15 +715,16 @@
    "wiki": "Republic of Lucca",
    "periodo": "until 1805",
    "prima": "Before: an independent city-republic.",
-   "cambio": "Change: occupied by France since late 1799. Future: Principality of Lucca and Piombino in 1805.",
+   "cambio": "Change: occupied by Austria in 1799 and again by French troops in 1800. Future: Principality of Lucca and Piombino in 1805.",
    "spunta": 2,
    "fonti": [
     "WP-LUCCAPIO",
     "OHM",
-    "ASIRN"
+    "ASIRN",
+    "WP-LUCCAREP"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -728,15 +737,16 @@
    "wiki": "Principality of Piombino",
    "periodo": "1398 – 1805",
    "prima": "Before: a small principality on the Tuscan coast.",
-   "cambio": "Change: still formally independent in 1800. Future: annexed to France in September 1803, then given to Elisa Bonaparte in 1805.",
+   "cambio": "Change: still formally independent in 1800. Future: ceded to France in March 1801, then given to Elisa Bonaparte in 1805.",
    "spunta": 2,
    "fonti": [
     "WS-ITA",
     "OHM",
-    "ASIRN"
+    "ASIRN",
+    "WP-PIOMBINO"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -758,7 +768,7 @@
     "ASIRN"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -780,7 +790,7 @@
     "ASIRN"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -803,7 +813,7 @@
     "WP-2SIC"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -824,7 +834,7 @@
     "WS-ITA"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -845,7 +855,7 @@
     "ASIRN"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -858,17 +868,18 @@
    "wiki": "Kingdom of Italy (Napoleonic)",
    "periodo": "1805 – 1806",
    "prima": "Before: Austrian since 1798.",
-   "cambio": "Change: ceded by Austria with the Treaty of Pressburg (26 December 1805). Future: part of the Kingdom of Italy from 30 March 1806.",
+   "cambio": "Change: occupied by French troops in late 1805 and ceded by Austria on 26 December. Future: part of the Kingdom of Italy from 30 March 1806.",
    "spunta": 2,
    "fonti": [
     "WS-ITA",
     "WP-REGNONAP",
     "OHM",
-    "ASIRN"
+    "ASIRN",
+    "UNITS-ISTRIA"
    ],
-   "testo_verificato": false,
-   "confine_verificato": false,
-   "da_verificare": "chi amministrava al 31/12/1805; stesso criterio per Trento/Tirolo, Trieste e Istria"
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
   },
   {
    "id": "francia-1805",
@@ -886,11 +897,13 @@
     "WS-ITA",
     "WP-SUBALP",
     "OHM",
-    "ASIRN"
+    "ASIRN",
+    "WP-LIGURE",
+    "WP-TARO"
    ],
-   "testo_verificato": false,
-   "confine_verificato": false,
-   "da_verificare": "annessione di Genova (giugno 1805); Parma: annessa solo nel 1808"
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
   },
   {
    "id": "etruria",
@@ -910,7 +923,7 @@
     "ASIRN"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -933,7 +946,7 @@
     "ASIRN"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -956,7 +969,7 @@
     "ASIRN"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -980,7 +993,7 @@
     "ASIRN"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -993,17 +1006,18 @@
    "wiki": "Illyrian Provinces",
    "periodo": "1809 – 1814",
    "prima": "Before: Austrian lands and former Venetian Istria and Dalmatia.",
-   "cambio": "Change: ceded by Austria in October 1809 and ruled by France as a separate territory, with Trieste, Gorizia, Istria and Fiume. Future: back to Austria in 1814.",
+   "cambio": "Change: ceded by Austria on 14 October 1809 and ruled by France as a separate territory, with Trieste, Gorizia, Istria and Fiume. Future: back to Austria in 1814.",
    "spunta": 3,
    "fonti": [
     "FN-1812",
     "WP-REGNONAP",
     "OHM",
-    "ASIRN"
+    "ASIRN",
+    "WP-ILLIRIA"
    ],
-   "testo_verificato": false,
-   "confine_verificato": false,
-   "da_verificare": "trattato di Schönbrunn 14/10/1809; confine sull'Isonzo"
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
   },
   {
    "id": "baviera-1810",
@@ -1020,11 +1034,12 @@
    "fonti": [
     "WP-ALTOADIGE",
     "OHM",
-    "ASIRN"
+    "ASIRN",
+    "WP-STIROLO"
    ],
-   "testo_verificato": false,
-   "confine_verificato": false,
-   "da_verificare": "solo la parte nell'Alto Adige di oggi; date"
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
   },
   {
    "id": "napoli-1810",
@@ -1042,7 +1057,7 @@
     "WP-NAPOLI-NAP"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -1061,7 +1076,7 @@
     "WP-BENEVENTO"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -1089,7 +1104,7 @@
     "MAPPA-2025"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -1115,7 +1130,7 @@
     "IST-1861"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -1141,7 +1156,7 @@
     "IST-1861"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -1168,7 +1183,7 @@
     "OHM"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -1195,7 +1210,7 @@
     "OHM"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -1217,7 +1232,7 @@
     "OHM"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -1244,7 +1259,7 @@
     "OHM"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -1270,7 +1285,7 @@
     "OHM"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -1296,7 +1311,7 @@
     "IST-1861"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -1316,7 +1331,7 @@
     "WP-NAPOLI-NAP"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
    "da_verificare": ""
   },
   {
@@ -1341,7 +1356,69 @@
     "IST-1861"
    ],
    "testo_verificato": true,
-   "confine_verificato": false,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "tirolo-1805",
+   "blocco": 2,
+   "nome": "Tyrol (French and Bavarian occupation)",
+   "anni": [
+    1805
+   ],
+   "wiki": "County of Tyrol",
+   "periodo": "1805 – 1806",
+   "prima": "Before: Austrian county, with Trento and Bressanone since 1803.",
+   "cambio": "Change: French troops entered in November 1805, then Bavarians; ceded to Bavaria on 26 December. Future: Bavarian rule in early 1806.",
+   "spunta": 2,
+   "fonti": [
+    "WP-INSORG",
+    "BCT-TRENTO",
+    "WP-TIROLO"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "litorale-1805",
+   "blocco": 2,
+   "nome": "Austrian Littoral (French occupation)",
+   "anni": [
+    1805
+   ],
+   "wiki": "Austrian Littoral",
+   "periodo": "1805 – 1806",
+   "prima": "Before: Trieste, Gorizia and Istria under Austria.",
+   "cambio": "Change: occupied by French troops from November 1805. Future: Trieste back to Austria in March 1806; former Venetian Istria to the Kingdom of Italy.",
+   "spunta": 2,
+   "fonti": [
+    "UNITS-TRIESTE",
+    "UNITS-ISTRIA",
+    "RS-FVG"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "austria-1805",
+   "blocco": 2,
+   "nome": "Austrian Empire",
+   "anni": [
+    1805
+   ],
+   "wiki": "Austrian Empire",
+   "periodo": "1804 – 1867",
+   "prima": "Before: the Habsburg Monarchy.",
+   "cambio": "Change: proclaimed an empire in August 1804. Within this area it keeps the Tarvisio valley and Carniola. Future: more land lost to France in 1809.",
+   "spunta": 3,
+   "fonti": [
+    "WS-ITA",
+    "WP-ILLIRIA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
    "da_verificare": ""
   }
  ]

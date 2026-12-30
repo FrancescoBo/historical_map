@@ -9,6 +9,7 @@ Uso da riga di comando:
   python3 mappa.py estrai    index.html CARTELLA [anno ...]       -> CARTELLA/<anno>.geojson
   python3 mappa.py aggiorna  index.html nuovo.html CARTELLA_NUOVI -> applica CARTELLA_NUOVI/<anno>.geojson
   python3 mappa.py confronta vecchio.html nuovo.html maschera.geojson -> confini identici fuori maschera, tutti gli anni
+  python3 mappa.py anelli    index.html                           -> bordi non chiusi: deve dare 0 (SEMPRE dopo aggiorna)
   python3 mappa.py punti     index.html punti.csv                 -> punti.csv: anno,lon,lat,atteso,etichetta
 CARTELLA_NUOVI/<anno>.geojson: Feature con properties.NAME, solo le zone da cambiare in quell'anno.
 """
@@ -194,6 +195,62 @@ def confronta(D0, D1, masc):
     for k in a.keys() | b.keys():
         if a.get(k) != b.get(k): r.append((tuple(round(v*D0['g'], 3) for v in k[0]), [y for i, y in enumerate(D0['years']) if k not in a or k not in b or a[k][0][i] != b[k][0][i] or a[k][1][i] != b[k][1][i]][:3], 'solo vecchio' if k not in b else 'solo nuovo' if k not in a else 'nomi diversi'))
     return sorted(r, key=str), len(a)
+def anelli(D):
+    """nodi in cui i bordi di uno Stato non si chiudono: deve essere sempre 0, altrimenti la pagina disegna linee diagonali"""
+    r = []
+    for iy, y in enumerate(D['years']):
+        row = D['table'][iy]; bal = defaultdict(int)
+        for a, l, q in zip(D['arcs'], D['L'], D['R']):
+            u = row[l] if l >= 0 else -1; v = row[q] if q >= 0 else -1
+            if u == v: continue
+            s = (a[0], a[1]); e = (a[0]+sum(a[2::2]), a[1]+sum(a[3::2]))
+            if s == e: continue
+            if u >= 0: bal[u, s] += 1; bal[u, e] -= 1
+            if v >= 0: bal[v, e] += 1; bal[v, s] -= 1
+        r += [(y, D['props'][k[0]]['NAME'], round(k[1][0]*D['g'], 3), round(k[1][1]*D['g'], 3)) for k, n in bal.items() if n]
+    return r
+def frammenti(D, masc, anni, soglia, escludi):
+    """pezzi sotto la soglia (km2) attaccati a un altro Stato: passano al vicino con il bordo piu' lungo. Cambia solo la tabella, mai le linee"""
+    g = D['g']; P = [p['NAME'] for p in D['props']]; W = []; shapely.prepare(masc); fatto = {}
+    for a, l, r in zip(D['arcs'], D['L'], D['R']):
+        if l == r: continue
+        o = punti(a); xs = [p[0]*g for p in o]; ys = [p[1]*g for p in o]; R = 6371.0088
+        A = sum(np.radians(xs[i+1]-xs[i])*(np.sin(np.radians(ys[i+1]))+np.sin(np.radians(ys[i])))/2 for i in range(len(o)-1))*R*R
+        W.append((l, r, sum(((xs[i+1]-xs[i])**2+(ys[i+1]-ys[i])**2)**.5 for i in range(len(o)-1)), -A, xs, ys))
+    ar = defaultdict(float)
+    for l, r, _, A, _, _ in W:
+        if l >= 0: ar[l] += A
+        if r >= 0: ar[r] -= A
+    fuori = set()
+    for l, r, _, _, xs, ys in W:
+        if min(xs) < masc.bounds[0] or max(xs) > masc.bounds[2] or min(ys) < masc.bounds[1] or max(ys) > masc.bounds[3] or not shapely.contains_xy(masc, xs, ys).all(): fuori |= {l, r}
+    for y in anni:
+        row = D['table'][D['years'].index(y)]
+        for _ in range(4):
+            pa = list(range(len(row)))
+            def f(c):
+                while pa[c] != c: pa[c] = pa[pa[c]]; c = pa[c]
+                return c
+            for l, r, *_x in W:
+                if l >= 0 and r >= 0 and row[l] == row[r]: pa[f(l)] = f(r)
+            S = defaultdict(float); F = set(); V = defaultdict(lambda: defaultdict(float))
+            for c in ar: S[f(c)] += ar[c]
+            for c in fuori:
+                if c >= 0: F.add(f(c))
+            for l, r, n, *_x in W:
+                if l >= 0 and r >= 0 and row[l] != row[r]:
+                    V[f(l)][row[r]] += n; V[f(r)][row[l]] += n
+            C = {}
+            for k, a in S.items():
+                if a >= soglia or k in F or row[k] < 0 or P[row[k]] in escludi: continue
+                v = {n: x for n, x in V[k].items() if n >= 0 and P[n] not in escludi and not P[n].startswith('Not yet')}
+                if v: C[k] = max(v, key=v.get)
+            if not C: break
+            fatto[y] = [fatto.get(y, [0, 0])[0]+len(C), round(fatto.get(y, [0, 0])[1]+sum(S[k] for k in C), 1)]
+            R_ = [f(c) for c in range(len(row))]
+            for c in range(len(row)):
+                if R_[c] in C: row[c] = C[R_[c]]
+    return fatto
 if __name__ == '__main__':
     cmd, a = (sys.argv[1], sys.argv[2:]) if len(sys.argv) > 1 else ('', [])
     if cmd == 'info':
@@ -212,6 +269,10 @@ if __name__ == '__main__':
         r, n = confronta(D0, D1, unary_union([shape(f.get('geometry', f)) for f in fs]))
         for x in r[:20]: print(*x)
         print('segmenti confrontati', n, '- differenze fuori maschera:', len(r)); sys.exit(1 if r else 0)
+    elif cmd == 'anelli':
+        _, D = leggi(a[0]); r = anelli(D)
+        for x in r[:10]: print(*x)
+        print('bordi non chiusi:', len(r)); sys.exit(1 if r else 0)
     elif cmd == 'punti':
         import csv; _, D = leggi(a[0]); C = celle(D); ids = list(C); T = STRtree([C[c] for c in ids]); err = tot = 0
         from shapely.geometry import Point

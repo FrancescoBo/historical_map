@@ -1,390 +1,393 @@
 anno,lon,lat,atteso,etichetta
-1800,5.92,45.57,French Republic,Chambery
-1800,7.25,43.73,French Republic,Nizza
-1800,7.69,45.07,Subalpine Republic,Torino
-1800,8.62,45.45,Cisalpine Republic,Novara
-1800,8.95,44.43,Ligurian Republic,Genova
-1800,9.12,39.25,Kingdom of Sardinia,Cagliari
-1800,9.19,45.46,Cisalpine Republic,Milano
+1800,13.48,43.58,Papal States,Ancona
+1800,14.78,41.13,Papal States,Benevento
 1800,9.67,45.7,Cisalpine Republic,Bergamo
-1800,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
-1800,10.14,44.04,Cisalpine Republic,Massa
-1800,10.33,44.8,Duchy of Parma and Piacenza,Parma
-1800,10.5,43.85,Republic of Lucca,Lucca
-1800,10.55,42.94,Principality of Piombino,Piombino
-1800,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
-1800,10.93,44.65,Cisalpine Republic,Modena
-1800,11.12,46.07,Habsburg Monarchy,Trento
-1800,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1800,11.34,44.49,Cisalpine Republic,Bologna
 1800,11.35,46.5,Habsburg Monarchy,Bolzano
 1800,11.65,46.71,Habsburg Monarchy,Bressanone
-1800,12.24,45.5,Habsburg Monarchy,Venezia-Mestre
-1800,12.39,43.11,Papal States,Perugia
-1800,12.45,43.94,San Marino,San Marino
-1800,12.49,41.9,Papal States,Roma
-1800,12.86,42.4,Papal States,Rieti
+1800,9.12,39.25,Kingdom of Sardinia,Cagliari
+1800,5.92,45.57,French Republic,Chambery
 1800,12.95,42.385,Kingdom of Naples,Cittaducale
-1800,13.23,46.06,Habsburg Monarchy,Udine
-1800,13.34,38.1,Kingdom of Sicily,Palermo
-1800,13.48,43.58,Papal States,Ancona
-1800,13.62,41.28,Kingdom of Naples,Gaeta-Formia
-1800,13.63,45.94,Habsburg Monarchy,Gorizia
-1800,13.667,41.457,Papal States,Pontecorvo
-1800,13.79,45.69,Habsburg Monarchy,Trieste-Opicina
-1800,13.87,44.9,Habsburg Monarchy,Pola
-1800,14.27,40.87,Kingdom of Naples,Napoli
+1800,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1800,14.44,45.35,Habsburg Monarchy,Fiume
-1800,14.78,41.13,Papal States,Benevento
+1800,13.62,41.28,Kingdom of Naples,Gaeta-Formia
+1800,8.95,44.43,Ligurian Republic,Genova
+1800,13.63,45.94,Habsburg Monarchy,Gorizia
+1800,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
+1800,10.5,43.85,Republic of Lucca,Lucca
+1800,10.14,44.04,Cisalpine Republic,Massa
+1800,9.19,45.46,Cisalpine Republic,Milano
+1800,10.93,44.65,Cisalpine Republic,Modena
+1800,14.27,40.87,Kingdom of Naples,Napoli
+1800,7.25,43.73,French Republic,Nizza
+1800,8.62,45.45,Cisalpine Republic,Novara
+1800,13.34,38.1,Kingdom of Sicily,Palermo
+1800,10.33,44.8,Duchy of Parma and Piacenza,Parma
+1800,12.39,43.11,Papal States,Perugia
+1800,10.60,42.97,Principality of Piombino,Piombino
+1800,13.87,44.9,Habsburg Monarchy,Pola
+1800,13.667,41.457,Papal States,Pontecorvo
+1800,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
+1800,12.86,42.4,Papal States,Rieti
+1800,12.49,41.9,Papal States,Roma
+1800,12.45,43.94,San Marino,San Marino
+1800,7.69,45.07,Subalpine Republic,Torino
+1800,11.12,46.07,Habsburg Monarchy,Trento
+1800,13.79,45.69,Habsburg Monarchy,Trieste-Opicina
+1800,13.23,46.06,Habsburg Monarchy,Udine
+1800,12.24,45.5,Habsburg Monarchy,Venezia-Mestre
 1800,15.25,44.11,Habsburg Monarchy,Zara
-1805,5.92,45.57,French Empire,Chambery
-1805,7.25,43.73,French Empire,Nizza
-1805,7.69,45.07,French Empire,Torino
-1805,8.62,45.45,Kingdom of Italy (Napoleonic),Novara
-1805,8.95,44.43,French Empire,Genova
-1805,9.12,39.25,Kingdom of Sardinia,Cagliari
-1805,9.19,45.46,Kingdom of Italy (Napoleonic),Milano
-1805,9.67,45.7,Kingdom of Italy (Napoleonic),Bergamo
-1805,9.88,44.38,Kingdom of Etruria,Pontremoli
-1805,10.14,44.04,Kingdom of Italy (Napoleonic),Massa
-1805,10.25,42.78,French Empire,Elba
-1805,10.33,44.8,French Empire,Parma
-1805,10.5,43.85,Principality of Lucca and Piombino,Lucca
-1805,10.55,42.94,Principality of Lucca and Piombino,Piombino
-1805,10.79,45.16,Kingdom of Italy (Napoleonic),Mantova
-1805,10.93,44.65,Kingdom of Italy (Napoleonic),Modena
-1805,11.25,43.77,Kingdom of Etruria,Firenze
-1805,11.34,44.49,Kingdom of Italy (Napoleonic),Bologna
-1805,12.24,45.5,Venetia (French occupation),Venezia-Mestre
-1805,12.39,43.11,Papal States,Perugia
-1805,12.45,43.94,San Marino,San Marino
-1805,12.49,41.9,Papal States,Roma
-1805,12.86,42.4,Papal States,Rieti
-1805,12.95,42.385,Kingdom of Naples,Cittaducale
-1805,13.23,46.06,Venetia (French occupation),Udine
-1805,13.34,38.1,Kingdom of Sicily,Palermo
 1805,13.48,43.58,Papal States,Ancona
-1805,13.62,41.28,Kingdom of Naples,Gaeta-Formia
-1805,13.667,41.457,Papal States,Pontecorvo
-1805,14.27,40.87,Kingdom of Naples,Napoli
-1805,14.44,45.35,Austrian Empire,Fiume
 1805,14.78,41.13,Papal States,Benevento
-1810,5.92,45.57,French Empire,Chambery
-1810,7.25,43.73,French Empire,Nizza
-1810,7.69,45.07,French Empire,Torino
-1810,8.62,45.45,Kingdom of Italy (Napoleonic),Novara
-1810,8.95,44.43,French Empire,Genova
-1810,9.12,39.25,Kingdom of Sardinia,Cagliari
-1810,9.19,45.46,Kingdom of Italy (Napoleonic),Milano
+1805,9.67,45.7,Kingdom of Italy (Napoleonic),Bergamo
+1805,11.34,44.49,Kingdom of Italy (Napoleonic),Bologna
+1805,11.35,46.5,Tyrol (French and Bavarian occupation),Bolzano
+1805,9.12,39.25,Kingdom of Sardinia,Cagliari
+1805,5.92,45.57,French Empire,Chambery
+1805,12.95,42.385,Kingdom of Naples,Cittaducale
+1805,10.25,42.78,French Empire,Elba
+1805,11.25,43.77,Kingdom of Etruria,Firenze
+1805,14.44,45.35,Austrian Empire,Fiume
+1805,13.62,41.28,Kingdom of Naples,Gaeta-Formia
+1805,8.95,44.43,French Empire,Genova
+1805,10.5,43.85,Principality of Lucca and Piombino,Lucca
+1805,10.79,45.16,Kingdom of Italy (Napoleonic),Mantova
+1805,10.14,44.04,Kingdom of Italy (Napoleonic),Massa
+1805,9.19,45.46,Kingdom of Italy (Napoleonic),Milano
+1805,10.93,44.65,Kingdom of Italy (Napoleonic),Modena
+1805,14.27,40.87,Kingdom of Naples,Napoli
+1805,7.25,43.73,French Empire,Nizza
+1805,8.62,45.45,Kingdom of Italy (Napoleonic),Novara
+1805,13.34,38.1,Kingdom of Sicily,Palermo
+1805,10.33,44.8,French Empire,Parma
+1805,12.39,43.11,Papal States,Perugia
+1805,10.60,42.97,Principality of Lucca and Piombino,Piombino
+1805,13.667,41.457,Papal States,Pontecorvo
+1805,9.88,44.38,Kingdom of Etruria,Pontremoli
+1805,12.86,42.4,Papal States,Rieti
+1805,12.49,41.9,Papal States,Roma
+1805,12.45,43.94,San Marino,San Marino
+1805,7.69,45.07,French Empire,Torino
+1805,11.12,46.07,Tyrol (French and Bavarian occupation),Trento
+1805,13.79,45.69,Austrian Littoral (French occupation),Trieste-Opicina
+1805,13.23,46.06,Venetia (French occupation),Udine
+1805,12.24,45.5,Venetia (French occupation),Venezia-Mestre
+1810,13.48,43.58,Kingdom of Italy (Napoleonic),Ancona
+1810,14.78,41.13,Principality of Benevento (Napoleonic),Benevento
 1810,9.67,45.7,Kingdom of Italy (Napoleonic),Bergamo
-1810,9.88,44.38,French Empire,Pontremoli
-1810,10.14,44.04,Principality of Lucca and Piombino,Massa
-1810,10.25,42.78,French Empire,Elba
-1810,10.33,44.8,French Empire,Parma
-1810,10.5,43.85,Principality of Lucca and Piombino,Lucca
-1810,10.55,42.94,Principality of Lucca and Piombino,Piombino
-1810,10.65,44.92,Kingdom of Italy (Napoleonic),Guastalla
-1810,10.79,45.16,Kingdom of Italy (Napoleonic),Mantova
-1810,10.93,44.65,Kingdom of Italy (Napoleonic),Modena
-1810,11.12,46.07,Kingdom of Italy (Napoleonic),Trento
-1810,11.25,43.77,French Empire,Firenze
 1810,11.34,44.49,Kingdom of Italy (Napoleonic),Bologna
 1810,11.35,46.5,Kingdom of Italy (Napoleonic),Bolzano
 1810,11.65,46.71,Kingdom of Bavaria,Bressanone
-1810,12.24,45.5,Kingdom of Italy (Napoleonic),Venezia-Mestre
-1810,12.39,43.11,French Empire,Perugia
-1810,12.45,43.94,San Marino,San Marino
-1810,12.49,41.9,French Empire,Roma
-1810,12.86,42.4,French Empire,Rieti
+1810,9.12,39.25,Kingdom of Sardinia,Cagliari
+1810,5.92,45.57,French Empire,Chambery
 1810,12.95,42.385,Kingdom of Naples (Napoleonic),Cittaducale
-1810,13.23,46.06,Kingdom of Italy (Napoleonic),Udine
-1810,13.34,38.1,Kingdom of Sicily,Palermo
-1810,13.48,43.58,Kingdom of Italy (Napoleonic),Ancona
-1810,13.62,41.28,Kingdom of Naples (Napoleonic),Gaeta-Formia
-1810,13.63,45.94,Illyrian Provinces (French Empire),Gorizia
-1810,13.667,41.457,French Empire,Pontecorvo
-1810,13.79,45.69,Illyrian Provinces (French Empire),Trieste-Opicina
-1810,13.87,44.9,Illyrian Provinces (French Empire),Pola
-1810,14.27,40.87,Kingdom of Naples (Napoleonic),Napoli
+1810,10.25,42.78,French Empire,Elba
+1810,11.25,43.77,French Empire,Firenze
 1810,14.44,45.35,Illyrian Provinces (French Empire),Fiume
-1810,14.78,41.13,Principality of Benevento (Napoleonic),Benevento
+1810,13.62,41.28,Kingdom of Naples (Napoleonic),Gaeta-Formia
+1810,8.95,44.43,French Empire,Genova
+1810,13.63,45.94,Illyrian Provinces (French Empire),Gorizia
+1810,10.65,44.92,Kingdom of Italy (Napoleonic),Guastalla
+1810,10.5,43.85,Principality of Lucca and Piombino,Lucca
+1810,10.79,45.16,Kingdom of Italy (Napoleonic),Mantova
+1810,10.14,44.04,Principality of Lucca and Piombino,Massa
+1810,9.19,45.46,Kingdom of Italy (Napoleonic),Milano
+1810,10.93,44.65,Kingdom of Italy (Napoleonic),Modena
+1810,14.27,40.87,Kingdom of Naples (Napoleonic),Napoli
+1810,7.25,43.73,French Empire,Nizza
+1810,8.62,45.45,Kingdom of Italy (Napoleonic),Novara
+1810,13.34,38.1,Kingdom of Sicily,Palermo
+1810,10.33,44.8,French Empire,Parma
+1810,12.39,43.11,French Empire,Perugia
+1810,10.60,42.97,Principality of Lucca and Piombino,Piombino
+1810,13.87,44.9,Illyrian Provinces (French Empire),Pola
+1810,13.667,41.457,French Empire,Pontecorvo
+1810,9.88,44.38,French Empire,Pontremoli
+1810,12.86,42.4,French Empire,Rieti
+1810,12.49,41.9,French Empire,Roma
+1810,12.45,43.94,San Marino,San Marino
+1810,7.69,45.07,French Empire,Torino
+1810,11.12,46.07,Kingdom of Italy (Napoleonic),Trento
+1810,13.79,45.69,Illyrian Provinces (French Empire),Trieste-Opicina
+1810,13.23,46.06,Kingdom of Italy (Napoleonic),Udine
+1810,12.24,45.5,Kingdom of Italy (Napoleonic),Venezia-Mestre
 1810,15.25,44.11,Illyrian Provinces (French Empire),Zara
-1815,5.92,45.57,Kingdom of Sardinia,Chambery
-1815,7.25,43.73,Kingdom of Sardinia,Nizza
-1815,7.69,45.07,Kingdom of Sardinia,Torino
-1815,8.62,45.45,Kingdom of Sardinia,Novara
-1815,8.95,44.43,Kingdom of Sardinia,Genova
-1815,9.12,39.25,Kingdom of Sardinia,Cagliari
-1815,9.19,45.46,Austrian Empire,Milano
+1815,13.48,43.58,Papal States,Ancona
+1815,14.78,41.13,Papal States,Benevento
 1815,9.67,45.7,Austrian Empire,Bergamo
-1815,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
-1815,10.14,44.04,Duchy of Massa and Carrara,Massa
-1815,10.25,42.78,Grand Duchy of Tuscany,Elba
-1815,10.33,44.8,Duchy of Parma and Piacenza,Parma
-1815,10.5,43.85,Duchy of Lucca,Lucca
-1815,10.55,42.94,Grand Duchy of Tuscany,Piombino
-1815,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
-1815,10.79,45.16,Austrian Empire,Mantova
-1815,10.93,44.65,Duchy of Modena and Reggio,Modena
-1815,11.12,46.07,Austrian Empire,Trento
-1815,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1815,11.34,44.49,Papal States,Bologna
 1815,11.35,46.5,Austrian Empire,Bolzano
 1815,11.65,46.71,Austrian Empire,Bressanone
-1815,12.24,45.5,Austrian Empire,Venezia-Mestre
-1815,12.39,43.11,Papal States,Perugia
-1815,12.45,43.94,San Marino,San Marino
-1815,12.49,41.9,Papal States,Roma
-1815,12.86,42.4,Papal States,Rieti
+1815,9.12,39.25,Kingdom of Sardinia,Cagliari
+1815,5.92,45.57,Kingdom of Sardinia,Chambery
 1815,12.95,42.385,Kingdom of Naples,Cittaducale
-1815,13.23,46.06,Austrian Empire,Udine
-1815,13.34,38.1,Kingdom of Sicily,Palermo
-1815,13.48,43.58,Papal States,Ancona
-1815,13.62,41.28,Kingdom of Naples,Gaeta-Formia
-1815,13.63,45.94,Austrian Empire,Gorizia
-1815,13.667,41.457,Papal States,Pontecorvo
-1815,13.79,45.69,Austrian Empire,Trieste-Opicina
-1815,13.87,44.9,Austrian Empire,Pola
-1815,14.27,40.87,Kingdom of Naples,Napoli
+1815,10.25,42.78,Grand Duchy of Tuscany,Elba
+1815,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1815,14.44,45.35,Austrian Empire,Fiume
-1815,14.78,41.13,Papal States,Benevento
+1815,13.62,41.28,Kingdom of Naples,Gaeta-Formia
+1815,8.95,44.43,Kingdom of Sardinia,Genova
+1815,13.63,45.94,Austrian Empire,Gorizia
+1815,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
+1815,10.5,43.85,Duchy of Lucca,Lucca
+1815,10.79,45.16,Austrian Empire,Mantova
+1815,10.14,44.04,Duchy of Massa and Carrara,Massa
+1815,9.19,45.46,Austrian Empire,Milano
+1815,10.93,44.65,Duchy of Modena and Reggio,Modena
+1815,14.27,40.87,Kingdom of Naples,Napoli
+1815,7.25,43.73,Kingdom of Sardinia,Nizza
+1815,8.62,45.45,Kingdom of Sardinia,Novara
+1815,13.34,38.1,Kingdom of Sicily,Palermo
+1815,10.33,44.8,Duchy of Parma and Piacenza,Parma
+1815,12.39,43.11,Papal States,Perugia
+1815,10.60,42.97,Grand Duchy of Tuscany,Piombino
+1815,13.87,44.9,Austrian Empire,Pola
+1815,13.667,41.457,Papal States,Pontecorvo
+1815,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
+1815,12.86,42.4,Papal States,Rieti
+1815,12.49,41.9,Papal States,Roma
+1815,12.45,43.94,San Marino,San Marino
+1815,7.69,45.07,Kingdom of Sardinia,Torino
+1815,11.12,46.07,Austrian Empire,Trento
+1815,13.79,45.69,Austrian Empire,Trieste-Opicina
+1815,13.23,46.06,Austrian Empire,Udine
+1815,12.24,45.5,Austrian Empire,Venezia-Mestre
 1815,15.25,44.11,Austrian Empire,Zara
-1820,5.92,45.57,Kingdom of Sardinia,Chambery
-1820,7.25,43.73,Kingdom of Sardinia,Nizza
-1820,7.69,45.07,Kingdom of Sardinia,Torino
-1820,8.62,45.45,Kingdom of Sardinia,Novara
-1820,8.95,44.43,Kingdom of Sardinia,Genova
-1820,9.12,39.25,Kingdom of Sardinia,Cagliari
-1820,9.19,45.46,Austrian Empire,Milano
+1820,13.48,43.58,Papal States,Ancona
 1820,9.67,45.7,Austrian Empire,Bergamo
-1820,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
-1820,10.14,44.04,Duchy of Massa and Carrara,Massa
-1820,10.25,42.78,Grand Duchy of Tuscany,Elba
-1820,10.33,44.8,Duchy of Parma and Piacenza,Parma
-1820,10.5,43.85,Duchy of Lucca,Lucca
-1820,10.55,42.94,Grand Duchy of Tuscany,Piombino
-1820,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
-1820,10.79,45.16,Austrian Empire,Mantova
-1820,10.93,44.65,Duchy of Modena and Reggio,Modena
-1820,11.12,46.07,Austrian Empire,Trento
-1820,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1820,11.34,44.49,Papal States,Bologna
 1820,11.35,46.5,Austrian Empire,Bolzano
 1820,11.65,46.71,Austrian Empire,Bressanone
-1820,12.24,45.5,Austrian Empire,Venezia-Mestre
-1820,12.39,43.11,Papal States,Perugia
-1820,12.45,43.94,San Marino,San Marino
-1820,12.49,41.9,Papal States,Roma
-1820,12.86,42.4,Papal States,Rieti
+1820,9.12,39.25,Kingdom of Sardinia,Cagliari
+1820,5.92,45.57,Kingdom of Sardinia,Chambery
 1820,12.95,42.385,Kingdom of the Two Sicilies,Cittaducale
-1820,13.23,46.06,Austrian Empire,Udine
-1820,13.34,38.1,Kingdom of the Two Sicilies,Palermo
-1820,13.48,43.58,Papal States,Ancona
-1820,13.62,41.28,Kingdom of the Two Sicilies,Gaeta-Formia
-1820,13.63,45.94,Austrian Empire,Gorizia
-1820,13.667,41.457,Papal States,Pontecorvo
-1820,13.79,45.69,Austrian Empire,Trieste-Opicina
-1820,13.87,44.9,Austrian Empire,Pola
-1820,14.27,40.87,Kingdom of the Two Sicilies,Napoli
+1820,10.25,42.78,Grand Duchy of Tuscany,Elba
+1820,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1820,14.44,45.35,Austrian Empire,Fiume
+1820,13.62,41.28,Kingdom of the Two Sicilies,Gaeta-Formia
+1820,8.95,44.43,Kingdom of Sardinia,Genova
+1820,13.63,45.94,Austrian Empire,Gorizia
+1820,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
+1820,10.5,43.85,Duchy of Lucca,Lucca
+1820,10.79,45.16,Austrian Empire,Mantova
+1820,10.14,44.04,Duchy of Massa and Carrara,Massa
+1820,9.19,45.46,Austrian Empire,Milano
+1820,10.93,44.65,Duchy of Modena and Reggio,Modena
+1820,14.27,40.87,Kingdom of the Two Sicilies,Napoli
+1820,7.25,43.73,Kingdom of Sardinia,Nizza
+1820,8.62,45.45,Kingdom of Sardinia,Novara
+1820,13.34,38.1,Kingdom of the Two Sicilies,Palermo
+1820,10.33,44.8,Duchy of Parma and Piacenza,Parma
+1820,12.39,43.11,Papal States,Perugia
+1820,10.60,42.97,Grand Duchy of Tuscany,Piombino
+1820,13.87,44.9,Austrian Empire,Pola
+1820,13.667,41.457,Papal States,Pontecorvo
+1820,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
+1820,12.86,42.4,Papal States,Rieti
+1820,12.49,41.9,Papal States,Roma
+1820,12.45,43.94,San Marino,San Marino
+1820,7.69,45.07,Kingdom of Sardinia,Torino
+1820,11.12,46.07,Austrian Empire,Trento
+1820,13.79,45.69,Austrian Empire,Trieste-Opicina
+1820,13.23,46.06,Austrian Empire,Udine
+1820,12.24,45.5,Austrian Empire,Venezia-Mestre
 1820,15.25,44.11,Austrian Empire,Zara
-1825,5.92,45.57,Kingdom of Sardinia,Chambery
-1825,7.25,43.73,Kingdom of Sardinia,Nizza
-1825,7.69,45.07,Kingdom of Sardinia,Torino
-1825,8.62,45.45,Kingdom of Sardinia,Novara
-1825,8.95,44.43,Kingdom of Sardinia,Genova
-1825,9.12,39.25,Kingdom of Sardinia,Cagliari
-1825,9.19,45.46,Austrian Empire,Milano
+1825,13.48,43.58,Papal States,Ancona
+1825,14.78,41.13,Papal States,Benevento
 1825,9.67,45.7,Austrian Empire,Bergamo
-1825,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
-1825,10.14,44.04,Duchy of Massa and Carrara,Massa
-1825,10.25,42.78,Grand Duchy of Tuscany,Elba
-1825,10.33,44.8,Duchy of Parma and Piacenza,Parma
-1825,10.5,43.85,Duchy of Lucca,Lucca
-1825,10.55,42.94,Grand Duchy of Tuscany,Piombino
-1825,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
-1825,10.79,45.16,Austrian Empire,Mantova
-1825,10.93,44.65,Duchy of Modena and Reggio,Modena
-1825,11.12,46.07,Austrian Empire,Trento
-1825,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1825,11.34,44.49,Papal States,Bologna
 1825,11.35,46.5,Austrian Empire,Bolzano
 1825,11.65,46.71,Austrian Empire,Bressanone
-1825,12.24,45.5,Austrian Empire,Venezia-Mestre
-1825,12.39,43.11,Papal States,Perugia
-1825,12.45,43.94,San Marino,San Marino
-1825,12.49,41.9,Papal States,Roma
-1825,12.86,42.4,Papal States,Rieti
+1825,9.12,39.25,Kingdom of Sardinia,Cagliari
+1825,5.92,45.57,Kingdom of Sardinia,Chambery
 1825,12.95,42.385,Kingdom of the Two Sicilies,Cittaducale
-1825,13.23,46.06,Austrian Empire,Udine
-1825,13.34,38.1,Kingdom of the Two Sicilies,Palermo
-1825,13.48,43.58,Papal States,Ancona
-1825,13.62,41.28,Kingdom of the Two Sicilies,Gaeta-Formia
-1825,13.63,45.94,Austrian Empire,Gorizia
-1825,13.667,41.457,Papal States,Pontecorvo
-1825,13.79,45.69,Austrian Empire,Trieste-Opicina
-1825,13.87,44.9,Austrian Empire,Pola
-1825,14.27,40.87,Kingdom of the Two Sicilies,Napoli
+1825,10.25,42.78,Grand Duchy of Tuscany,Elba
+1825,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1825,14.44,45.35,Austrian Empire,Fiume
-1825,14.78,41.13,Papal States,Benevento
+1825,13.62,41.28,Kingdom of the Two Sicilies,Gaeta-Formia
+1825,8.95,44.43,Kingdom of Sardinia,Genova
+1825,13.63,45.94,Austrian Empire,Gorizia
+1825,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
+1825,10.5,43.85,Duchy of Lucca,Lucca
+1825,10.79,45.16,Austrian Empire,Mantova
+1825,10.14,44.04,Duchy of Massa and Carrara,Massa
+1825,9.19,45.46,Austrian Empire,Milano
+1825,10.93,44.65,Duchy of Modena and Reggio,Modena
+1825,14.27,40.87,Kingdom of the Two Sicilies,Napoli
+1825,7.25,43.73,Kingdom of Sardinia,Nizza
+1825,8.62,45.45,Kingdom of Sardinia,Novara
+1825,13.34,38.1,Kingdom of the Two Sicilies,Palermo
+1825,10.33,44.8,Duchy of Parma and Piacenza,Parma
+1825,12.39,43.11,Papal States,Perugia
+1825,10.60,42.97,Grand Duchy of Tuscany,Piombino
+1825,13.87,44.9,Austrian Empire,Pola
+1825,13.667,41.457,Papal States,Pontecorvo
+1825,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
+1825,12.86,42.4,Papal States,Rieti
+1825,12.49,41.9,Papal States,Roma
+1825,12.45,43.94,San Marino,San Marino
+1825,7.69,45.07,Kingdom of Sardinia,Torino
+1825,11.12,46.07,Austrian Empire,Trento
+1825,13.79,45.69,Austrian Empire,Trieste-Opicina
+1825,13.23,46.06,Austrian Empire,Udine
+1825,12.24,45.5,Austrian Empire,Venezia-Mestre
 1825,15.25,44.11,Austrian Empire,Zara
-1830,5.92,45.57,Kingdom of Sardinia,Chambery
-1830,7.25,43.73,Kingdom of Sardinia,Nizza
-1830,7.69,45.07,Kingdom of Sardinia,Torino
-1830,8.62,45.45,Kingdom of Sardinia,Novara
-1830,8.95,44.43,Kingdom of Sardinia,Genova
-1830,9.12,39.25,Kingdom of Sardinia,Cagliari
-1830,9.19,45.46,Austrian Empire,Milano
+1830,13.48,43.58,Papal States,Ancona
+1830,14.78,41.13,Papal States,Benevento
 1830,9.67,45.7,Austrian Empire,Bergamo
-1830,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
-1830,10.14,44.04,Duchy of Modena and Reggio,Massa
-1830,10.25,42.78,Grand Duchy of Tuscany,Elba
-1830,10.33,44.8,Duchy of Parma and Piacenza,Parma
-1830,10.5,43.85,Duchy of Lucca,Lucca
-1830,10.55,42.94,Grand Duchy of Tuscany,Piombino
-1830,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
-1830,10.79,45.16,Austrian Empire,Mantova
-1830,10.93,44.65,Duchy of Modena and Reggio,Modena
-1830,11.12,46.07,Austrian Empire,Trento
-1830,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1830,11.34,44.49,Papal States,Bologna
 1830,11.35,46.5,Austrian Empire,Bolzano
 1830,11.65,46.71,Austrian Empire,Bressanone
-1830,12.24,45.5,Austrian Empire,Venezia-Mestre
-1830,12.39,43.11,Papal States,Perugia
-1830,12.45,43.94,San Marino,San Marino
-1830,12.49,41.9,Papal States,Roma
-1830,12.86,42.4,Papal States,Rieti
+1830,9.12,39.25,Kingdom of Sardinia,Cagliari
+1830,5.92,45.57,Kingdom of Sardinia,Chambery
 1830,12.95,42.385,Kingdom of the Two Sicilies,Cittaducale
-1830,13.23,46.06,Austrian Empire,Udine
-1830,13.34,38.1,Kingdom of the Two Sicilies,Palermo
-1830,13.48,43.58,Papal States,Ancona
-1830,13.62,41.28,Kingdom of the Two Sicilies,Gaeta-Formia
-1830,13.63,45.94,Austrian Empire,Gorizia
-1830,13.667,41.457,Papal States,Pontecorvo
-1830,13.79,45.69,Austrian Empire,Trieste-Opicina
-1830,13.87,44.9,Austrian Empire,Pola
-1830,14.27,40.87,Kingdom of the Two Sicilies,Napoli
+1830,10.25,42.78,Grand Duchy of Tuscany,Elba
+1830,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1830,14.44,45.35,Austrian Empire,Fiume
-1830,14.78,41.13,Papal States,Benevento
+1830,13.62,41.28,Kingdom of the Two Sicilies,Gaeta-Formia
+1830,8.95,44.43,Kingdom of Sardinia,Genova
+1830,13.63,45.94,Austrian Empire,Gorizia
+1830,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
+1830,10.5,43.85,Duchy of Lucca,Lucca
+1830,10.79,45.16,Austrian Empire,Mantova
+1830,10.14,44.04,Duchy of Modena and Reggio,Massa
+1830,9.19,45.46,Austrian Empire,Milano
+1830,10.93,44.65,Duchy of Modena and Reggio,Modena
+1830,14.27,40.87,Kingdom of the Two Sicilies,Napoli
+1830,7.25,43.73,Kingdom of Sardinia,Nizza
+1830,8.62,45.45,Kingdom of Sardinia,Novara
+1830,13.34,38.1,Kingdom of the Two Sicilies,Palermo
+1830,10.33,44.8,Duchy of Parma and Piacenza,Parma
+1830,12.39,43.11,Papal States,Perugia
+1830,10.60,42.97,Grand Duchy of Tuscany,Piombino
+1830,13.87,44.9,Austrian Empire,Pola
+1830,13.667,41.457,Papal States,Pontecorvo
+1830,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
+1830,12.86,42.4,Papal States,Rieti
+1830,12.49,41.9,Papal States,Roma
+1830,12.45,43.94,San Marino,San Marino
+1830,7.69,45.07,Kingdom of Sardinia,Torino
+1830,11.12,46.07,Austrian Empire,Trento
+1830,13.79,45.69,Austrian Empire,Trieste-Opicina
+1830,13.23,46.06,Austrian Empire,Udine
+1830,12.24,45.5,Austrian Empire,Venezia-Mestre
 1830,15.25,44.11,Austrian Empire,Zara
-1835,5.92,45.57,Kingdom of Sardinia,Chambery
-1835,7.25,43.73,Kingdom of Sardinia,Nizza
-1835,7.69,45.07,Kingdom of Sardinia,Torino
-1835,8.62,45.45,Kingdom of Sardinia,Novara
-1835,8.95,44.43,Kingdom of Sardinia,Genova
-1835,9.12,39.25,Kingdom of Sardinia,Cagliari
-1835,9.19,45.46,Austrian Empire,Milano
+1835,13.48,43.58,Papal States,Ancona
+1835,14.78,41.13,Papal States,Benevento
 1835,9.67,45.7,Austrian Empire,Bergamo
-1835,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
-1835,10.14,44.04,Duchy of Modena and Reggio,Massa
-1835,10.25,42.78,Grand Duchy of Tuscany,Elba
-1835,10.33,44.8,Duchy of Parma and Piacenza,Parma
-1835,10.5,43.85,Duchy of Lucca,Lucca
-1835,10.55,42.94,Grand Duchy of Tuscany,Piombino
-1835,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
-1835,10.79,45.16,Austrian Empire,Mantova
-1835,10.93,44.65,Duchy of Modena and Reggio,Modena
-1835,11.12,46.07,Austrian Empire,Trento
-1835,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1835,11.34,44.49,Papal States,Bologna
 1835,11.35,46.5,Austrian Empire,Bolzano
 1835,11.65,46.71,Austrian Empire,Bressanone
-1835,12.24,45.5,Austrian Empire,Venezia-Mestre
-1835,12.39,43.11,Papal States,Perugia
-1835,12.45,43.94,San Marino,San Marino
-1835,12.49,41.9,Papal States,Roma
-1835,12.86,42.4,Papal States,Rieti
+1835,9.12,39.25,Kingdom of Sardinia,Cagliari
+1835,5.92,45.57,Kingdom of Sardinia,Chambery
 1835,12.95,42.385,Kingdom of the Two Sicilies,Cittaducale
-1835,13.23,46.06,Austrian Empire,Udine
-1835,13.34,38.1,Kingdom of the Two Sicilies,Palermo
-1835,13.48,43.58,Papal States,Ancona
-1835,13.62,41.28,Kingdom of the Two Sicilies,Gaeta-Formia
-1835,13.63,45.94,Austrian Empire,Gorizia
-1835,13.667,41.457,Papal States,Pontecorvo
-1835,13.79,45.69,Austrian Empire,Trieste-Opicina
-1835,13.87,44.9,Austrian Empire,Pola
-1835,14.27,40.87,Kingdom of the Two Sicilies,Napoli
+1835,10.25,42.78,Grand Duchy of Tuscany,Elba
+1835,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1835,14.44,45.35,Austrian Empire,Fiume
-1835,14.78,41.13,Papal States,Benevento
+1835,13.62,41.28,Kingdom of the Two Sicilies,Gaeta-Formia
+1835,8.95,44.43,Kingdom of Sardinia,Genova
+1835,13.63,45.94,Austrian Empire,Gorizia
+1835,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
+1835,10.5,43.85,Duchy of Lucca,Lucca
+1835,10.79,45.16,Austrian Empire,Mantova
+1835,10.14,44.04,Duchy of Modena and Reggio,Massa
+1835,9.19,45.46,Austrian Empire,Milano
+1835,10.93,44.65,Duchy of Modena and Reggio,Modena
+1835,14.27,40.87,Kingdom of the Two Sicilies,Napoli
+1835,7.25,43.73,Kingdom of Sardinia,Nizza
+1835,8.62,45.45,Kingdom of Sardinia,Novara
+1835,13.34,38.1,Kingdom of the Two Sicilies,Palermo
+1835,10.33,44.8,Duchy of Parma and Piacenza,Parma
+1835,12.39,43.11,Papal States,Perugia
+1835,10.60,42.97,Grand Duchy of Tuscany,Piombino
+1835,13.87,44.9,Austrian Empire,Pola
+1835,13.667,41.457,Papal States,Pontecorvo
+1835,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
+1835,12.86,42.4,Papal States,Rieti
+1835,12.49,41.9,Papal States,Roma
+1835,12.45,43.94,San Marino,San Marino
+1835,7.69,45.07,Kingdom of Sardinia,Torino
+1835,11.12,46.07,Austrian Empire,Trento
+1835,13.79,45.69,Austrian Empire,Trieste-Opicina
+1835,13.23,46.06,Austrian Empire,Udine
+1835,12.24,45.5,Austrian Empire,Venezia-Mestre
 1835,15.25,44.11,Austrian Empire,Zara
-1840,5.92,45.57,Kingdom of Sardinia,Chambery
-1840,7.25,43.73,Kingdom of Sardinia,Nizza
-1840,7.69,45.07,Kingdom of Sardinia,Torino
-1840,8.62,45.45,Kingdom of Sardinia,Novara
-1840,8.95,44.43,Kingdom of Sardinia,Genova
-1840,9.12,39.25,Kingdom of Sardinia,Cagliari
-1840,9.19,45.46,Austrian Empire,Milano
+1840,13.48,43.58,Papal States,Ancona
+1840,14.78,41.13,Papal States,Benevento
 1840,9.67,45.7,Austrian Empire,Bergamo
-1840,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
-1840,10.14,44.04,Duchy of Modena and Reggio,Massa
-1840,10.25,42.78,Grand Duchy of Tuscany,Elba
-1840,10.33,44.8,Duchy of Parma and Piacenza,Parma
-1840,10.5,43.85,Duchy of Lucca,Lucca
-1840,10.55,42.94,Grand Duchy of Tuscany,Piombino
-1840,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
-1840,10.79,45.16,Austrian Empire,Mantova
-1840,10.93,44.65,Duchy of Modena and Reggio,Modena
-1840,11.12,46.07,Austrian Empire,Trento
-1840,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1840,11.34,44.49,Papal States,Bologna
 1840,11.35,46.5,Austrian Empire,Bolzano
 1840,11.65,46.71,Austrian Empire,Bressanone
-1840,12.24,45.5,Austrian Empire,Venezia-Mestre
-1840,12.39,43.11,Papal States,Perugia
-1840,12.45,43.94,San Marino,San Marino
-1840,12.49,41.9,Papal States,Roma
-1840,12.86,42.4,Papal States,Rieti
+1840,9.12,39.25,Kingdom of Sardinia,Cagliari
+1840,5.92,45.57,Kingdom of Sardinia,Chambery
 1840,12.95,42.385,Kingdom of the Two Sicilies,Cittaducale
-1840,13.23,46.06,Austrian Empire,Udine
-1840,13.34,38.1,Kingdom of the Two Sicilies,Palermo
-1840,13.48,43.58,Papal States,Ancona
-1840,13.62,41.28,Kingdom of the Two Sicilies,Gaeta-Formia
-1840,13.63,45.94,Austrian Empire,Gorizia
-1840,13.667,41.457,Papal States,Pontecorvo
-1840,13.79,45.69,Austrian Empire,Trieste-Opicina
-1840,13.87,44.9,Austrian Empire,Pola
-1840,14.27,40.87,Kingdom of the Two Sicilies,Napoli
+1840,10.25,42.78,Grand Duchy of Tuscany,Elba
+1840,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1840,14.44,45.35,Austrian Empire,Fiume
-1840,14.78,41.13,Papal States,Benevento
+1840,13.62,41.28,Kingdom of the Two Sicilies,Gaeta-Formia
+1840,8.95,44.43,Kingdom of Sardinia,Genova
+1840,13.63,45.94,Austrian Empire,Gorizia
+1840,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
+1840,10.5,43.85,Duchy of Lucca,Lucca
+1840,10.79,45.16,Austrian Empire,Mantova
+1840,10.14,44.04,Duchy of Modena and Reggio,Massa
+1840,9.19,45.46,Austrian Empire,Milano
+1840,10.93,44.65,Duchy of Modena and Reggio,Modena
+1840,14.27,40.87,Kingdom of the Two Sicilies,Napoli
+1840,7.25,43.73,Kingdom of Sardinia,Nizza
+1840,8.62,45.45,Kingdom of Sardinia,Novara
+1840,13.34,38.1,Kingdom of the Two Sicilies,Palermo
+1840,10.33,44.8,Duchy of Parma and Piacenza,Parma
+1840,12.39,43.11,Papal States,Perugia
+1840,10.60,42.97,Grand Duchy of Tuscany,Piombino
+1840,13.87,44.9,Austrian Empire,Pola
+1840,13.667,41.457,Papal States,Pontecorvo
+1840,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
+1840,12.86,42.4,Papal States,Rieti
+1840,12.49,41.9,Papal States,Roma
+1840,12.45,43.94,San Marino,San Marino
+1840,7.69,45.07,Kingdom of Sardinia,Torino
+1840,11.12,46.07,Austrian Empire,Trento
+1840,13.79,45.69,Austrian Empire,Trieste-Opicina
+1840,13.23,46.06,Austrian Empire,Udine
+1840,12.24,45.5,Austrian Empire,Venezia-Mestre
 1840,15.25,44.11,Austrian Empire,Zara
-1845,5.92,45.57,Kingdom of Sardinia,Chambery
-1845,7.25,43.73,Kingdom of Sardinia,Nizza
-1845,7.69,45.07,Kingdom of Sardinia,Torino
-1845,8.62,45.45,Kingdom of Sardinia,Novara
-1845,8.95,44.43,Kingdom of Sardinia,Genova
-1845,9.12,39.25,Kingdom of Sardinia,Cagliari
-1845,9.19,45.46,Austrian Empire,Milano
+1845,13.48,43.58,Papal States,Ancona
+1845,14.78,41.13,Papal States,Benevento
 1845,9.67,45.7,Austrian Empire,Bergamo
-1845,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
-1845,10.14,44.04,Duchy of Modena and Reggio,Massa
-1845,10.25,42.78,Grand Duchy of Tuscany,Elba
-1845,10.33,44.8,Duchy of Parma and Piacenza,Parma
-1845,10.5,43.85,Duchy of Lucca,Lucca
-1845,10.55,42.94,Grand Duchy of Tuscany,Piombino
-1845,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
-1845,10.79,45.16,Austrian Empire,Mantova
-1845,10.93,44.65,Duchy of Modena and Reggio,Modena
-1845,11.12,46.07,Austrian Empire,Trento
-1845,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1845,11.34,44.49,Papal States,Bologna
 1845,11.35,46.5,Austrian Empire,Bolzano
 1845,11.65,46.71,Austrian Empire,Bressanone
-1845,12.24,45.5,Austrian Empire,Venezia-Mestre
-1845,12.39,43.11,Papal States,Perugia
-1845,12.45,43.94,San Marino,San Marino
-1845,12.49,41.9,Papal States,Roma
-1845,12.86,42.4,Papal States,Rieti
+1845,9.12,39.25,Kingdom of Sardinia,Cagliari
+1845,5.92,45.57,Kingdom of Sardinia,Chambery
 1845,12.95,42.385,Kingdom of the Two Sicilies,Cittaducale
-1845,13.23,46.06,Austrian Empire,Udine
-1845,13.34,38.1,Kingdom of the Two Sicilies,Palermo
-1845,13.48,43.58,Papal States,Ancona
-1845,13.62,41.28,Kingdom of the Two Sicilies,Gaeta-Formia
-1845,13.63,45.94,Austrian Empire,Gorizia
-1845,13.667,41.457,Papal States,Pontecorvo
-1845,13.79,45.69,Austrian Empire,Trieste-Opicina
-1845,13.87,44.9,Austrian Empire,Pola
-1845,14.27,40.87,Kingdom of the Two Sicilies,Napoli
+1845,10.25,42.78,Grand Duchy of Tuscany,Elba
+1845,11.25,43.77,Grand Duchy of Tuscany,Firenze
 1845,14.44,45.35,Austrian Empire,Fiume
-1845,14.78,41.13,Papal States,Benevento
+1845,13.62,41.28,Kingdom of the Two Sicilies,Gaeta-Formia
+1845,8.95,44.43,Kingdom of Sardinia,Genova
+1845,13.63,45.94,Austrian Empire,Gorizia
+1845,10.65,44.92,Duchy of Parma and Piacenza,Guastalla
+1845,10.5,43.85,Duchy of Lucca,Lucca
+1845,10.79,45.16,Austrian Empire,Mantova
+1845,10.14,44.04,Duchy of Modena and Reggio,Massa
+1845,9.19,45.46,Austrian Empire,Milano
+1845,10.93,44.65,Duchy of Modena and Reggio,Modena
+1845,14.27,40.87,Kingdom of the Two Sicilies,Napoli
+1845,7.25,43.73,Kingdom of Sardinia,Nizza
+1845,8.62,45.45,Kingdom of Sardinia,Novara
+1845,13.34,38.1,Kingdom of the Two Sicilies,Palermo
+1845,10.33,44.8,Duchy of Parma and Piacenza,Parma
+1845,12.39,43.11,Papal States,Perugia
+1845,10.60,42.97,Grand Duchy of Tuscany,Piombino
+1845,13.87,44.9,Austrian Empire,Pola
+1845,13.667,41.457,Papal States,Pontecorvo
+1845,9.88,44.38,Grand Duchy of Tuscany,Pontremoli
+1845,12.86,42.4,Papal States,Rieti
+1845,12.49,41.9,Papal States,Roma
+1845,12.45,43.94,San Marino,San Marino
+1845,7.69,45.07,Kingdom of Sardinia,Torino
+1845,11.12,46.07,Austrian Empire,Trento
+1845,13.79,45.69,Austrian Empire,Trieste-Opicina
+1845,13.23,46.06,Austrian Empire,Udine
+1845,12.24,45.5,Austrian Empire,Venezia-Mestre
 1845,15.25,44.11,Austrian Empire,Zara
