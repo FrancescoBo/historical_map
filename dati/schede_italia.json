@@ -1,0 +1,1348 @@
+{
+ "nota": "Testi in inglese (lingua del sito). Spunta verde solo se testo_verificato e confine_verificato sono entrambi true. spunta 2 = territorio rivisto; 3 = rivisto solo il confine con l'Italia.",
+ "lineage": {
+  "Kingdom of Italy (Napoleonic)": "Kingdom of Italy (Napoleonic)",
+  "Venetia (French occupation)": "Venetia",
+  "French Republic": "France",
+  "French Empire": "France",
+  "Illyrian Provinces (French Empire)": "Illyrian Provinces",
+  "Habsburg Monarchy": "Austrian Empire",
+  "Kingdom of Naples (Napoleonic)": "Kingdom of Naples"
+ },
+ "schede": [
+  {
+   "id": "sardegna-1850",
+   "blocco": 1,
+   "nome": "Kingdom of Sardinia",
+   "anni": [
+    1850,
+    1855
+   ],
+   "wiki": "Kingdom of Sardinia",
+   "periodo": "1720 – 1861",
+   "prima": "Before: enlarged with Genoa in December 1814; western Savoy was returned in November 1815.",
+   "cambio": "Change: it held Piedmont, Liguria, Savoy, Nice and the island of Sardinia. Future: Lombardy in 1859.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "IST-1861"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "sardegna-1860",
+   "blocco": 1,
+   "nome": "Kingdom of Sardinia",
+   "anni": [
+    1860
+   ],
+   "wiki": "Kingdom of Sardinia",
+   "periodo": "1720 – 1861",
+   "prima": "Before: Piedmont, Liguria, Savoy, Nice and Sardinia.",
+   "cambio": "Change: gained Lombardy in 1859 (without Mantua), then Parma, Modena, Romagna and Tuscany in March 1860 and Umbria, the Marches and the Two Sicilies on 17 December 1860; ceded Savoy and Nice to France (Treaty of Turin, 24 March 1860). Future: Kingdom of Italy on 17 March 1861.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "T-1859",
+    "T-1860",
+    "IST-1861"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "parma-1850",
+   "blocco": 1,
+   "nome": "Duchy of Parma and Piacenza",
+   "anni": [
+    1850,
+    1855
+   ],
+   "wiki": "Duchy of Parma and Piacenza",
+   "periodo": "1814 – 1859 (restored duchy)",
+   "prima": "Before: under French rule from 1802 and part of the French Empire from 1808; restored in 1814.",
+   "cambio": "Change: in 1847 it gained Pontremoli from Tuscany and gave Guastalla to Modena. Future: joined Sardinia in March 1860.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "T-1844",
+    "IST-1861"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "modena-1850",
+   "blocco": 1,
+   "nome": "Duchy of Modena and Reggio",
+   "anni": [
+    1850,
+    1855
+   ],
+   "wiki": "Duchy of Modena and Reggio",
+   "periodo": "1814 – 1859 (restored duchy)",
+   "prima": "Before: part of the Napoleonic states; restored in 1814.",
+   "cambio": "Change: it absorbed Massa and Carrara in 1829, and Guastalla and Fivizzano in 1847. Future: joined Sardinia in March 1860.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MODENA",
+    "T-1844",
+    "IST-1861"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "toscana-1850",
+   "blocco": 1,
+   "nome": "Grand Duchy of Tuscany",
+   "anni": [
+    1850,
+    1855
+   ],
+   "wiki": "Grand Duchy of Tuscany",
+   "periodo": "1814 – 1859 (restored grand duchy)",
+   "prima": "Before: Kingdom of Etruria (1801–1807), then annexed to France; restored in 1814.",
+   "cambio": "Change: it annexed the Duchy of Lucca in 1847 and gave up its Lunigiana lands. Future: joined Sardinia on 22 March 1860.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "T-1844",
+    "IST-1861"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "papato-1850",
+   "blocco": 1,
+   "nome": "Papal States",
+   "anni": [
+    1850,
+    1855
+   ],
+   "wiki": "Papal States",
+   "periodo": "restored 1814/15 – 1870",
+   "prima": "Before: Rome and Latium were annexed to France in 1809; restored after Napoleon.",
+   "cambio": "Change: from Bologna to Rome, with the enclaves of Benevento and Pontecorvo inside the Two Sicilies. Future: only Latium was left after 1860.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "IST-1861"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "papato-1860",
+   "blocco": 1,
+   "nome": "Papal States",
+   "anni": [
+    1860,
+    1865
+   ],
+   "wiki": "Papal States",
+   "periodo": "restored 1814/15 – 1870",
+   "prima": "Before: it stretched from Bologna to Rome.",
+   "cambio": "Change: Romagna was lost in March 1860, Umbria and the Marches in December 1860; only Rome and Latium were left. Future: annexed by Italy in October 1870.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "IST-1861",
+    "IST-1871"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "duesicilie",
+   "blocco": 1,
+   "nome": "Kingdom of the Two Sicilies",
+   "anni": [
+    1850,
+    1855
+   ],
+   "wiki": "Kingdom of the Two Sicilies",
+   "periodo": "1816 – 1861",
+   "prima": "Before: Kingdoms of Naples and of Sicily, united in December 1816.",
+   "cambio": "Change: it covered the South, Abruzzo, southern Latium (Gaeta, Cassino) and Sicily. Future: annexed to the Kingdom of Sardinia on 17 December 1860.",
+   "spunta": 2,
+   "fonti": [
+    "WP-2SIC",
+    "WS-ITA",
+    "IST-1861"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "austria-1850",
+   "blocco": 1,
+   "nome": "Austrian Empire",
+   "anni": [
+    1850,
+    1855
+   ],
+   "wiki": "Kingdom of Lombardy–Venetia",
+   "periodo": "1804 – 1867 (Austrian Empire)",
+   "prima": "Before: Lombardy and Venetia belonged to the Napoleonic Kingdom of Italy; the Congress of Vienna gave them to Austria.",
+   "cambio": "Change: in Italy it ruled Lombardy–Venetia, Trentino, Tyrol, Gorizia, Trieste and Istria. Future: Lombardy was lost in 1859.",
+   "spunta": 3,
+   "fonti": [
+    "WP-UNITA",
+    "IST-1861"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "austria-1860",
+   "blocco": 1,
+   "nome": "Austrian Empire",
+   "anni": [
+    1860,
+    1865
+   ],
+   "wiki": "Kingdom of Lombardy–Venetia",
+   "periodo": "1804 – 1867 (Austrian Empire)",
+   "prima": "Before: it ruled all of Lombardy–Venetia.",
+   "cambio": "Change: Lombardy was ceded in 1859; the new border followed the Mincio and the Po, so Peschiera, Mantua and Venetia stayed Austrian. Future: ceded to Italy in October 1866.",
+   "spunta": 3,
+   "fonti": [
+    "T-1859",
+    "T-1866",
+    "IST-1871"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "italia-1865",
+   "blocco": 1,
+   "nome": "Kingdom of Italy",
+   "anni": [
+    1865
+   ],
+   "wiki": "Kingdom of Italy",
+   "periodo": "1861 – 1946",
+   "prima": "Before: Kingdom of Sardinia, enlarged in 1859 and 1860.",
+   "cambio": "Change: proclaimed on 17 March 1861, still without Venetia, Mantua and Rome. Future: Venetia in 1866, Rome in 1870.",
+   "spunta": 2,
+   "fonti": [
+    "WP-UNITA",
+    "IST-1861"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "italia-1870",
+   "blocco": 1,
+   "nome": "Kingdom of Italy",
+   "anni": [
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900,
+    1905,
+    1910,
+    1915
+   ],
+   "wiki": "Kingdom of Italy",
+   "periodo": "1861 – 1946",
+   "prima": "Before: without Venetia until 1866 and without Rome until 1870.",
+   "cambio": "Change: Venetia and Mantua came with the Treaty of Vienna (3 October 1866), Rome and Latium with the decree of 9 October 1870. Trento, Bolzano, Ampezzo, Tarvisio, Cervignano, Gorizia and Trieste stayed Austrian.",
+   "spunta": 2,
+   "fonti": [
+    "T-1866",
+    "WS-ITA",
+    "IST-1871"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "ah-1870",
+   "blocco": 1,
+   "nome": "Austria-Hungary",
+   "anni": [
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900,
+    1905,
+    1910,
+    1915
+   ],
+   "wiki": "Austria-Hungary",
+   "periodo": "1867 – 1918",
+   "prima": "Before: Austrian Empire, which lost Venetia in 1866.",
+   "cambio": "Change: on the Italian side it kept Trentino, South Tyrol, Ampezzo, the Val Canale, Gorizia, Trieste and Istria. Future: ceded to Italy after the First World War.",
+   "spunta": 3,
+   "fonti": [
+    "T-1866",
+    "T-1919",
+    "IST-1871"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "italia-1920",
+   "blocco": 1,
+   "nome": "Kingdom of Italy",
+   "anni": [
+    1920
+   ],
+   "wiki": "Kingdom of Italy",
+   "periodo": "1861 – 1946",
+   "prima": "Before: the border with Austria-Hungary dated from 1866.",
+   "cambio": "Change: the Treaty of Saint-Germain (10 September 1919) gave it Trentino–South Tyrol and the Val Canale; the Treaty of Rapallo (12 November 1920) gave it Istria, Zara, Cherso and Lussino. Future: Fiume in 1924.",
+   "spunta": 2,
+   "fonti": [
+    "T-1919",
+    "T-1920",
+    "IST-1921"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "fiume-1920",
+   "blocco": 1,
+   "nome": "Free State of Fiume",
+   "anni": [
+    1920
+   ],
+   "wiki": "Free State of Fiume",
+   "periodo": "1920 – 1924",
+   "prima": "Before: part of Austria-Hungary; occupied by D'Annunzio from September 1919.",
+   "cambio": "Change: recognised as a free state by the Treaty of Rapallo (12 November 1920). Future: annexed by Italy on 22 February 1924.",
+   "spunta": 2,
+   "fonti": [
+    "T-1920",
+    "WP-FIUME"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "italia-1925",
+   "blocco": 1,
+   "nome": "Kingdom of Italy",
+   "anni": [
+    1925,
+    1930,
+    1935,
+    1940
+   ],
+   "wiki": "Kingdom of Italy",
+   "periodo": "1861 – 1946",
+   "prima": "Before: Fiume was a free state from 1920.",
+   "cambio": "Change: the Treaty of Rome (27 January 1924) gave Fiume to Italy, which annexed it on 22 February 1924. Future: most of the eastern border lands were lost in 1947.",
+   "spunta": 2,
+   "fonti": [
+    "T-1924",
+    "WP-FIUME",
+    "IST-1931"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "italia-1945",
+   "blocco": 1,
+   "nome": "Kingdom of Italy",
+   "anni": [
+    1945
+   ],
+   "wiki": "Kingdom of Italy",
+   "periodo": "1861 – 1946",
+   "prima": "Before: it had held Istria, Fiume and Zara between the wars.",
+   "cambio": "Change: the eastern lands were under Yugoslav or Allied administration; Briga and Tenda were still Italian, with an Allied liaison officer in the area. Future: the Treaty of Paris (10 February 1947) set the new borders.",
+   "spunta": 2,
+   "fonti": [
+    "T-1947",
+    "FRUS-TENDA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "zonaA-1945",
+   "blocco": 1,
+   "nome": "Venezia Giulia (Zone A, Allied administration)",
+   "anni": [
+    1945
+   ],
+   "wiki": "Morgan Line",
+   "periodo": "1945 – 1947",
+   "prima": "Before: part of the Kingdom of Italy.",
+   "cambio": "Change: in June 1945 the Morgan Line split the region: Trieste, Gorizia and Pola (Zone A) went under Allied administration, the rest under Yugoslavia. Future: the Treaty of Paris of 1947.",
+   "spunta": 2,
+   "fonti": [
+    "T-1947",
+    "MORGAN-1945"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": "confine: Gorizia citta' risulta jugoslava nella mappa (vedi Aperto)"
+  },
+  {
+   "id": "sanmarino",
+   "blocco": 1,
+   "nome": "San Marino",
+   "anni": [
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900,
+    1905,
+    1910,
+    1915,
+    1920,
+    1925,
+    1930,
+    1935,
+    1940,
+    1945
+   ],
+   "wiki": "San Marino",
+   "periodo": "301 (traditional) – present",
+   "prima": "Before: traditionally founded on 3 September 301.",
+   "cambio": "Change: independent throughout, surrounded by the Papal States and then by Italy; Convention of Friendship with Italy in 1862.",
+   "spunta": 2,
+   "fonti": [
+    "MAPPA-2025"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "italia-rep",
+   "blocco": 1,
+   "nome": "Italy",
+   "anni": [
+    1950,
+    1955,
+    1960,
+    1965,
+    1970,
+    1975,
+    1980,
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "wiki": "Italy",
+   "periodo": "(testo esistente)",
+   "prima": "",
+   "cambio": "",
+   "spunta": 2,
+   "fonti": [
+    "T-1947",
+    "WP-1947",
+    "IST-1951"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": "testo gia' presente: tenere quello, cambiare solo la spunta"
+  },
+  {
+   "id": "tltA",
+   "blocco": 1,
+   "nome": "Free Territory of Trieste (Zone A, Allied administration)",
+   "anni": [
+    1950
+   ],
+   "wiki": "Free Territory of Trieste",
+   "periodo": "(testo esistente)",
+   "prima": "",
+   "cambio": "",
+   "spunta": 2,
+   "fonti": [
+    "T-1947",
+    "WP-1947"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": "come sopra"
+  },
+  {
+   "id": "tltB",
+   "blocco": 1,
+   "nome": "Free Territory of Trieste (Zone B, Yugoslav administration)",
+   "anni": [
+    1950
+   ],
+   "wiki": "Free Territory of Trieste",
+   "periodo": "(testo esistente)",
+   "prima": "",
+   "cambio": "",
+   "spunta": 2,
+   "fonti": [
+    "T-1947",
+    "WP-1947"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": "confine: la Zona B del 1950 ha un bordo rettilineo e non arriva bene al fiume Quieto (Mirna); vedi Aperto"
+  },
+  {
+   "id": "francia-1860",
+   "blocco": 1,
+   "nome": "France",
+   "anni": [
+    1860,
+    1865
+   ],
+   "wiki": "Second French Empire",
+   "periodo": "1852 – 1870 (Second Empire)",
+   "prima": "Before: the Alpine border ran west of Savoy and Nice.",
+   "cambio": "Change: Savoy and Nice were ceded by Sardinia with the Treaty of Turin (24 March 1860); Tenda and Briga stayed on the Italian side.",
+   "spunta": 3,
+   "fonti": [
+    "T-1860",
+    "CD06-TENDA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true,
+   "da_verificare": ""
+  },
+  {
+   "id": "subalpina",
+   "blocco": 2,
+   "nome": "Subalpine Republic",
+   "anni": [
+    1800
+   ],
+   "wiki": "Subalpine Republic",
+   "periodo": "1800 – 1802",
+   "prima": "Before: Kingdom of Sardinia (Piedmont).",
+   "cambio": "Change: re-established on 20 June 1800 under French military occupation; the lands east of the Sesia went to the Cisalpine Republic in September 1800. Future: annexed to France on 11 September 1802.",
+   "spunta": 2,
+   "fonti": [
+    "WP-SUBALP",
+    "ASNO-SESIA",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "cisalpina",
+   "blocco": 2,
+   "nome": "Cisalpine Republic",
+   "anni": [
+    1800
+   ],
+   "wiki": "Cisalpine Republic",
+   "periodo": "1797 – 1802",
+   "prima": "Before: founded by Bonaparte in 1797 and occupied by Austria and Russia in 1799.",
+   "cambio": "Change: restored in 1800, with Lombardy, Emilia and Romagna and, from September, Novara. Future: Italian Republic in January 1802.",
+   "spunta": 2,
+   "fonti": [
+    "DSS-CISALP",
+    "ASNO-SESIA",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "ligure",
+   "blocco": 2,
+   "nome": "Ligurian Republic",
+   "anni": [
+    1800
+   ],
+   "wiki": "Ligurian Republic",
+   "periodo": "1797 – 1805",
+   "prima": "Before: Republic of Genoa.",
+   "cambio": "Change: a republic allied with and dependent on France. Future: annexed to France in June 1805.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LISTA",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": false,
+   "confine_verificato": false,
+   "da_verificare": "date 1797 e giugno 1805"
+  },
+  {
+   "id": "francia-1800",
+   "blocco": 2,
+   "nome": "French Republic",
+   "anni": [
+    1800
+   ],
+   "wiki": "French First Republic",
+   "periodo": "1792 – 1804",
+   "prima": "Before: Savoy and Nice belonged to the Kingdom of Sardinia.",
+   "cambio": "Change: France annexed Savoy in 1792 and Nice in 1793. Future: French Empire in 1804.",
+   "spunta": 3,
+   "fonti": [
+    "WS-ITA",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": false,
+   "confine_verificato": false,
+   "da_verificare": "date di annessione 1792/1793; confine del Lemano"
+  },
+  {
+   "id": "asburgo-1800",
+   "blocco": 2,
+   "nome": "Habsburg Monarchy",
+   "anni": [
+    1800
+   ],
+   "wiki": "Habsburg monarchy",
+   "periodo": "until 1804",
+   "prima": "Before: Venetia was the Republic of Venice until 1797.",
+   "cambio": "Change: Venetia passed to Austria with the Treaty of Campo Formio (handed over in January 1798). Future: Austrian Empire in August 1804.",
+   "spunta": 3,
+   "fonti": [
+    "WS-ITA",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": "Trento: principato vescovile fino al 1803; linea di armistizio al 31/12/1800"
+  },
+  {
+   "id": "parma-1800",
+   "blocco": 2,
+   "nome": "Duchy of Parma and Piacenza",
+   "anni": [
+    1800
+   ],
+   "wiki": "Duchy of Parma and Piacenza",
+   "periodo": "until 1802",
+   "prima": "Before: ruled by the Bourbons of Parma.",
+   "cambio": "Change: Duke Ferdinand kept the throne under French military governors. Future: occupied by France on 9 October 1802.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "WP-PARMA",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "toscana-1800",
+   "blocco": 2,
+   "nome": "Grand Duchy of Tuscany",
+   "anni": [
+    1800
+   ],
+   "wiki": "Grand Duchy of Tuscany",
+   "periodo": "until 1801",
+   "prima": "Before: ruled by the Habsburg-Lorraine family.",
+   "cambio": "Change: under French occupation since the autumn of 1800. Future: ceded with the Treaty of Lunéville (9 February 1801) and turned into the Kingdom of Etruria.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": false,
+   "confine_verificato": false,
+   "da_verificare": "data di inizio dell'occupazione francese del 1800"
+  },
+  {
+   "id": "lucca-rep",
+   "blocco": 2,
+   "nome": "Republic of Lucca",
+   "anni": [
+    1800
+   ],
+   "wiki": "Republic of Lucca",
+   "periodo": "until 1805",
+   "prima": "Before: an independent city-republic.",
+   "cambio": "Change: occupied by France since late 1799. Future: Principality of Lucca and Piombino in 1805.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LUCCAPIO",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "piombino",
+   "blocco": 2,
+   "nome": "Principality of Piombino",
+   "anni": [
+    1800
+   ],
+   "wiki": "Principality of Piombino",
+   "periodo": "1398 – 1805",
+   "prima": "Before: a small principality on the Tuscan coast.",
+   "cambio": "Change: still formally independent in 1800. Future: annexed to France in September 1803, then given to Elisa Bonaparte in 1805.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "papato-1800",
+   "blocco": 2,
+   "nome": "Papal States",
+   "anni": [
+    1800,
+    1805
+   ],
+   "wiki": "Papal States",
+   "periodo": "restored 1800 – 1809",
+   "prima": "Before: replaced by the Roman Republic in 1798.",
+   "cambio": "Change: restored in July 1800, without Bologna, Ferrara and Romagna. Future: the Marches were lost in 1808, Rome in 1809.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "napoli-1800",
+   "blocco": 2,
+   "nome": "Kingdom of Naples",
+   "anni": [
+    1800,
+    1805
+   ],
+   "wiki": "Kingdom of Naples",
+   "periodo": "until 1806 (Bourbon)",
+   "prima": "Before: ruled by Ferdinand IV of Bourbon, who was also King of Sicily.",
+   "cambio": "Change: Bourbon rule was restored after the short Parthenopean Republic of 1799. Future: conquered by the French in February 1806.",
+   "spunta": 2,
+   "fonti": [
+    "WP-NAPOLI-NAP",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "sicilia",
+   "blocco": 2,
+   "nome": "Kingdom of Sicily",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815
+   ],
+   "wiki": "Kingdom of Sicily",
+   "periodo": "until 1816",
+   "prima": "Before: in personal union with Naples under Ferdinand of Bourbon.",
+   "cambio": "Change: never held by the French; the Bourbon court moved there from 1806 to 1815. Future: united with Naples in December 1816 as the Two Sicilies.",
+   "spunta": 2,
+   "fonti": [
+    "WP-NAPOLI-NAP",
+    "WP-2SIC"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "sardegna-isola",
+   "blocco": 2,
+   "nome": "Kingdom of Sardinia",
+   "anni": [
+    1800,
+    1805,
+    1810
+   ],
+   "wiki": "Kingdom of Sardinia",
+   "periodo": "1720 – 1861",
+   "prima": "Before: it also held Piedmont, Savoy and Nice.",
+   "cambio": "Change: reduced to the island of Sardinia while France held the mainland. Future: Piedmont was returned in 1814.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "italia-nap-1805",
+   "blocco": 2,
+   "nome": "Kingdom of Italy (Napoleonic)",
+   "anni": [
+    1805
+   ],
+   "wiki": "Kingdom of Italy (Napoleonic)",
+   "periodo": "1805 – 1814",
+   "prima": "Before: Italian Republic (1802–1805).",
+   "cambio": "Change: a kingdom since March 1805, with Napoleon as king. Future: Venetia was added in 1806.",
+   "spunta": 2,
+   "fonti": [
+    "WP-REGNONAP",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "venezia-1805",
+   "blocco": 2,
+   "nome": "Venetia (French occupation)",
+   "anni": [
+    1805
+   ],
+   "wiki": "Kingdom of Italy (Napoleonic)",
+   "periodo": "1805 – 1806",
+   "prima": "Before: Austrian since 1798.",
+   "cambio": "Change: ceded by Austria with the Treaty of Pressburg (26 December 1805). Future: part of the Kingdom of Italy from 30 March 1806.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "WP-REGNONAP",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": false,
+   "confine_verificato": false,
+   "da_verificare": "chi amministrava al 31/12/1805; stesso criterio per Trento/Tirolo, Trieste e Istria"
+  },
+  {
+   "id": "francia-1805",
+   "blocco": 2,
+   "nome": "French Empire",
+   "anni": [
+    1805
+   ],
+   "wiki": "First French Empire",
+   "periodo": "1804 – 1815",
+   "prima": "Before: Piedmont was the Subalpine Republic, Genoa the Ligurian Republic.",
+   "cambio": "Change: France annexed Piedmont in 1802 and Genoa in 1805, and administered Parma. Future: Tuscany in 1808, Rome in 1809.",
+   "spunta": 3,
+   "fonti": [
+    "WS-ITA",
+    "WP-SUBALP",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": false,
+   "confine_verificato": false,
+   "da_verificare": "annessione di Genova (giugno 1805); Parma: annessa solo nel 1808"
+  },
+  {
+   "id": "etruria",
+   "blocco": 2,
+   "nome": "Kingdom of Etruria",
+   "anni": [
+    1805
+   ],
+   "wiki": "Kingdom of Etruria",
+   "periodo": "1801 – 1807",
+   "prima": "Before: Grand Duchy of Tuscany and State of the Presidi.",
+   "cambio": "Change: created by the Treaty of Aranjuez (21 March 1801) for the Bourbons of Parma. Future: dissolved in December 1807 and annexed to France in 1808.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ETRURIA",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "lucca-piombino",
+   "blocco": 2,
+   "nome": "Principality of Lucca and Piombino",
+   "anni": [
+    1805,
+    1810
+   ],
+   "wiki": "Principality of Lucca and Piombino",
+   "periodo": "1805 – 1814",
+   "prima": "Before: Republic of Lucca and Principality of Piombino.",
+   "cambio": "Change: created in 1805 for Elisa Bonaparte; it received Massa and Carrara in 1806. Future: Austrian occupation in 1814.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LUCCAPIO",
+    "WP-MASSA",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "francia-1810",
+   "blocco": 2,
+   "nome": "French Empire",
+   "anni": [
+    1810
+   ],
+   "wiki": "First French Empire",
+   "periodo": "1804 – 1815",
+   "prima": "Before: Tuscany was the Kingdom of Etruria, Rome belonged to the Pope.",
+   "cambio": "Change: it annexed Tuscany and Parma in May 1808, and Rome and Latium in May 1809. Future: the Italian departments were lost in 1814.",
+   "spunta": 3,
+   "fonti": [
+    "WS-ITA",
+    "WP-ETRURIA",
+    "FN-1812",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "italia-nap-1810",
+   "blocco": 2,
+   "nome": "Kingdom of Italy (Napoleonic)",
+   "anni": [
+    1810
+   ],
+   "wiki": "Kingdom of Italy (Napoleonic)",
+   "periodo": "1805 – 1814",
+   "prima": "Before: Lombardy, Emilia and Romagna.",
+   "cambio": "Change: it gained Venetia in 1806, the Marches in 1808, and Trentino with Bolzano in 1810. Future: dissolved in 1814.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "WP-ALTOADIGE",
+    "WP-REGNONAP",
+    "FN-1812",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "illirico",
+   "blocco": 2,
+   "nome": "Illyrian Provinces (French Empire)",
+   "anni": [
+    1810
+   ],
+   "wiki": "Illyrian Provinces",
+   "periodo": "1809 – 1814",
+   "prima": "Before: Austrian lands and former Venetian Istria and Dalmatia.",
+   "cambio": "Change: ceded by Austria in October 1809 and ruled by France as a separate territory, with Trieste, Gorizia, Istria and Fiume. Future: back to Austria in 1814.",
+   "spunta": 3,
+   "fonti": [
+    "FN-1812",
+    "WP-REGNONAP",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": false,
+   "confine_verificato": false,
+   "da_verificare": "trattato di Schönbrunn 14/10/1809; confine sull'Isonzo"
+  },
+  {
+   "id": "baviera-1810",
+   "blocco": 2,
+   "nome": "Kingdom of Bavaria",
+   "anni": [
+    1810
+   ],
+   "wiki": "Kingdom of Bavaria",
+   "periodo": "1806 – 1918",
+   "prima": "Before: Tyrol was Austrian until 1805.",
+   "cambio": "Change: it kept the northern part of South Tyrol after the partition of 1810. Future: Tyrol returned to Austria in 1814.",
+   "spunta": 3,
+   "fonti": [
+    "WP-ALTOADIGE",
+    "OHM",
+    "ASIRN"
+   ],
+   "testo_verificato": false,
+   "confine_verificato": false,
+   "da_verificare": "solo la parte nell'Alto Adige di oggi; date"
+  },
+  {
+   "id": "napoli-1810",
+   "blocco": 2,
+   "nome": "Kingdom of Naples (Napoleonic)",
+   "anni": [
+    1810
+   ],
+   "wiki": "Kingdom of Naples (Napoleonic)",
+   "periodo": "1806 – 1815",
+   "prima": "Before: Bourbon Kingdom of Naples.",
+   "cambio": "Change: given to Joseph Bonaparte in March 1806 and to Joachim Murat in 1808; Sicily stayed Bourbon. Future: Ferdinand of Bourbon returned in May 1815.",
+   "spunta": 2,
+   "fonti": [
+    "WP-NAPOLI-NAP"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "benevento-nap",
+   "blocco": 2,
+   "nome": "Principality of Benevento (Napoleonic)",
+   "anni": [
+    1810
+   ],
+   "wiki": "Principality of Benevento (Napoleonic)",
+   "periodo": "1806 – 1815",
+   "prima": "Before: a papal enclave inside the Kingdom of Naples.",
+   "cambio": "Change: created by Napoleon for Talleyrand in 1806. Future: returned to the Pope in 1815.",
+   "spunta": 2,
+   "fonti": [
+    "WP-BENEVENTO"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "sanmarino-b2",
+   "blocco": 2,
+   "nome": "San Marino",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845
+   ],
+   "wiki": "San Marino",
+   "periodo": "301 (traditional) – present",
+   "prima": "Before: traditionally founded on 3 September 301.",
+   "cambio": "Change: independent throughout, even in the Napoleonic years.",
+   "spunta": 2,
+   "fonti": [
+    "MAPPA-2025"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "sardegna-1815",
+   "blocco": 2,
+   "nome": "Kingdom of Sardinia",
+   "anni": [
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845
+   ],
+   "wiki": "Kingdom of Sardinia",
+   "periodo": "1720 – 1861",
+   "prima": "Before: reduced to the island of Sardinia until 1814.",
+   "cambio": "Change: Piedmont was returned in April 1814, Genoa was added in December 1814 and western Savoy came back in November 1815.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "IST-1861"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "austria-1815",
+   "blocco": 2,
+   "nome": "Austrian Empire",
+   "anni": [
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845
+   ],
+   "wiki": "Kingdom of Lombardy–Venetia",
+   "periodo": "1804 – 1867 (Austrian Empire)",
+   "prima": "Before: Lombardy and Venetia belonged to the Napoleonic Kingdom of Italy.",
+   "cambio": "Change: the Congress of Vienna created the Kingdom of Lombardy–Venetia, ruled by Austria.",
+   "spunta": 3,
+   "fonti": [
+    "WP-UNITA",
+    "IST-1861"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "parma-1815",
+   "blocco": 2,
+   "nome": "Duchy of Parma and Piacenza",
+   "anni": [
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845
+   ],
+   "wiki": "Duchy of Parma and Piacenza",
+   "periodo": "1814 – 1859 (restored duchy)",
+   "prima": "Before: part of the French Empire from 1808.",
+   "cambio": "Change: restored in 1814 and given to Marie Louise, Napoleon's wife; it still included Guastalla. Future: border exchange with Modena and Tuscany in 1847.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "T-1844",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "modena-1815",
+   "blocco": 2,
+   "nome": "Duchy of Modena and Reggio",
+   "anni": [
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845
+   ],
+   "wiki": "Duchy of Modena and Reggio",
+   "periodo": "1814 – 1859 (restored duchy)",
+   "prima": "Before: part of the Napoleonic Kingdom of Italy.",
+   "cambio": "Change: restored in 1814 under the House of Austria-Este; it absorbed Massa and Carrara in 1829.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MODENA",
+    "WP-MASSA",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "massa",
+   "blocco": 2,
+   "nome": "Duchy of Massa and Carrara",
+   "anni": [
+    1815,
+    1820,
+    1825
+   ],
+   "wiki": "Duchy of Massa and Carrara",
+   "periodo": "1814 – 1829 (restored duchy)",
+   "prima": "Before: part of the Principality of Lucca and Piombino from 1806.",
+   "cambio": "Change: returned to Maria Beatrice d'Este. Future: annexed to Modena on her death in 1829.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MASSA",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "lucca-ducato",
+   "blocco": 2,
+   "nome": "Duchy of Lucca",
+   "anni": [
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845
+   ],
+   "wiki": "Duchy of Lucca",
+   "periodo": "1815 – 1847",
+   "prima": "Before: Principality of Lucca and Piombino.",
+   "cambio": "Change: created by the Congress of Vienna for the Bourbons of Parma. Future: annexed to Tuscany in 1847.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LUCCA",
+    "T-1844",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "toscana-1815",
+   "blocco": 2,
+   "nome": "Grand Duchy of Tuscany",
+   "anni": [
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845
+   ],
+   "wiki": "Grand Duchy of Tuscany",
+   "periodo": "1814 – 1859 (restored grand duchy)",
+   "prima": "Before: part of the French Empire from 1808.",
+   "cambio": "Change: restored in 1814 and enlarged in 1815 with the State of the Presidi, Piombino and Elba. Future: Lucca in 1847.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "papato-1815",
+   "blocco": 2,
+   "nome": "Papal States",
+   "anni": [
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845
+   ],
+   "wiki": "Papal States",
+   "periodo": "restored 1814/15 – 1870",
+   "prima": "Before: Rome and Latium were annexed to France in 1809.",
+   "cambio": "Change: restored in 1815, Bologna and Ferrara included, with the enclaves of Benevento and Pontecorvo.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "IST-1861"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "napoli-1815",
+   "blocco": 2,
+   "nome": "Kingdom of Naples",
+   "anni": [
+    1815
+   ],
+   "wiki": "Kingdom of Naples",
+   "periodo": "1815 – 1816 (restored)",
+   "prima": "Before: Napoleonic Kingdom of Naples under Murat.",
+   "cambio": "Change: Ferdinand of Bourbon returned in May 1815. Future: united with Sicily in December 1816.",
+   "spunta": 2,
+   "fonti": [
+    "WP-2SIC",
+    "WP-NAPOLI-NAP"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  },
+  {
+   "id": "duesicilie-1820",
+   "blocco": 2,
+   "nome": "Kingdom of the Two Sicilies",
+   "anni": [
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845
+   ],
+   "wiki": "Kingdom of the Two Sicilies",
+   "periodo": "1816 – 1861",
+   "prima": "Before: separate Kingdoms of Naples and of Sicily.",
+   "cambio": "Change: united by Ferdinand I in December 1816.",
+   "spunta": 2,
+   "fonti": [
+    "WP-2SIC",
+    "IST-1861"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": false,
+   "da_verificare": ""
+  }
+ ]
+}
