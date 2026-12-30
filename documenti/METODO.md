@@ -48,6 +48,8 @@ In inglese, come il sito. Tre righe: periodo · `Before:` · `Change:` (con `Fut
 | `dati/punti_blocco*.csv` | punti di controllo: anno, coordinate, Stato atteso |
 | `dati/maschera_italia.geojson` | area di lavoro |
 | `dati/istat_*.geojson`, `circondari_stati.csv` | livelli ricavati dall'ISTAT |
+| `dati/*_francia.*` | strati, maschera, punti e schede di Francia, Svizzera e Monaco |
+| `strumenti/francia.py`, `frammenti_francia.py`, `buchi_francia.py` | costruzione e controlli del blocco Francia |
 | `strumenti/mappa.py` | legge e riscrive i dati dentro `index.html` |
 | `strumenti/schede.py` | inserisce schede e spunte |
 

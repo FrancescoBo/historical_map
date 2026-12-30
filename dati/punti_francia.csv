@@ -1,0 +1,2985 @@
+anno,lon,lat,atteso,etichetta
+1800,-4.45,48.42,French Republic,Brest
+1800,-0.58,44.84,French Republic,Bordeaux
+1800,0.2,48.0,French Republic,Le Mans
+1800,0.2,49.52,French Republic,Le Havre
+1800,0.68,47.42,French Republic,Tours
+1800,1.09,49.43,French Republic,Rouen
+1800,1.44,43.6,French Republic,Toulouse
+1800,1.49,48.44,French Republic,Chartres
+1800,1.87,50.93,French Republic,Calais
+1800,1.9,47.91,French Republic,Orleans
+1800,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1800,2.29,49.89,French Republic,Amiens
+1800,2.35,48.86,French Republic,Paris
+1800,2.74,50.29,French Republic,Arras
+1800,2.86,50.43,French Republic,Lens
+1800,2.87,50.1,French Republic,Bapaume
+1800,2.95,49.94,French Republic,Peronne
+1800,3.0,49.6,French Republic,Noyon
+1800,3.06,50.63,French Republic,Lille
+1800,3.62,49.56,French Republic,Laon
+1800,4.03,49.25,French Republic,Reims
+1800,4.08,48.29,French Republic,Troyes
+1800,4.71,49.76,French Republic,Mezieres
+1800,4.84,45.76,French Republic,Lyon
+1800,5.37,49.15,French Republic,Verdun
+1800,5.42,43.32,French Republic,Marseille
+1800,5.56,48.89,French Republic,Saint-Mihiel
+1800,5.93,49.25,French Republic,Briey
+1800,6.02,47.24,French Republic,Besancon
+1800,6.07,46.438,Helvetic Republic,Dappes
+1800,6.08,46.175,French Republic,Bernex (Savoia fino al 1816)
+1800,6.08,46.23,French Republic,Meyrin
+1800,6.116,46.497,French Republic,Noirmont (bosco)
+1800,6.145,46.2,French Republic,Ginevra
+1800,6.15,46.285,French Republic,Versoix
+1800,6.17,48.68,French Republic,Nancy
+1800,6.17,49.11,French Republic,Metz
+1800,6.65,46.54,Helvetic Republic,Losanna
+1800,6.85,47.64,French Republic,Belfort
+1800,6.9,47.01,Principality of Neuchâtel (Prussia),Neuchatel
+1800,7.05,48.73,French Republic,Sarrebourg
+1800,7.07,47.41,French Republic,Porrentruy
+1800,7.08,47.81,French Republic,Thann
+1800,7.22,48.48,French Republic,Schirmeck
+1800,7.24,47.14,French Republic,Bienne
+1800,7.25,47.62,French Republic,Altkirch
+1800,7.34,47.75,French Republic,Mulhouse
+1800,7.35,47.365,French Republic,Delemont
+1800,7.36,46.23,Helvetic Republic,Sion
+1800,7.36,48.08,French Republic,Colmar
+1800,7.405,43.742,French Republic,Monaco
+1800,7.45,46.95,Helvetic Republic,Berna
+1800,7.47,43.775,French Republic,Roccabruna
+1800,7.6,47.55,Helvetic Republic,Basilea
+1800,7.625,47.497,French Republic,Arlesheim
+1800,7.72,48.57,French Republic,Strasbourg
+1800,7.82,47.53,Fricktal (French occupation),Rheinfelden
+1800,8.54,47.38,Helvetic Republic,Zurigo
+1800,8.6,47.71,Helvetic Republic,Sciaffusa
+1800,8.78,41.95,French Republic,Ajaccio
+1800,8.95,46.03,Helvetic Republic,Lugano
+1800,9.37,47.42,Helvetic Republic,San Gallo
+1800,9.53,46.85,Helvetic Republic,Coira
+1800,10.26,46.765,Habsburg Monarchy,Tarasp
+1805,-4.45,48.42,French Empire,Brest
+1805,-0.58,44.84,French Empire,Bordeaux
+1805,0.2,48.0,French Empire,Le Mans
+1805,0.2,49.52,French Empire,Le Havre
+1805,0.68,47.42,French Empire,Tours
+1805,1.09,49.43,French Empire,Rouen
+1805,1.44,43.6,French Empire,Toulouse
+1805,1.49,48.44,French Empire,Chartres
+1805,1.87,50.93,French Empire,Calais
+1805,1.9,47.91,French Empire,Orleans
+1805,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1805,2.29,49.89,French Empire,Amiens
+1805,2.35,48.86,French Empire,Paris
+1805,2.74,50.29,French Empire,Arras
+1805,2.86,50.43,French Empire,Lens
+1805,2.87,50.1,French Empire,Bapaume
+1805,2.95,49.94,French Empire,Peronne
+1805,3.0,49.6,French Empire,Noyon
+1805,3.06,50.63,French Empire,Lille
+1805,3.62,49.56,French Empire,Laon
+1805,4.03,49.25,French Empire,Reims
+1805,4.08,48.29,French Empire,Troyes
+1805,4.71,49.76,French Empire,Mezieres
+1805,4.84,45.76,French Empire,Lyon
+1805,5.37,49.15,French Empire,Verdun
+1805,5.42,43.32,French Empire,Marseille
+1805,5.56,48.89,French Empire,Saint-Mihiel
+1805,5.93,49.25,French Empire,Briey
+1805,6.02,47.24,French Empire,Besancon
+1805,6.07,46.438,French Empire,Dappes
+1805,6.08,46.175,French Empire,Bernex (Savoia fino al 1816)
+1805,6.08,46.23,French Empire,Meyrin
+1805,6.116,46.497,French Empire,Noirmont (bosco)
+1805,6.145,46.2,French Empire,Ginevra
+1805,6.15,46.285,French Empire,Versoix
+1805,6.17,48.68,French Empire,Nancy
+1805,6.17,49.11,French Empire,Metz
+1805,6.65,46.54,Swiss Confederation,Losanna
+1805,6.85,47.64,French Empire,Belfort
+1805,6.9,47.01,Principality of Neuchâtel (Prussia),Neuchatel
+1805,7.05,48.73,French Empire,Sarrebourg
+1805,7.07,47.41,French Empire,Porrentruy
+1805,7.08,47.81,French Empire,Thann
+1805,7.22,48.48,French Empire,Schirmeck
+1805,7.24,47.14,French Empire,Bienne
+1805,7.25,47.62,French Empire,Altkirch
+1805,7.34,47.75,French Empire,Mulhouse
+1805,7.35,47.365,French Empire,Delemont
+1805,7.36,46.23,Republic of Valais,Sion
+1805,7.36,48.08,French Empire,Colmar
+1805,7.405,43.742,French Empire,Monaco
+1805,7.45,46.95,Swiss Confederation,Berna
+1805,7.47,43.775,French Empire,Roccabruna
+1805,7.6,47.55,Swiss Confederation,Basilea
+1805,7.625,47.497,French Empire,Arlesheim
+1805,7.72,48.57,French Empire,Strasbourg
+1805,7.82,47.53,Swiss Confederation,Rheinfelden
+1805,8.54,47.38,Swiss Confederation,Zurigo
+1805,8.6,47.71,Swiss Confederation,Sciaffusa
+1805,8.78,41.95,French Empire,Ajaccio
+1805,8.95,46.03,Swiss Confederation,Lugano
+1805,9.37,47.42,Swiss Confederation,San Gallo
+1805,9.53,46.85,Swiss Confederation,Coira
+1805,10.26,46.765,Swiss Confederation,Tarasp
+1810,-4.45,48.42,French Empire,Brest
+1810,-0.58,44.84,French Empire,Bordeaux
+1810,0.2,48.0,French Empire,Le Mans
+1810,0.2,49.52,French Empire,Le Havre
+1810,0.68,47.42,French Empire,Tours
+1810,1.09,49.43,French Empire,Rouen
+1810,1.44,43.6,French Empire,Toulouse
+1810,1.49,48.44,French Empire,Chartres
+1810,1.87,50.93,French Empire,Calais
+1810,1.9,47.91,French Empire,Orleans
+1810,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1810,2.29,49.89,French Empire,Amiens
+1810,2.35,48.86,French Empire,Paris
+1810,2.74,50.29,French Empire,Arras
+1810,2.86,50.43,French Empire,Lens
+1810,2.87,50.1,French Empire,Bapaume
+1810,2.95,49.94,French Empire,Peronne
+1810,3.0,49.6,French Empire,Noyon
+1810,3.06,50.63,French Empire,Lille
+1810,3.62,49.56,French Empire,Laon
+1810,4.03,49.25,French Empire,Reims
+1810,4.08,48.29,French Empire,Troyes
+1810,4.71,49.76,French Empire,Mezieres
+1810,4.84,45.76,French Empire,Lyon
+1810,5.37,49.15,French Empire,Verdun
+1810,5.42,43.32,French Empire,Marseille
+1810,5.56,48.89,French Empire,Saint-Mihiel
+1810,5.93,49.25,French Empire,Briey
+1810,6.02,47.24,French Empire,Besancon
+1810,6.07,46.438,French Empire,Dappes
+1810,6.08,46.175,French Empire,Bernex (Savoia fino al 1816)
+1810,6.08,46.23,French Empire,Meyrin
+1810,6.116,46.497,French Empire,Noirmont (bosco)
+1810,6.145,46.2,French Empire,Ginevra
+1810,6.15,46.285,French Empire,Versoix
+1810,6.17,48.68,French Empire,Nancy
+1810,6.17,49.11,French Empire,Metz
+1810,6.65,46.54,Swiss Confederation,Losanna
+1810,6.85,47.64,French Empire,Belfort
+1810,6.9,47.01,Principality of Neuchâtel,Neuchatel
+1810,7.05,48.73,French Empire,Sarrebourg
+1810,7.07,47.41,French Empire,Porrentruy
+1810,7.08,47.81,French Empire,Thann
+1810,7.22,48.48,French Empire,Schirmeck
+1810,7.24,47.14,French Empire,Bienne
+1810,7.25,47.62,French Empire,Altkirch
+1810,7.34,47.75,French Empire,Mulhouse
+1810,7.35,47.365,French Empire,Delemont
+1810,7.36,46.23,French Empire,Sion
+1810,7.36,48.08,French Empire,Colmar
+1810,7.405,43.742,French Empire,Monaco
+1810,7.45,46.95,Swiss Confederation,Berna
+1810,7.47,43.775,French Empire,Roccabruna
+1810,7.6,47.55,Swiss Confederation,Basilea
+1810,7.625,47.497,French Empire,Arlesheim
+1810,7.72,48.57,French Empire,Strasbourg
+1810,7.82,47.53,Swiss Confederation,Rheinfelden
+1810,8.54,47.38,Swiss Confederation,Zurigo
+1810,8.6,47.71,Swiss Confederation,Sciaffusa
+1810,8.78,41.95,French Empire,Ajaccio
+1810,8.95,46.03,Swiss Confederation,Lugano
+1810,9.37,47.42,Swiss Confederation,San Gallo
+1810,9.53,46.85,Swiss Confederation,Coira
+1810,10.26,46.765,Swiss Confederation,Tarasp
+1815,-4.45,48.42,France,Brest
+1815,-0.58,44.84,France,Bordeaux
+1815,0.2,48.0,France,Le Mans
+1815,0.2,49.52,France,Le Havre
+1815,0.68,47.42,France,Tours
+1815,1.09,49.43,France,Rouen
+1815,1.44,43.6,France,Toulouse
+1815,1.49,48.44,France,Chartres
+1815,1.87,50.93,France,Calais
+1815,1.9,47.91,France,Orleans
+1815,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1815,2.29,49.89,France,Amiens
+1815,2.35,48.86,France,Paris
+1815,2.74,50.29,France,Arras
+1815,2.86,50.43,France,Lens
+1815,2.87,50.1,France,Bapaume
+1815,2.95,49.94,France,Peronne
+1815,3.0,49.6,France,Noyon
+1815,3.06,50.63,France,Lille
+1815,3.62,49.56,France,Laon
+1815,4.03,49.25,France,Reims
+1815,4.08,48.29,France,Troyes
+1815,4.71,49.76,France,Mezieres
+1815,4.84,45.76,France,Lyon
+1815,5.37,49.15,France,Verdun
+1815,5.42,43.32,France,Marseille
+1815,5.56,48.89,France,Saint-Mihiel
+1815,5.93,49.25,France,Briey
+1815,6.02,47.24,France,Besancon
+1815,6.07,46.438,Switzerland,Dappes
+1815,6.08,46.175,Kingdom of Sardinia,Bernex (Savoia fino al 1816)
+1815,6.08,46.23,Switzerland,Meyrin
+1815,6.116,46.497,France,Noirmont (bosco)
+1815,6.145,46.2,Switzerland,Ginevra
+1815,6.15,46.285,Switzerland,Versoix
+1815,6.17,48.68,France,Nancy
+1815,6.17,49.11,France,Metz
+1815,6.65,46.54,Switzerland,Losanna
+1815,6.85,47.64,France,Belfort
+1815,6.9,47.01,Switzerland,Neuchatel
+1815,7.05,48.73,France,Sarrebourg
+1815,7.07,47.41,Switzerland,Porrentruy
+1815,7.08,47.81,France,Thann
+1815,7.22,48.48,France,Schirmeck
+1815,7.24,47.14,Switzerland,Bienne
+1815,7.25,47.62,France,Altkirch
+1815,7.34,47.75,France,Mulhouse
+1815,7.35,47.365,Switzerland,Delemont
+1815,7.36,46.23,Switzerland,Sion
+1815,7.36,48.08,France,Colmar
+1815,7.405,43.742,Monaco,Monaco
+1815,7.45,46.95,Switzerland,Berna
+1815,7.47,43.775,Monaco,Roccabruna
+1815,7.6,47.55,Switzerland,Basilea
+1815,7.625,47.497,Switzerland,Arlesheim
+1815,7.72,48.57,France,Strasbourg
+1815,7.82,47.53,Switzerland,Rheinfelden
+1815,8.54,47.38,Switzerland,Zurigo
+1815,8.6,47.71,Switzerland,Sciaffusa
+1815,8.78,41.95,France,Ajaccio
+1815,8.95,46.03,Switzerland,Lugano
+1815,9.37,47.42,Switzerland,San Gallo
+1815,9.53,46.85,Switzerland,Coira
+1815,10.26,46.765,Switzerland,Tarasp
+1820,-4.45,48.42,France,Brest
+1820,-0.58,44.84,France,Bordeaux
+1820,0.2,48.0,France,Le Mans
+1820,0.2,49.52,France,Le Havre
+1820,0.68,47.42,France,Tours
+1820,1.09,49.43,France,Rouen
+1820,1.44,43.6,France,Toulouse
+1820,1.49,48.44,France,Chartres
+1820,1.87,50.93,France,Calais
+1820,1.9,47.91,France,Orleans
+1820,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1820,2.29,49.89,France,Amiens
+1820,2.35,48.86,France,Paris
+1820,2.74,50.29,France,Arras
+1820,2.86,50.43,France,Lens
+1820,2.87,50.1,France,Bapaume
+1820,2.95,49.94,France,Peronne
+1820,3.0,49.6,France,Noyon
+1820,3.06,50.63,France,Lille
+1820,3.62,49.56,France,Laon
+1820,4.03,49.25,France,Reims
+1820,4.08,48.29,France,Troyes
+1820,4.71,49.76,France,Mezieres
+1820,4.84,45.76,France,Lyon
+1820,5.37,49.15,France,Verdun
+1820,5.42,43.32,France,Marseille
+1820,5.56,48.89,France,Saint-Mihiel
+1820,5.93,49.25,France,Briey
+1820,6.02,47.24,France,Besancon
+1820,6.07,46.438,Switzerland,Dappes
+1820,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1820,6.08,46.23,Switzerland,Meyrin
+1820,6.116,46.497,France,Noirmont (bosco)
+1820,6.145,46.2,Switzerland,Ginevra
+1820,6.15,46.285,Switzerland,Versoix
+1820,6.17,48.68,France,Nancy
+1820,6.17,49.11,France,Metz
+1820,6.65,46.54,Switzerland,Losanna
+1820,6.85,47.64,France,Belfort
+1820,6.9,47.01,Switzerland,Neuchatel
+1820,7.05,48.73,France,Sarrebourg
+1820,7.07,47.41,Switzerland,Porrentruy
+1820,7.08,47.81,France,Thann
+1820,7.22,48.48,France,Schirmeck
+1820,7.24,47.14,Switzerland,Bienne
+1820,7.25,47.62,France,Altkirch
+1820,7.34,47.75,France,Mulhouse
+1820,7.35,47.365,Switzerland,Delemont
+1820,7.36,46.23,Switzerland,Sion
+1820,7.36,48.08,France,Colmar
+1820,7.405,43.742,Monaco,Monaco
+1820,7.45,46.95,Switzerland,Berna
+1820,7.47,43.775,Monaco,Roccabruna
+1820,7.6,47.55,Switzerland,Basilea
+1820,7.625,47.497,Switzerland,Arlesheim
+1820,7.72,48.57,France,Strasbourg
+1820,7.82,47.53,Switzerland,Rheinfelden
+1820,8.54,47.38,Switzerland,Zurigo
+1820,8.6,47.71,Switzerland,Sciaffusa
+1820,8.78,41.95,France,Ajaccio
+1820,8.95,46.03,Switzerland,Lugano
+1820,9.37,47.42,Switzerland,San Gallo
+1820,9.53,46.85,Switzerland,Coira
+1820,10.26,46.765,Switzerland,Tarasp
+1825,-4.45,48.42,France,Brest
+1825,-0.58,44.84,France,Bordeaux
+1825,0.2,48.0,France,Le Mans
+1825,0.2,49.52,France,Le Havre
+1825,0.68,47.42,France,Tours
+1825,1.09,49.43,France,Rouen
+1825,1.44,43.6,France,Toulouse
+1825,1.49,48.44,France,Chartres
+1825,1.87,50.93,France,Calais
+1825,1.9,47.91,France,Orleans
+1825,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1825,2.29,49.89,France,Amiens
+1825,2.35,48.86,France,Paris
+1825,2.74,50.29,France,Arras
+1825,2.86,50.43,France,Lens
+1825,2.87,50.1,France,Bapaume
+1825,2.95,49.94,France,Peronne
+1825,3.0,49.6,France,Noyon
+1825,3.06,50.63,France,Lille
+1825,3.62,49.56,France,Laon
+1825,4.03,49.25,France,Reims
+1825,4.08,48.29,France,Troyes
+1825,4.71,49.76,France,Mezieres
+1825,4.84,45.76,France,Lyon
+1825,5.37,49.15,France,Verdun
+1825,5.42,43.32,France,Marseille
+1825,5.56,48.89,France,Saint-Mihiel
+1825,5.93,49.25,France,Briey
+1825,6.02,47.24,France,Besancon
+1825,6.07,46.438,Switzerland,Dappes
+1825,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1825,6.08,46.23,Switzerland,Meyrin
+1825,6.116,46.497,France,Noirmont (bosco)
+1825,6.145,46.2,Switzerland,Ginevra
+1825,6.15,46.285,Switzerland,Versoix
+1825,6.17,48.68,France,Nancy
+1825,6.17,49.11,France,Metz
+1825,6.65,46.54,Switzerland,Losanna
+1825,6.85,47.64,France,Belfort
+1825,6.9,47.01,Switzerland,Neuchatel
+1825,7.05,48.73,France,Sarrebourg
+1825,7.07,47.41,Switzerland,Porrentruy
+1825,7.08,47.81,France,Thann
+1825,7.22,48.48,France,Schirmeck
+1825,7.24,47.14,Switzerland,Bienne
+1825,7.25,47.62,France,Altkirch
+1825,7.34,47.75,France,Mulhouse
+1825,7.35,47.365,Switzerland,Delemont
+1825,7.36,46.23,Switzerland,Sion
+1825,7.36,48.08,France,Colmar
+1825,7.405,43.742,Monaco,Monaco
+1825,7.45,46.95,Switzerland,Berna
+1825,7.47,43.775,Monaco,Roccabruna
+1825,7.6,47.55,Switzerland,Basilea
+1825,7.625,47.497,Switzerland,Arlesheim
+1825,7.72,48.57,France,Strasbourg
+1825,7.82,47.53,Switzerland,Rheinfelden
+1825,8.54,47.38,Switzerland,Zurigo
+1825,8.6,47.71,Switzerland,Sciaffusa
+1825,8.78,41.95,France,Ajaccio
+1825,8.95,46.03,Switzerland,Lugano
+1825,9.37,47.42,Switzerland,San Gallo
+1825,9.53,46.85,Switzerland,Coira
+1825,10.26,46.765,Switzerland,Tarasp
+1830,-4.45,48.42,France,Brest
+1830,-0.58,44.84,France,Bordeaux
+1830,0.2,48.0,France,Le Mans
+1830,0.2,49.52,France,Le Havre
+1830,0.68,47.42,France,Tours
+1830,1.09,49.43,France,Rouen
+1830,1.44,43.6,France,Toulouse
+1830,1.49,48.44,France,Chartres
+1830,1.87,50.93,France,Calais
+1830,1.9,47.91,France,Orleans
+1830,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1830,2.29,49.89,France,Amiens
+1830,2.35,48.86,France,Paris
+1830,2.74,50.29,France,Arras
+1830,2.86,50.43,France,Lens
+1830,2.87,50.1,France,Bapaume
+1830,2.95,49.94,France,Peronne
+1830,3.0,49.6,France,Noyon
+1830,3.06,50.63,France,Lille
+1830,3.62,49.56,France,Laon
+1830,4.03,49.25,France,Reims
+1830,4.08,48.29,France,Troyes
+1830,4.71,49.76,France,Mezieres
+1830,4.84,45.76,France,Lyon
+1830,5.37,49.15,France,Verdun
+1830,5.42,43.32,France,Marseille
+1830,5.56,48.89,France,Saint-Mihiel
+1830,5.93,49.25,France,Briey
+1830,6.02,47.24,France,Besancon
+1830,6.07,46.438,Switzerland,Dappes
+1830,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1830,6.08,46.23,Switzerland,Meyrin
+1830,6.116,46.497,France,Noirmont (bosco)
+1830,6.145,46.2,Switzerland,Ginevra
+1830,6.15,46.285,Switzerland,Versoix
+1830,6.17,48.68,France,Nancy
+1830,6.17,49.11,France,Metz
+1830,6.65,46.54,Switzerland,Losanna
+1830,6.85,47.64,France,Belfort
+1830,6.9,47.01,Switzerland,Neuchatel
+1830,7.05,48.73,France,Sarrebourg
+1830,7.07,47.41,Switzerland,Porrentruy
+1830,7.08,47.81,France,Thann
+1830,7.22,48.48,France,Schirmeck
+1830,7.24,47.14,Switzerland,Bienne
+1830,7.25,47.62,France,Altkirch
+1830,7.34,47.75,France,Mulhouse
+1830,7.35,47.365,Switzerland,Delemont
+1830,7.36,46.23,Switzerland,Sion
+1830,7.36,48.08,France,Colmar
+1830,7.405,43.742,Monaco,Monaco
+1830,7.45,46.95,Switzerland,Berna
+1830,7.47,43.775,Monaco,Roccabruna
+1830,7.6,47.55,Switzerland,Basilea
+1830,7.625,47.497,Switzerland,Arlesheim
+1830,7.72,48.57,France,Strasbourg
+1830,7.82,47.53,Switzerland,Rheinfelden
+1830,8.54,47.38,Switzerland,Zurigo
+1830,8.6,47.71,Switzerland,Sciaffusa
+1830,8.78,41.95,France,Ajaccio
+1830,8.95,46.03,Switzerland,Lugano
+1830,9.37,47.42,Switzerland,San Gallo
+1830,9.53,46.85,Switzerland,Coira
+1830,10.26,46.765,Switzerland,Tarasp
+1835,-4.45,48.42,France,Brest
+1835,-0.58,44.84,France,Bordeaux
+1835,0.2,48.0,France,Le Mans
+1835,0.2,49.52,France,Le Havre
+1835,0.68,47.42,France,Tours
+1835,1.09,49.43,France,Rouen
+1835,1.44,43.6,France,Toulouse
+1835,1.49,48.44,France,Chartres
+1835,1.87,50.93,France,Calais
+1835,1.9,47.91,France,Orleans
+1835,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1835,2.29,49.89,France,Amiens
+1835,2.35,48.86,France,Paris
+1835,2.74,50.29,France,Arras
+1835,2.86,50.43,France,Lens
+1835,2.87,50.1,France,Bapaume
+1835,2.95,49.94,France,Peronne
+1835,3.0,49.6,France,Noyon
+1835,3.06,50.63,France,Lille
+1835,3.62,49.56,France,Laon
+1835,4.03,49.25,France,Reims
+1835,4.08,48.29,France,Troyes
+1835,4.71,49.76,France,Mezieres
+1835,4.84,45.76,France,Lyon
+1835,5.37,49.15,France,Verdun
+1835,5.42,43.32,France,Marseille
+1835,5.56,48.89,France,Saint-Mihiel
+1835,5.93,49.25,France,Briey
+1835,6.02,47.24,France,Besancon
+1835,6.07,46.438,Switzerland,Dappes
+1835,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1835,6.08,46.23,Switzerland,Meyrin
+1835,6.116,46.497,France,Noirmont (bosco)
+1835,6.145,46.2,Switzerland,Ginevra
+1835,6.15,46.285,Switzerland,Versoix
+1835,6.17,48.68,France,Nancy
+1835,6.17,49.11,France,Metz
+1835,6.65,46.54,Switzerland,Losanna
+1835,6.85,47.64,France,Belfort
+1835,6.9,47.01,Switzerland,Neuchatel
+1835,7.05,48.73,France,Sarrebourg
+1835,7.07,47.41,Switzerland,Porrentruy
+1835,7.08,47.81,France,Thann
+1835,7.22,48.48,France,Schirmeck
+1835,7.24,47.14,Switzerland,Bienne
+1835,7.25,47.62,France,Altkirch
+1835,7.34,47.75,France,Mulhouse
+1835,7.35,47.365,Switzerland,Delemont
+1835,7.36,46.23,Switzerland,Sion
+1835,7.36,48.08,France,Colmar
+1835,7.405,43.742,Monaco,Monaco
+1835,7.45,46.95,Switzerland,Berna
+1835,7.47,43.775,Monaco,Roccabruna
+1835,7.6,47.55,Switzerland,Basilea
+1835,7.625,47.497,Switzerland,Arlesheim
+1835,7.72,48.57,France,Strasbourg
+1835,7.82,47.53,Switzerland,Rheinfelden
+1835,8.54,47.38,Switzerland,Zurigo
+1835,8.6,47.71,Switzerland,Sciaffusa
+1835,8.78,41.95,France,Ajaccio
+1835,8.95,46.03,Switzerland,Lugano
+1835,9.37,47.42,Switzerland,San Gallo
+1835,9.53,46.85,Switzerland,Coira
+1835,10.26,46.765,Switzerland,Tarasp
+1840,-4.45,48.42,France,Brest
+1840,-0.58,44.84,France,Bordeaux
+1840,0.2,48.0,France,Le Mans
+1840,0.2,49.52,France,Le Havre
+1840,0.68,47.42,France,Tours
+1840,1.09,49.43,France,Rouen
+1840,1.44,43.6,France,Toulouse
+1840,1.49,48.44,France,Chartres
+1840,1.87,50.93,France,Calais
+1840,1.9,47.91,France,Orleans
+1840,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1840,2.29,49.89,France,Amiens
+1840,2.35,48.86,France,Paris
+1840,2.74,50.29,France,Arras
+1840,2.86,50.43,France,Lens
+1840,2.87,50.1,France,Bapaume
+1840,2.95,49.94,France,Peronne
+1840,3.0,49.6,France,Noyon
+1840,3.06,50.63,France,Lille
+1840,3.62,49.56,France,Laon
+1840,4.03,49.25,France,Reims
+1840,4.08,48.29,France,Troyes
+1840,4.71,49.76,France,Mezieres
+1840,4.84,45.76,France,Lyon
+1840,5.37,49.15,France,Verdun
+1840,5.42,43.32,France,Marseille
+1840,5.56,48.89,France,Saint-Mihiel
+1840,5.93,49.25,France,Briey
+1840,6.02,47.24,France,Besancon
+1840,6.07,46.438,Switzerland,Dappes
+1840,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1840,6.08,46.23,Switzerland,Meyrin
+1840,6.116,46.497,France,Noirmont (bosco)
+1840,6.145,46.2,Switzerland,Ginevra
+1840,6.15,46.285,Switzerland,Versoix
+1840,6.17,48.68,France,Nancy
+1840,6.17,49.11,France,Metz
+1840,6.65,46.54,Switzerland,Losanna
+1840,6.85,47.64,France,Belfort
+1840,6.9,47.01,Switzerland,Neuchatel
+1840,7.05,48.73,France,Sarrebourg
+1840,7.07,47.41,Switzerland,Porrentruy
+1840,7.08,47.81,France,Thann
+1840,7.22,48.48,France,Schirmeck
+1840,7.24,47.14,Switzerland,Bienne
+1840,7.25,47.62,France,Altkirch
+1840,7.34,47.75,France,Mulhouse
+1840,7.35,47.365,Switzerland,Delemont
+1840,7.36,46.23,Switzerland,Sion
+1840,7.36,48.08,France,Colmar
+1840,7.405,43.742,Monaco,Monaco
+1840,7.45,46.95,Switzerland,Berna
+1840,7.47,43.775,Monaco,Roccabruna
+1840,7.6,47.55,Switzerland,Basilea
+1840,7.625,47.497,Switzerland,Arlesheim
+1840,7.72,48.57,France,Strasbourg
+1840,7.82,47.53,Switzerland,Rheinfelden
+1840,8.54,47.38,Switzerland,Zurigo
+1840,8.6,47.71,Switzerland,Sciaffusa
+1840,8.78,41.95,France,Ajaccio
+1840,8.95,46.03,Switzerland,Lugano
+1840,9.37,47.42,Switzerland,San Gallo
+1840,9.53,46.85,Switzerland,Coira
+1840,10.26,46.765,Switzerland,Tarasp
+1845,-4.45,48.42,France,Brest
+1845,-0.58,44.84,France,Bordeaux
+1845,0.2,48.0,France,Le Mans
+1845,0.2,49.52,France,Le Havre
+1845,0.68,47.42,France,Tours
+1845,1.09,49.43,France,Rouen
+1845,1.44,43.6,France,Toulouse
+1845,1.49,48.44,France,Chartres
+1845,1.87,50.93,France,Calais
+1845,1.9,47.91,France,Orleans
+1845,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1845,2.29,49.89,France,Amiens
+1845,2.35,48.86,France,Paris
+1845,2.74,50.29,France,Arras
+1845,2.86,50.43,France,Lens
+1845,2.87,50.1,France,Bapaume
+1845,2.95,49.94,France,Peronne
+1845,3.0,49.6,France,Noyon
+1845,3.06,50.63,France,Lille
+1845,3.62,49.56,France,Laon
+1845,4.03,49.25,France,Reims
+1845,4.08,48.29,France,Troyes
+1845,4.71,49.76,France,Mezieres
+1845,4.84,45.76,France,Lyon
+1845,5.37,49.15,France,Verdun
+1845,5.42,43.32,France,Marseille
+1845,5.56,48.89,France,Saint-Mihiel
+1845,5.93,49.25,France,Briey
+1845,6.02,47.24,France,Besancon
+1845,6.07,46.438,Switzerland,Dappes
+1845,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1845,6.08,46.23,Switzerland,Meyrin
+1845,6.116,46.497,France,Noirmont (bosco)
+1845,6.145,46.2,Switzerland,Ginevra
+1845,6.15,46.285,Switzerland,Versoix
+1845,6.17,48.68,France,Nancy
+1845,6.17,49.11,France,Metz
+1845,6.65,46.54,Switzerland,Losanna
+1845,6.85,47.64,France,Belfort
+1845,6.9,47.01,Switzerland,Neuchatel
+1845,7.05,48.73,France,Sarrebourg
+1845,7.07,47.41,Switzerland,Porrentruy
+1845,7.08,47.81,France,Thann
+1845,7.22,48.48,France,Schirmeck
+1845,7.24,47.14,Switzerland,Bienne
+1845,7.25,47.62,France,Altkirch
+1845,7.34,47.75,France,Mulhouse
+1845,7.35,47.365,Switzerland,Delemont
+1845,7.36,46.23,Switzerland,Sion
+1845,7.36,48.08,France,Colmar
+1845,7.405,43.742,Monaco,Monaco
+1845,7.45,46.95,Switzerland,Berna
+1845,7.47,43.775,Monaco,Roccabruna
+1845,7.6,47.55,Switzerland,Basilea
+1845,7.625,47.497,Switzerland,Arlesheim
+1845,7.72,48.57,France,Strasbourg
+1845,7.82,47.53,Switzerland,Rheinfelden
+1845,8.54,47.38,Switzerland,Zurigo
+1845,8.6,47.71,Switzerland,Sciaffusa
+1845,8.78,41.95,France,Ajaccio
+1845,8.95,46.03,Switzerland,Lugano
+1845,9.37,47.42,Switzerland,San Gallo
+1845,9.53,46.85,Switzerland,Coira
+1845,10.26,46.765,Switzerland,Tarasp
+1850,-4.45,48.42,France,Brest
+1850,-0.58,44.84,France,Bordeaux
+1850,0.2,48.0,France,Le Mans
+1850,0.2,49.52,France,Le Havre
+1850,0.68,47.42,France,Tours
+1850,1.09,49.43,France,Rouen
+1850,1.44,43.6,France,Toulouse
+1850,1.49,48.44,France,Chartres
+1850,1.87,50.93,France,Calais
+1850,1.9,47.91,France,Orleans
+1850,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1850,2.29,49.89,France,Amiens
+1850,2.35,48.86,France,Paris
+1850,2.74,50.29,France,Arras
+1850,2.86,50.43,France,Lens
+1850,2.87,50.1,France,Bapaume
+1850,2.95,49.94,France,Peronne
+1850,3.0,49.6,France,Noyon
+1850,3.06,50.63,France,Lille
+1850,3.62,49.56,France,Laon
+1850,4.03,49.25,France,Reims
+1850,4.08,48.29,France,Troyes
+1850,4.71,49.76,France,Mezieres
+1850,4.84,45.76,France,Lyon
+1850,5.37,49.15,France,Verdun
+1850,5.42,43.32,France,Marseille
+1850,5.56,48.89,France,Saint-Mihiel
+1850,5.93,49.25,France,Briey
+1850,6.02,47.24,France,Besancon
+1850,6.07,46.438,Switzerland,Dappes
+1850,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1850,6.08,46.23,Switzerland,Meyrin
+1850,6.116,46.497,France,Noirmont (bosco)
+1850,6.145,46.2,Switzerland,Ginevra
+1850,6.15,46.285,Switzerland,Versoix
+1850,6.17,48.68,France,Nancy
+1850,6.17,49.11,France,Metz
+1850,6.65,46.54,Switzerland,Losanna
+1850,6.85,47.64,France,Belfort
+1850,6.9,47.01,Switzerland,Neuchatel
+1850,7.05,48.73,France,Sarrebourg
+1850,7.07,47.41,Switzerland,Porrentruy
+1850,7.08,47.81,France,Thann
+1850,7.22,48.48,France,Schirmeck
+1850,7.24,47.14,Switzerland,Bienne
+1850,7.25,47.62,France,Altkirch
+1850,7.34,47.75,France,Mulhouse
+1850,7.35,47.365,Switzerland,Delemont
+1850,7.36,46.23,Switzerland,Sion
+1850,7.36,48.08,France,Colmar
+1850,7.405,43.742,Monaco,Monaco
+1850,7.45,46.95,Switzerland,Berna
+1850,7.47,43.775,Kingdom of Sardinia,Roccabruna
+1850,7.6,47.55,Switzerland,Basilea
+1850,7.625,47.497,Switzerland,Arlesheim
+1850,7.72,48.57,France,Strasbourg
+1850,7.82,47.53,Switzerland,Rheinfelden
+1850,8.54,47.38,Switzerland,Zurigo
+1850,8.6,47.71,Switzerland,Sciaffusa
+1850,8.78,41.95,France,Ajaccio
+1850,8.95,46.03,Switzerland,Lugano
+1850,9.37,47.42,Switzerland,San Gallo
+1850,9.53,46.85,Switzerland,Coira
+1850,10.26,46.765,Switzerland,Tarasp
+1855,-4.45,48.42,France,Brest
+1855,-0.58,44.84,France,Bordeaux
+1855,0.2,48.0,France,Le Mans
+1855,0.2,49.52,France,Le Havre
+1855,0.68,47.42,France,Tours
+1855,1.09,49.43,France,Rouen
+1855,1.44,43.6,France,Toulouse
+1855,1.49,48.44,France,Chartres
+1855,1.87,50.93,France,Calais
+1855,1.9,47.91,France,Orleans
+1855,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1855,2.29,49.89,France,Amiens
+1855,2.35,48.86,France,Paris
+1855,2.74,50.29,France,Arras
+1855,2.86,50.43,France,Lens
+1855,2.87,50.1,France,Bapaume
+1855,2.95,49.94,France,Peronne
+1855,3.0,49.6,France,Noyon
+1855,3.06,50.63,France,Lille
+1855,3.62,49.56,France,Laon
+1855,4.03,49.25,France,Reims
+1855,4.08,48.29,France,Troyes
+1855,4.71,49.76,France,Mezieres
+1855,4.84,45.76,France,Lyon
+1855,5.37,49.15,France,Verdun
+1855,5.42,43.32,France,Marseille
+1855,5.56,48.89,France,Saint-Mihiel
+1855,5.93,49.25,France,Briey
+1855,6.02,47.24,France,Besancon
+1855,6.07,46.438,Switzerland,Dappes
+1855,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1855,6.08,46.23,Switzerland,Meyrin
+1855,6.116,46.497,France,Noirmont (bosco)
+1855,6.145,46.2,Switzerland,Ginevra
+1855,6.15,46.285,Switzerland,Versoix
+1855,6.17,48.68,France,Nancy
+1855,6.17,49.11,France,Metz
+1855,6.65,46.54,Switzerland,Losanna
+1855,6.85,47.64,France,Belfort
+1855,6.9,47.01,Switzerland,Neuchatel
+1855,7.05,48.73,France,Sarrebourg
+1855,7.07,47.41,Switzerland,Porrentruy
+1855,7.08,47.81,France,Thann
+1855,7.22,48.48,France,Schirmeck
+1855,7.24,47.14,Switzerland,Bienne
+1855,7.25,47.62,France,Altkirch
+1855,7.34,47.75,France,Mulhouse
+1855,7.35,47.365,Switzerland,Delemont
+1855,7.36,46.23,Switzerland,Sion
+1855,7.36,48.08,France,Colmar
+1855,7.405,43.742,Monaco,Monaco
+1855,7.45,46.95,Switzerland,Berna
+1855,7.47,43.775,Kingdom of Sardinia,Roccabruna
+1855,7.6,47.55,Switzerland,Basilea
+1855,7.625,47.497,Switzerland,Arlesheim
+1855,7.72,48.57,France,Strasbourg
+1855,7.82,47.53,Switzerland,Rheinfelden
+1855,8.54,47.38,Switzerland,Zurigo
+1855,8.6,47.71,Switzerland,Sciaffusa
+1855,8.78,41.95,France,Ajaccio
+1855,8.95,46.03,Switzerland,Lugano
+1855,9.37,47.42,Switzerland,San Gallo
+1855,9.53,46.85,Switzerland,Coira
+1855,10.26,46.765,Switzerland,Tarasp
+1860,-4.45,48.42,France,Brest
+1860,-0.58,44.84,France,Bordeaux
+1860,0.2,48.0,France,Le Mans
+1860,0.2,49.52,France,Le Havre
+1860,0.68,47.42,France,Tours
+1860,1.09,49.43,France,Rouen
+1860,1.44,43.6,France,Toulouse
+1860,1.49,48.44,France,Chartres
+1860,1.87,50.93,France,Calais
+1860,1.9,47.91,France,Orleans
+1860,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1860,2.29,49.89,France,Amiens
+1860,2.35,48.86,France,Paris
+1860,2.74,50.29,France,Arras
+1860,2.86,50.43,France,Lens
+1860,2.87,50.1,France,Bapaume
+1860,2.95,49.94,France,Peronne
+1860,3.0,49.6,France,Noyon
+1860,3.06,50.63,France,Lille
+1860,3.62,49.56,France,Laon
+1860,4.03,49.25,France,Reims
+1860,4.08,48.29,France,Troyes
+1860,4.71,49.76,France,Mezieres
+1860,4.84,45.76,France,Lyon
+1860,5.37,49.15,France,Verdun
+1860,5.42,43.32,France,Marseille
+1860,5.56,48.89,France,Saint-Mihiel
+1860,5.93,49.25,France,Briey
+1860,6.02,47.24,France,Besancon
+1860,6.07,46.438,Switzerland,Dappes
+1860,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1860,6.08,46.23,Switzerland,Meyrin
+1860,6.116,46.497,France,Noirmont (bosco)
+1860,6.145,46.2,Switzerland,Ginevra
+1860,6.15,46.285,Switzerland,Versoix
+1860,6.17,48.68,France,Nancy
+1860,6.17,49.11,France,Metz
+1860,6.65,46.54,Switzerland,Losanna
+1860,6.85,47.64,France,Belfort
+1860,6.9,47.01,Switzerland,Neuchatel
+1860,7.05,48.73,France,Sarrebourg
+1860,7.07,47.41,Switzerland,Porrentruy
+1860,7.08,47.81,France,Thann
+1860,7.22,48.48,France,Schirmeck
+1860,7.24,47.14,Switzerland,Bienne
+1860,7.25,47.62,France,Altkirch
+1860,7.34,47.75,France,Mulhouse
+1860,7.35,47.365,Switzerland,Delemont
+1860,7.36,46.23,Switzerland,Sion
+1860,7.36,48.08,France,Colmar
+1860,7.405,43.742,Monaco,Monaco
+1860,7.45,46.95,Switzerland,Berna
+1860,7.47,43.775,France,Roccabruna
+1860,7.6,47.55,Switzerland,Basilea
+1860,7.625,47.497,Switzerland,Arlesheim
+1860,7.72,48.57,France,Strasbourg
+1860,7.82,47.53,Switzerland,Rheinfelden
+1860,8.54,47.38,Switzerland,Zurigo
+1860,8.6,47.71,Switzerland,Sciaffusa
+1860,8.78,41.95,France,Ajaccio
+1860,8.95,46.03,Switzerland,Lugano
+1860,9.37,47.42,Switzerland,San Gallo
+1860,9.53,46.85,Switzerland,Coira
+1860,10.26,46.765,Switzerland,Tarasp
+1865,-4.45,48.42,France,Brest
+1865,-0.58,44.84,France,Bordeaux
+1865,0.2,48.0,France,Le Mans
+1865,0.2,49.52,France,Le Havre
+1865,0.68,47.42,France,Tours
+1865,1.09,49.43,France,Rouen
+1865,1.44,43.6,France,Toulouse
+1865,1.49,48.44,France,Chartres
+1865,1.87,50.93,France,Calais
+1865,1.9,47.91,France,Orleans
+1865,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1865,2.29,49.89,France,Amiens
+1865,2.35,48.86,France,Paris
+1865,2.74,50.29,France,Arras
+1865,2.86,50.43,France,Lens
+1865,2.87,50.1,France,Bapaume
+1865,2.95,49.94,France,Peronne
+1865,3.0,49.6,France,Noyon
+1865,3.06,50.63,France,Lille
+1865,3.62,49.56,France,Laon
+1865,4.03,49.25,France,Reims
+1865,4.08,48.29,France,Troyes
+1865,4.71,49.76,France,Mezieres
+1865,4.84,45.76,France,Lyon
+1865,5.37,49.15,France,Verdun
+1865,5.42,43.32,France,Marseille
+1865,5.56,48.89,France,Saint-Mihiel
+1865,5.93,49.25,France,Briey
+1865,6.02,47.24,France,Besancon
+1865,6.07,46.438,France,Dappes
+1865,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1865,6.08,46.23,Switzerland,Meyrin
+1865,6.116,46.497,Switzerland,Noirmont (bosco)
+1865,6.145,46.2,Switzerland,Ginevra
+1865,6.15,46.285,Switzerland,Versoix
+1865,6.17,48.68,France,Nancy
+1865,6.17,49.11,France,Metz
+1865,6.65,46.54,Switzerland,Losanna
+1865,6.85,47.64,France,Belfort
+1865,6.9,47.01,Switzerland,Neuchatel
+1865,7.05,48.73,France,Sarrebourg
+1865,7.07,47.41,Switzerland,Porrentruy
+1865,7.08,47.81,France,Thann
+1865,7.22,48.48,France,Schirmeck
+1865,7.24,47.14,Switzerland,Bienne
+1865,7.25,47.62,France,Altkirch
+1865,7.34,47.75,France,Mulhouse
+1865,7.35,47.365,Switzerland,Delemont
+1865,7.36,46.23,Switzerland,Sion
+1865,7.36,48.08,France,Colmar
+1865,7.405,43.742,Monaco,Monaco
+1865,7.45,46.95,Switzerland,Berna
+1865,7.47,43.775,France,Roccabruna
+1865,7.6,47.55,Switzerland,Basilea
+1865,7.625,47.497,Switzerland,Arlesheim
+1865,7.72,48.57,France,Strasbourg
+1865,7.82,47.53,Switzerland,Rheinfelden
+1865,8.54,47.38,Switzerland,Zurigo
+1865,8.6,47.71,Switzerland,Sciaffusa
+1865,8.78,41.95,France,Ajaccio
+1865,8.95,46.03,Switzerland,Lugano
+1865,9.37,47.42,Switzerland,San Gallo
+1865,9.53,46.85,Switzerland,Coira
+1865,10.26,46.765,Switzerland,Tarasp
+1870,-4.45,48.42,France,Brest
+1870,-0.58,44.84,France,Bordeaux
+1870,0.2,48.0,France,Le Mans
+1870,0.2,49.52,France,Le Havre
+1870,0.68,47.42,France,Tours
+1870,1.09,49.43,France (German-occupied zone),Rouen
+1870,1.44,43.6,France,Toulouse
+1870,1.49,48.44,France (German-occupied zone),Chartres
+1870,1.87,50.93,France,Calais
+1870,1.9,47.91,France (German-occupied zone),Orleans
+1870,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1870,2.29,49.89,France (German-occupied zone),Amiens
+1870,2.35,48.86,France,Paris
+1870,2.74,50.29,France,Arras
+1870,2.86,50.43,France,Lens
+1870,2.87,50.1,France,Bapaume
+1870,2.95,49.94,France (German-occupied zone),Peronne
+1870,3.0,49.6,France (German-occupied zone),Noyon
+1870,3.06,50.63,France,Lille
+1870,3.62,49.56,France (German-occupied zone),Laon
+1870,4.03,49.25,France (German-occupied zone),Reims
+1870,4.08,48.29,France (German-occupied zone),Troyes
+1870,4.71,49.76,France (German-occupied zone),Mezieres
+1870,4.84,45.76,France,Lyon
+1870,5.37,49.15,France (German-occupied zone),Verdun
+1870,5.42,43.32,France,Marseille
+1870,5.56,48.89,France (German-occupied zone),Saint-Mihiel
+1870,5.93,49.25,France (German-occupied zone),Briey
+1870,6.02,47.24,France,Besancon
+1870,6.07,46.438,France,Dappes
+1870,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1870,6.08,46.23,Switzerland,Meyrin
+1870,6.116,46.497,Switzerland,Noirmont (bosco)
+1870,6.145,46.2,Switzerland,Ginevra
+1870,6.15,46.285,Switzerland,Versoix
+1870,6.17,48.68,France (German-occupied zone),Nancy
+1870,6.17,49.11,Alsace-Lorraine (German-occupied),Metz
+1870,6.65,46.54,Switzerland,Losanna
+1870,6.85,47.64,France,Belfort
+1870,6.9,47.01,Switzerland,Neuchatel
+1870,7.05,48.73,Alsace-Lorraine (German-occupied),Sarrebourg
+1870,7.07,47.41,Switzerland,Porrentruy
+1870,7.08,47.81,Alsace-Lorraine (German-occupied),Thann
+1870,7.22,48.48,Alsace-Lorraine (German-occupied),Schirmeck
+1870,7.24,47.14,Switzerland,Bienne
+1870,7.25,47.62,Alsace-Lorraine (German-occupied),Altkirch
+1870,7.34,47.75,Alsace-Lorraine (German-occupied),Mulhouse
+1870,7.35,47.365,Switzerland,Delemont
+1870,7.36,46.23,Switzerland,Sion
+1870,7.36,48.08,Alsace-Lorraine (German-occupied),Colmar
+1870,7.405,43.742,Monaco,Monaco
+1870,7.45,46.95,Switzerland,Berna
+1870,7.47,43.775,France,Roccabruna
+1870,7.6,47.55,Switzerland,Basilea
+1870,7.625,47.497,Switzerland,Arlesheim
+1870,7.72,48.57,Alsace-Lorraine (German-occupied),Strasbourg
+1870,7.82,47.53,Switzerland,Rheinfelden
+1870,8.54,47.38,Switzerland,Zurigo
+1870,8.6,47.71,Switzerland,Sciaffusa
+1870,8.78,41.95,France,Ajaccio
+1870,8.95,46.03,Switzerland,Lugano
+1870,9.37,47.42,Switzerland,San Gallo
+1870,9.53,46.85,Switzerland,Coira
+1870,10.26,46.765,Switzerland,Tarasp
+1875,-4.45,48.42,France,Brest
+1875,-0.58,44.84,France,Bordeaux
+1875,0.2,48.0,France,Le Mans
+1875,0.2,49.52,France,Le Havre
+1875,0.68,47.42,France,Tours
+1875,1.09,49.43,France,Rouen
+1875,1.44,43.6,France,Toulouse
+1875,1.49,48.44,France,Chartres
+1875,1.87,50.93,France,Calais
+1875,1.9,47.91,France,Orleans
+1875,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1875,2.29,49.89,France,Amiens
+1875,2.35,48.86,France,Paris
+1875,2.74,50.29,France,Arras
+1875,2.86,50.43,France,Lens
+1875,2.87,50.1,France,Bapaume
+1875,2.95,49.94,France,Peronne
+1875,3.0,49.6,France,Noyon
+1875,3.06,50.63,France,Lille
+1875,3.62,49.56,France,Laon
+1875,4.03,49.25,France,Reims
+1875,4.08,48.29,France,Troyes
+1875,4.71,49.76,France,Mezieres
+1875,4.84,45.76,France,Lyon
+1875,5.37,49.15,France,Verdun
+1875,5.42,43.32,France,Marseille
+1875,5.56,48.89,France,Saint-Mihiel
+1875,5.93,49.25,France,Briey
+1875,6.02,47.24,France,Besancon
+1875,6.07,46.438,France,Dappes
+1875,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1875,6.08,46.23,Switzerland,Meyrin
+1875,6.116,46.497,Switzerland,Noirmont (bosco)
+1875,6.145,46.2,Switzerland,Ginevra
+1875,6.15,46.285,Switzerland,Versoix
+1875,6.17,48.68,France,Nancy
+1875,6.17,49.11,German Empire,Metz
+1875,6.65,46.54,Switzerland,Losanna
+1875,6.85,47.64,France,Belfort
+1875,6.9,47.01,Switzerland,Neuchatel
+1875,7.05,48.73,German Empire,Sarrebourg
+1875,7.07,47.41,Switzerland,Porrentruy
+1875,7.08,47.81,German Empire,Thann
+1875,7.22,48.48,German Empire,Schirmeck
+1875,7.24,47.14,Switzerland,Bienne
+1875,7.25,47.62,German Empire,Altkirch
+1875,7.34,47.75,German Empire,Mulhouse
+1875,7.35,47.365,Switzerland,Delemont
+1875,7.36,46.23,Switzerland,Sion
+1875,7.36,48.08,German Empire,Colmar
+1875,7.405,43.742,Monaco,Monaco
+1875,7.45,46.95,Switzerland,Berna
+1875,7.47,43.775,France,Roccabruna
+1875,7.6,47.55,Switzerland,Basilea
+1875,7.625,47.497,Switzerland,Arlesheim
+1875,7.72,48.57,German Empire,Strasbourg
+1875,7.82,47.53,Switzerland,Rheinfelden
+1875,8.54,47.38,Switzerland,Zurigo
+1875,8.6,47.71,Switzerland,Sciaffusa
+1875,8.78,41.95,France,Ajaccio
+1875,8.95,46.03,Switzerland,Lugano
+1875,9.37,47.42,Switzerland,San Gallo
+1875,9.53,46.85,Switzerland,Coira
+1875,10.26,46.765,Switzerland,Tarasp
+1880,-4.45,48.42,France,Brest
+1880,-0.58,44.84,France,Bordeaux
+1880,0.2,48.0,France,Le Mans
+1880,0.2,49.52,France,Le Havre
+1880,0.68,47.42,France,Tours
+1880,1.09,49.43,France,Rouen
+1880,1.44,43.6,France,Toulouse
+1880,1.49,48.44,France,Chartres
+1880,1.87,50.93,France,Calais
+1880,1.9,47.91,France,Orleans
+1880,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1880,2.29,49.89,France,Amiens
+1880,2.35,48.86,France,Paris
+1880,2.74,50.29,France,Arras
+1880,2.86,50.43,France,Lens
+1880,2.87,50.1,France,Bapaume
+1880,2.95,49.94,France,Peronne
+1880,3.0,49.6,France,Noyon
+1880,3.06,50.63,France,Lille
+1880,3.62,49.56,France,Laon
+1880,4.03,49.25,France,Reims
+1880,4.08,48.29,France,Troyes
+1880,4.71,49.76,France,Mezieres
+1880,4.84,45.76,France,Lyon
+1880,5.37,49.15,France,Verdun
+1880,5.42,43.32,France,Marseille
+1880,5.56,48.89,France,Saint-Mihiel
+1880,5.93,49.25,France,Briey
+1880,6.02,47.24,France,Besancon
+1880,6.07,46.438,France,Dappes
+1880,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1880,6.08,46.23,Switzerland,Meyrin
+1880,6.116,46.497,Switzerland,Noirmont (bosco)
+1880,6.145,46.2,Switzerland,Ginevra
+1880,6.15,46.285,Switzerland,Versoix
+1880,6.17,48.68,France,Nancy
+1880,6.17,49.11,German Empire,Metz
+1880,6.65,46.54,Switzerland,Losanna
+1880,6.85,47.64,France,Belfort
+1880,6.9,47.01,Switzerland,Neuchatel
+1880,7.05,48.73,German Empire,Sarrebourg
+1880,7.07,47.41,Switzerland,Porrentruy
+1880,7.08,47.81,German Empire,Thann
+1880,7.22,48.48,German Empire,Schirmeck
+1880,7.24,47.14,Switzerland,Bienne
+1880,7.25,47.62,German Empire,Altkirch
+1880,7.34,47.75,German Empire,Mulhouse
+1880,7.35,47.365,Switzerland,Delemont
+1880,7.36,46.23,Switzerland,Sion
+1880,7.36,48.08,German Empire,Colmar
+1880,7.405,43.742,Monaco,Monaco
+1880,7.45,46.95,Switzerland,Berna
+1880,7.47,43.775,France,Roccabruna
+1880,7.6,47.55,Switzerland,Basilea
+1880,7.625,47.497,Switzerland,Arlesheim
+1880,7.72,48.57,German Empire,Strasbourg
+1880,7.82,47.53,Switzerland,Rheinfelden
+1880,8.54,47.38,Switzerland,Zurigo
+1880,8.6,47.71,Switzerland,Sciaffusa
+1880,8.78,41.95,France,Ajaccio
+1880,8.95,46.03,Switzerland,Lugano
+1880,9.37,47.42,Switzerland,San Gallo
+1880,9.53,46.85,Switzerland,Coira
+1880,10.26,46.765,Switzerland,Tarasp
+1885,-4.45,48.42,France,Brest
+1885,-0.58,44.84,France,Bordeaux
+1885,0.2,48.0,France,Le Mans
+1885,0.2,49.52,France,Le Havre
+1885,0.68,47.42,France,Tours
+1885,1.09,49.43,France,Rouen
+1885,1.44,43.6,France,Toulouse
+1885,1.49,48.44,France,Chartres
+1885,1.87,50.93,France,Calais
+1885,1.9,47.91,France,Orleans
+1885,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1885,2.29,49.89,France,Amiens
+1885,2.35,48.86,France,Paris
+1885,2.74,50.29,France,Arras
+1885,2.86,50.43,France,Lens
+1885,2.87,50.1,France,Bapaume
+1885,2.95,49.94,France,Peronne
+1885,3.0,49.6,France,Noyon
+1885,3.06,50.63,France,Lille
+1885,3.62,49.56,France,Laon
+1885,4.03,49.25,France,Reims
+1885,4.08,48.29,France,Troyes
+1885,4.71,49.76,France,Mezieres
+1885,4.84,45.76,France,Lyon
+1885,5.37,49.15,France,Verdun
+1885,5.42,43.32,France,Marseille
+1885,5.56,48.89,France,Saint-Mihiel
+1885,5.93,49.25,France,Briey
+1885,6.02,47.24,France,Besancon
+1885,6.07,46.438,France,Dappes
+1885,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1885,6.08,46.23,Switzerland,Meyrin
+1885,6.116,46.497,Switzerland,Noirmont (bosco)
+1885,6.145,46.2,Switzerland,Ginevra
+1885,6.15,46.285,Switzerland,Versoix
+1885,6.17,48.68,France,Nancy
+1885,6.17,49.11,German Empire,Metz
+1885,6.65,46.54,Switzerland,Losanna
+1885,6.85,47.64,France,Belfort
+1885,6.9,47.01,Switzerland,Neuchatel
+1885,7.05,48.73,German Empire,Sarrebourg
+1885,7.07,47.41,Switzerland,Porrentruy
+1885,7.08,47.81,German Empire,Thann
+1885,7.22,48.48,German Empire,Schirmeck
+1885,7.24,47.14,Switzerland,Bienne
+1885,7.25,47.62,German Empire,Altkirch
+1885,7.34,47.75,German Empire,Mulhouse
+1885,7.35,47.365,Switzerland,Delemont
+1885,7.36,46.23,Switzerland,Sion
+1885,7.36,48.08,German Empire,Colmar
+1885,7.405,43.742,Monaco,Monaco
+1885,7.45,46.95,Switzerland,Berna
+1885,7.47,43.775,France,Roccabruna
+1885,7.6,47.55,Switzerland,Basilea
+1885,7.625,47.497,Switzerland,Arlesheim
+1885,7.72,48.57,German Empire,Strasbourg
+1885,7.82,47.53,Switzerland,Rheinfelden
+1885,8.54,47.38,Switzerland,Zurigo
+1885,8.6,47.71,Switzerland,Sciaffusa
+1885,8.78,41.95,France,Ajaccio
+1885,8.95,46.03,Switzerland,Lugano
+1885,9.37,47.42,Switzerland,San Gallo
+1885,9.53,46.85,Switzerland,Coira
+1885,10.26,46.765,Switzerland,Tarasp
+1890,-4.45,48.42,France,Brest
+1890,-0.58,44.84,France,Bordeaux
+1890,0.2,48.0,France,Le Mans
+1890,0.2,49.52,France,Le Havre
+1890,0.68,47.42,France,Tours
+1890,1.09,49.43,France,Rouen
+1890,1.44,43.6,France,Toulouse
+1890,1.49,48.44,France,Chartres
+1890,1.87,50.93,France,Calais
+1890,1.9,47.91,France,Orleans
+1890,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1890,2.29,49.89,France,Amiens
+1890,2.35,48.86,France,Paris
+1890,2.74,50.29,France,Arras
+1890,2.86,50.43,France,Lens
+1890,2.87,50.1,France,Bapaume
+1890,2.95,49.94,France,Peronne
+1890,3.0,49.6,France,Noyon
+1890,3.06,50.63,France,Lille
+1890,3.62,49.56,France,Laon
+1890,4.03,49.25,France,Reims
+1890,4.08,48.29,France,Troyes
+1890,4.71,49.76,France,Mezieres
+1890,4.84,45.76,France,Lyon
+1890,5.37,49.15,France,Verdun
+1890,5.42,43.32,France,Marseille
+1890,5.56,48.89,France,Saint-Mihiel
+1890,5.93,49.25,France,Briey
+1890,6.02,47.24,France,Besancon
+1890,6.07,46.438,France,Dappes
+1890,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1890,6.08,46.23,Switzerland,Meyrin
+1890,6.116,46.497,Switzerland,Noirmont (bosco)
+1890,6.145,46.2,Switzerland,Ginevra
+1890,6.15,46.285,Switzerland,Versoix
+1890,6.17,48.68,France,Nancy
+1890,6.17,49.11,German Empire,Metz
+1890,6.65,46.54,Switzerland,Losanna
+1890,6.85,47.64,France,Belfort
+1890,6.9,47.01,Switzerland,Neuchatel
+1890,7.05,48.73,German Empire,Sarrebourg
+1890,7.07,47.41,Switzerland,Porrentruy
+1890,7.08,47.81,German Empire,Thann
+1890,7.22,48.48,German Empire,Schirmeck
+1890,7.24,47.14,Switzerland,Bienne
+1890,7.25,47.62,German Empire,Altkirch
+1890,7.34,47.75,German Empire,Mulhouse
+1890,7.35,47.365,Switzerland,Delemont
+1890,7.36,46.23,Switzerland,Sion
+1890,7.36,48.08,German Empire,Colmar
+1890,7.405,43.742,Monaco,Monaco
+1890,7.45,46.95,Switzerland,Berna
+1890,7.47,43.775,France,Roccabruna
+1890,7.6,47.55,Switzerland,Basilea
+1890,7.625,47.497,Switzerland,Arlesheim
+1890,7.72,48.57,German Empire,Strasbourg
+1890,7.82,47.53,Switzerland,Rheinfelden
+1890,8.54,47.38,Switzerland,Zurigo
+1890,8.6,47.71,Switzerland,Sciaffusa
+1890,8.78,41.95,France,Ajaccio
+1890,8.95,46.03,Switzerland,Lugano
+1890,9.37,47.42,Switzerland,San Gallo
+1890,9.53,46.85,Switzerland,Coira
+1890,10.26,46.765,Switzerland,Tarasp
+1895,-4.45,48.42,France,Brest
+1895,-0.58,44.84,France,Bordeaux
+1895,0.2,48.0,France,Le Mans
+1895,0.2,49.52,France,Le Havre
+1895,0.68,47.42,France,Tours
+1895,1.09,49.43,France,Rouen
+1895,1.44,43.6,France,Toulouse
+1895,1.49,48.44,France,Chartres
+1895,1.87,50.93,France,Calais
+1895,1.9,47.91,France,Orleans
+1895,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1895,2.29,49.89,France,Amiens
+1895,2.35,48.86,France,Paris
+1895,2.74,50.29,France,Arras
+1895,2.86,50.43,France,Lens
+1895,2.87,50.1,France,Bapaume
+1895,2.95,49.94,France,Peronne
+1895,3.0,49.6,France,Noyon
+1895,3.06,50.63,France,Lille
+1895,3.62,49.56,France,Laon
+1895,4.03,49.25,France,Reims
+1895,4.08,48.29,France,Troyes
+1895,4.71,49.76,France,Mezieres
+1895,4.84,45.76,France,Lyon
+1895,5.37,49.15,France,Verdun
+1895,5.42,43.32,France,Marseille
+1895,5.56,48.89,France,Saint-Mihiel
+1895,5.93,49.25,France,Briey
+1895,6.02,47.24,France,Besancon
+1895,6.07,46.438,France,Dappes
+1895,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1895,6.08,46.23,Switzerland,Meyrin
+1895,6.116,46.497,Switzerland,Noirmont (bosco)
+1895,6.145,46.2,Switzerland,Ginevra
+1895,6.15,46.285,Switzerland,Versoix
+1895,6.17,48.68,France,Nancy
+1895,6.17,49.11,German Empire,Metz
+1895,6.65,46.54,Switzerland,Losanna
+1895,6.85,47.64,France,Belfort
+1895,6.9,47.01,Switzerland,Neuchatel
+1895,7.05,48.73,German Empire,Sarrebourg
+1895,7.07,47.41,Switzerland,Porrentruy
+1895,7.08,47.81,German Empire,Thann
+1895,7.22,48.48,German Empire,Schirmeck
+1895,7.24,47.14,Switzerland,Bienne
+1895,7.25,47.62,German Empire,Altkirch
+1895,7.34,47.75,German Empire,Mulhouse
+1895,7.35,47.365,Switzerland,Delemont
+1895,7.36,46.23,Switzerland,Sion
+1895,7.36,48.08,German Empire,Colmar
+1895,7.405,43.742,Monaco,Monaco
+1895,7.45,46.95,Switzerland,Berna
+1895,7.47,43.775,France,Roccabruna
+1895,7.6,47.55,Switzerland,Basilea
+1895,7.625,47.497,Switzerland,Arlesheim
+1895,7.72,48.57,German Empire,Strasbourg
+1895,7.82,47.53,Switzerland,Rheinfelden
+1895,8.54,47.38,Switzerland,Zurigo
+1895,8.6,47.71,Switzerland,Sciaffusa
+1895,8.78,41.95,France,Ajaccio
+1895,8.95,46.03,Switzerland,Lugano
+1895,9.37,47.42,Switzerland,San Gallo
+1895,9.53,46.85,Switzerland,Coira
+1895,10.26,46.765,Switzerland,Tarasp
+1900,-4.45,48.42,France,Brest
+1900,-0.58,44.84,France,Bordeaux
+1900,0.2,48.0,France,Le Mans
+1900,0.2,49.52,France,Le Havre
+1900,0.68,47.42,France,Tours
+1900,1.09,49.43,France,Rouen
+1900,1.44,43.6,France,Toulouse
+1900,1.49,48.44,France,Chartres
+1900,1.87,50.93,France,Calais
+1900,1.9,47.91,France,Orleans
+1900,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1900,2.29,49.89,France,Amiens
+1900,2.35,48.86,France,Paris
+1900,2.74,50.29,France,Arras
+1900,2.86,50.43,France,Lens
+1900,2.87,50.1,France,Bapaume
+1900,2.95,49.94,France,Peronne
+1900,3.0,49.6,France,Noyon
+1900,3.06,50.63,France,Lille
+1900,3.62,49.56,France,Laon
+1900,4.03,49.25,France,Reims
+1900,4.08,48.29,France,Troyes
+1900,4.71,49.76,France,Mezieres
+1900,4.84,45.76,France,Lyon
+1900,5.37,49.15,France,Verdun
+1900,5.42,43.32,France,Marseille
+1900,5.56,48.89,France,Saint-Mihiel
+1900,5.93,49.25,France,Briey
+1900,6.02,47.24,France,Besancon
+1900,6.07,46.438,France,Dappes
+1900,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1900,6.08,46.23,Switzerland,Meyrin
+1900,6.116,46.497,Switzerland,Noirmont (bosco)
+1900,6.145,46.2,Switzerland,Ginevra
+1900,6.15,46.285,Switzerland,Versoix
+1900,6.17,48.68,France,Nancy
+1900,6.17,49.11,German Empire,Metz
+1900,6.65,46.54,Switzerland,Losanna
+1900,6.85,47.64,France,Belfort
+1900,6.9,47.01,Switzerland,Neuchatel
+1900,7.05,48.73,German Empire,Sarrebourg
+1900,7.07,47.41,Switzerland,Porrentruy
+1900,7.08,47.81,German Empire,Thann
+1900,7.22,48.48,German Empire,Schirmeck
+1900,7.24,47.14,Switzerland,Bienne
+1900,7.25,47.62,German Empire,Altkirch
+1900,7.34,47.75,German Empire,Mulhouse
+1900,7.35,47.365,Switzerland,Delemont
+1900,7.36,46.23,Switzerland,Sion
+1900,7.36,48.08,German Empire,Colmar
+1900,7.405,43.742,Monaco,Monaco
+1900,7.45,46.95,Switzerland,Berna
+1900,7.47,43.775,France,Roccabruna
+1900,7.6,47.55,Switzerland,Basilea
+1900,7.625,47.497,Switzerland,Arlesheim
+1900,7.72,48.57,German Empire,Strasbourg
+1900,7.82,47.53,Switzerland,Rheinfelden
+1900,8.54,47.38,Switzerland,Zurigo
+1900,8.6,47.71,Switzerland,Sciaffusa
+1900,8.78,41.95,France,Ajaccio
+1900,8.95,46.03,Switzerland,Lugano
+1900,9.37,47.42,Switzerland,San Gallo
+1900,9.53,46.85,Switzerland,Coira
+1900,10.26,46.765,Switzerland,Tarasp
+1905,-4.45,48.42,France,Brest
+1905,-0.58,44.84,France,Bordeaux
+1905,0.2,48.0,France,Le Mans
+1905,0.2,49.52,France,Le Havre
+1905,0.68,47.42,France,Tours
+1905,1.09,49.43,France,Rouen
+1905,1.44,43.6,France,Toulouse
+1905,1.49,48.44,France,Chartres
+1905,1.87,50.93,France,Calais
+1905,1.9,47.91,France,Orleans
+1905,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1905,2.29,49.89,France,Amiens
+1905,2.35,48.86,France,Paris
+1905,2.74,50.29,France,Arras
+1905,2.86,50.43,France,Lens
+1905,2.87,50.1,France,Bapaume
+1905,2.95,49.94,France,Peronne
+1905,3.0,49.6,France,Noyon
+1905,3.06,50.63,France,Lille
+1905,3.62,49.56,France,Laon
+1905,4.03,49.25,France,Reims
+1905,4.08,48.29,France,Troyes
+1905,4.71,49.76,France,Mezieres
+1905,4.84,45.76,France,Lyon
+1905,5.37,49.15,France,Verdun
+1905,5.42,43.32,France,Marseille
+1905,5.56,48.89,France,Saint-Mihiel
+1905,5.93,49.25,France,Briey
+1905,6.02,47.24,France,Besancon
+1905,6.07,46.438,France,Dappes
+1905,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1905,6.08,46.23,Switzerland,Meyrin
+1905,6.116,46.497,Switzerland,Noirmont (bosco)
+1905,6.145,46.2,Switzerland,Ginevra
+1905,6.15,46.285,Switzerland,Versoix
+1905,6.17,48.68,France,Nancy
+1905,6.17,49.11,German Empire,Metz
+1905,6.65,46.54,Switzerland,Losanna
+1905,6.85,47.64,France,Belfort
+1905,6.9,47.01,Switzerland,Neuchatel
+1905,7.05,48.73,German Empire,Sarrebourg
+1905,7.07,47.41,Switzerland,Porrentruy
+1905,7.08,47.81,German Empire,Thann
+1905,7.22,48.48,German Empire,Schirmeck
+1905,7.24,47.14,Switzerland,Bienne
+1905,7.25,47.62,German Empire,Altkirch
+1905,7.34,47.75,German Empire,Mulhouse
+1905,7.35,47.365,Switzerland,Delemont
+1905,7.36,46.23,Switzerland,Sion
+1905,7.36,48.08,German Empire,Colmar
+1905,7.405,43.742,Monaco,Monaco
+1905,7.45,46.95,Switzerland,Berna
+1905,7.47,43.775,France,Roccabruna
+1905,7.6,47.55,Switzerland,Basilea
+1905,7.625,47.497,Switzerland,Arlesheim
+1905,7.72,48.57,German Empire,Strasbourg
+1905,7.82,47.53,Switzerland,Rheinfelden
+1905,8.54,47.38,Switzerland,Zurigo
+1905,8.6,47.71,Switzerland,Sciaffusa
+1905,8.78,41.95,France,Ajaccio
+1905,8.95,46.03,Switzerland,Lugano
+1905,9.37,47.42,Switzerland,San Gallo
+1905,9.53,46.85,Switzerland,Coira
+1905,10.26,46.765,Switzerland,Tarasp
+1910,-4.45,48.42,France,Brest
+1910,-0.58,44.84,France,Bordeaux
+1910,0.2,48.0,France,Le Mans
+1910,0.2,49.52,France,Le Havre
+1910,0.68,47.42,France,Tours
+1910,1.09,49.43,France,Rouen
+1910,1.44,43.6,France,Toulouse
+1910,1.49,48.44,France,Chartres
+1910,1.87,50.93,France,Calais
+1910,1.9,47.91,France,Orleans
+1910,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1910,2.29,49.89,France,Amiens
+1910,2.35,48.86,France,Paris
+1910,2.74,50.29,France,Arras
+1910,2.86,50.43,France,Lens
+1910,2.87,50.1,France,Bapaume
+1910,2.95,49.94,France,Peronne
+1910,3.0,49.6,France,Noyon
+1910,3.06,50.63,France,Lille
+1910,3.62,49.56,France,Laon
+1910,4.03,49.25,France,Reims
+1910,4.08,48.29,France,Troyes
+1910,4.71,49.76,France,Mezieres
+1910,4.84,45.76,France,Lyon
+1910,5.37,49.15,France,Verdun
+1910,5.42,43.32,France,Marseille
+1910,5.56,48.89,France,Saint-Mihiel
+1910,5.93,49.25,France,Briey
+1910,6.02,47.24,France,Besancon
+1910,6.07,46.438,France,Dappes
+1910,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1910,6.08,46.23,Switzerland,Meyrin
+1910,6.116,46.497,Switzerland,Noirmont (bosco)
+1910,6.145,46.2,Switzerland,Ginevra
+1910,6.15,46.285,Switzerland,Versoix
+1910,6.17,48.68,France,Nancy
+1910,6.17,49.11,German Empire,Metz
+1910,6.65,46.54,Switzerland,Losanna
+1910,6.85,47.64,France,Belfort
+1910,6.9,47.01,Switzerland,Neuchatel
+1910,7.05,48.73,German Empire,Sarrebourg
+1910,7.07,47.41,Switzerland,Porrentruy
+1910,7.08,47.81,German Empire,Thann
+1910,7.22,48.48,German Empire,Schirmeck
+1910,7.24,47.14,Switzerland,Bienne
+1910,7.25,47.62,German Empire,Altkirch
+1910,7.34,47.75,German Empire,Mulhouse
+1910,7.35,47.365,Switzerland,Delemont
+1910,7.36,46.23,Switzerland,Sion
+1910,7.36,48.08,German Empire,Colmar
+1910,7.405,43.742,Monaco,Monaco
+1910,7.45,46.95,Switzerland,Berna
+1910,7.47,43.775,France,Roccabruna
+1910,7.6,47.55,Switzerland,Basilea
+1910,7.625,47.497,Switzerland,Arlesheim
+1910,7.72,48.57,German Empire,Strasbourg
+1910,7.82,47.53,Switzerland,Rheinfelden
+1910,8.54,47.38,Switzerland,Zurigo
+1910,8.6,47.71,Switzerland,Sciaffusa
+1910,8.78,41.95,France,Ajaccio
+1910,8.95,46.03,Switzerland,Lugano
+1910,9.37,47.42,Switzerland,San Gallo
+1910,9.53,46.85,Switzerland,Coira
+1910,10.26,46.765,Switzerland,Tarasp
+1915,-4.45,48.42,France,Brest
+1915,-0.58,44.84,France,Bordeaux
+1915,0.2,48.0,France,Le Mans
+1915,0.2,49.52,France,Le Havre
+1915,0.68,47.42,France,Tours
+1915,1.09,49.43,France,Rouen
+1915,1.44,43.6,France,Toulouse
+1915,1.49,48.44,France,Chartres
+1915,1.87,50.93,France,Calais
+1915,1.9,47.91,France,Orleans
+1915,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1915,2.29,49.89,France,Amiens
+1915,2.35,48.86,France,Paris
+1915,2.62,50.0,France,Albert
+1915,2.63,50.53,France,Bethune
+1915,2.74,50.29,France,Arras
+1915,2.82,49.7,France (German-occupied zone),Roye
+1915,2.86,50.43,France (German-occupied zone),Lens
+1915,2.87,50.1,France (German-occupied zone),Bapaume
+1915,2.95,49.94,France (German-occupied zone),Peronne
+1915,3.0,49.6,France (German-occupied zone),Noyon
+1915,3.06,50.63,France (German-occupied zone),Lille
+1915,3.31,49.36,France,Soissons
+1915,3.62,49.56,France (German-occupied zone),Laon
+1915,3.97,50.27,France (German-occupied zone),Maubeuge
+1915,4.03,49.25,France,Reims
+1915,4.08,48.29,France,Troyes
+1915,4.71,49.76,France (German-occupied zone),Mezieres
+1915,4.84,45.76,France,Lyon
+1915,5.37,49.15,France,Verdun
+1915,5.42,43.32,France,Marseille
+1915,5.56,48.89,France (German-occupied zone),Saint-Mihiel
+1915,5.93,49.25,France (German-occupied zone),Briey
+1915,6.02,47.24,France,Besancon
+1915,6.04,48.88,France,Pont-a-Mousson
+1915,6.07,46.438,France,Dappes
+1915,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1915,6.08,46.23,Switzerland,Meyrin
+1915,6.116,46.497,Switzerland,Noirmont (bosco)
+1915,6.145,46.2,Switzerland,Ginevra
+1915,6.15,46.285,Switzerland,Versoix
+1915,6.17,48.68,France,Nancy
+1915,6.17,49.11,German Empire,Metz
+1915,6.49,48.58,France,Luneville
+1915,6.65,46.54,Switzerland,Losanna
+1915,6.85,47.64,France,Belfort
+1915,6.9,47.01,Switzerland,Neuchatel
+1915,6.93,48.28,France,Saint-Die
+1915,6.99,47.775,Alsace (French occupation),Masevaux
+1915,7.0,48.395,France (German-occupied zone),Senones
+1915,7.05,48.73,German Empire,Sarrebourg
+1915,7.07,47.41,Switzerland,Porrentruy
+1915,7.08,47.81,Alsace (French occupation),Thann
+1915,7.1,47.63,Alsace (French occupation),Dannemarie
+1915,7.22,48.48,German Empire,Schirmeck
+1915,7.24,47.14,Switzerland,Bienne
+1915,7.25,47.62,German Empire,Altkirch
+1915,7.34,47.75,German Empire,Mulhouse
+1915,7.35,47.365,Switzerland,Delemont
+1915,7.36,46.23,Switzerland,Sion
+1915,7.36,48.08,German Empire,Colmar
+1915,7.405,43.742,Monaco,Monaco
+1915,7.45,46.95,Switzerland,Berna
+1915,7.47,43.775,France,Roccabruna
+1915,7.6,47.55,Switzerland,Basilea
+1915,7.625,47.497,Switzerland,Arlesheim
+1915,7.72,48.57,German Empire,Strasbourg
+1915,7.82,47.53,Switzerland,Rheinfelden
+1915,8.54,47.38,Switzerland,Zurigo
+1915,8.6,47.71,Switzerland,Sciaffusa
+1915,8.78,41.95,France,Ajaccio
+1915,8.95,46.03,Switzerland,Lugano
+1915,9.37,47.42,Switzerland,San Gallo
+1915,9.53,46.85,Switzerland,Coira
+1915,10.26,46.765,Switzerland,Tarasp
+1920,-4.45,48.42,France,Brest
+1920,-0.58,44.84,France,Bordeaux
+1920,0.2,48.0,France,Le Mans
+1920,0.2,49.52,France,Le Havre
+1920,0.68,47.42,France,Tours
+1920,1.09,49.43,France,Rouen
+1920,1.44,43.6,France,Toulouse
+1920,1.49,48.44,France,Chartres
+1920,1.87,50.93,France,Calais
+1920,1.9,47.91,France,Orleans
+1920,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1920,2.29,49.89,France,Amiens
+1920,2.35,48.86,France,Paris
+1920,2.74,50.29,France,Arras
+1920,2.86,50.43,France,Lens
+1920,2.87,50.1,France,Bapaume
+1920,2.95,49.94,France,Peronne
+1920,3.0,49.6,France,Noyon
+1920,3.06,50.63,France,Lille
+1920,3.62,49.56,France,Laon
+1920,4.03,49.25,France,Reims
+1920,4.08,48.29,France,Troyes
+1920,4.71,49.76,France,Mezieres
+1920,4.84,45.76,France,Lyon
+1920,5.37,49.15,France,Verdun
+1920,5.42,43.32,France,Marseille
+1920,5.56,48.89,France,Saint-Mihiel
+1920,5.93,49.25,France,Briey
+1920,6.02,47.24,France,Besancon
+1920,6.07,46.438,France,Dappes
+1920,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1920,6.08,46.23,Switzerland,Meyrin
+1920,6.116,46.497,Switzerland,Noirmont (bosco)
+1920,6.145,46.2,Switzerland,Ginevra
+1920,6.15,46.285,Switzerland,Versoix
+1920,6.17,48.68,France,Nancy
+1920,6.17,49.11,France,Metz
+1920,6.65,46.54,Switzerland,Losanna
+1920,6.85,47.64,France,Belfort
+1920,6.9,47.01,Switzerland,Neuchatel
+1920,7.05,48.73,France,Sarrebourg
+1920,7.07,47.41,Switzerland,Porrentruy
+1920,7.08,47.81,France,Thann
+1920,7.22,48.48,France,Schirmeck
+1920,7.24,47.14,Switzerland,Bienne
+1920,7.25,47.62,France,Altkirch
+1920,7.34,47.75,France,Mulhouse
+1920,7.35,47.365,Switzerland,Delemont
+1920,7.36,46.23,Switzerland,Sion
+1920,7.36,48.08,France,Colmar
+1920,7.405,43.742,Monaco,Monaco
+1920,7.45,46.95,Switzerland,Berna
+1920,7.47,43.775,France,Roccabruna
+1920,7.6,47.55,Switzerland,Basilea
+1920,7.625,47.497,Switzerland,Arlesheim
+1920,7.72,48.57,France,Strasbourg
+1920,7.82,47.53,Switzerland,Rheinfelden
+1920,8.54,47.38,Switzerland,Zurigo
+1920,8.6,47.71,Switzerland,Sciaffusa
+1920,8.78,41.95,France,Ajaccio
+1920,8.95,46.03,Switzerland,Lugano
+1920,9.37,47.42,Switzerland,San Gallo
+1920,9.53,46.85,Switzerland,Coira
+1920,10.26,46.765,Switzerland,Tarasp
+1925,-4.45,48.42,France,Brest
+1925,-0.58,44.84,France,Bordeaux
+1925,0.2,48.0,France,Le Mans
+1925,0.2,49.52,France,Le Havre
+1925,0.68,47.42,France,Tours
+1925,1.09,49.43,France,Rouen
+1925,1.44,43.6,France,Toulouse
+1925,1.49,48.44,France,Chartres
+1925,1.87,50.93,France,Calais
+1925,1.9,47.91,France,Orleans
+1925,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1925,2.29,49.89,France,Amiens
+1925,2.35,48.86,France,Paris
+1925,2.74,50.29,France,Arras
+1925,2.86,50.43,France,Lens
+1925,2.87,50.1,France,Bapaume
+1925,2.95,49.94,France,Peronne
+1925,3.0,49.6,France,Noyon
+1925,3.06,50.63,France,Lille
+1925,3.62,49.56,France,Laon
+1925,4.03,49.25,France,Reims
+1925,4.08,48.29,France,Troyes
+1925,4.71,49.76,France,Mezieres
+1925,4.84,45.76,France,Lyon
+1925,5.37,49.15,France,Verdun
+1925,5.42,43.32,France,Marseille
+1925,5.56,48.89,France,Saint-Mihiel
+1925,5.93,49.25,France,Briey
+1925,6.02,47.24,France,Besancon
+1925,6.07,46.438,France,Dappes
+1925,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1925,6.08,46.23,Switzerland,Meyrin
+1925,6.116,46.497,Switzerland,Noirmont (bosco)
+1925,6.145,46.2,Switzerland,Ginevra
+1925,6.15,46.285,Switzerland,Versoix
+1925,6.17,48.68,France,Nancy
+1925,6.17,49.11,France,Metz
+1925,6.65,46.54,Switzerland,Losanna
+1925,6.85,47.64,France,Belfort
+1925,6.9,47.01,Switzerland,Neuchatel
+1925,7.05,48.73,France,Sarrebourg
+1925,7.07,47.41,Switzerland,Porrentruy
+1925,7.08,47.81,France,Thann
+1925,7.22,48.48,France,Schirmeck
+1925,7.24,47.14,Switzerland,Bienne
+1925,7.25,47.62,France,Altkirch
+1925,7.34,47.75,France,Mulhouse
+1925,7.35,47.365,Switzerland,Delemont
+1925,7.36,46.23,Switzerland,Sion
+1925,7.36,48.08,France,Colmar
+1925,7.405,43.742,Monaco,Monaco
+1925,7.45,46.95,Switzerland,Berna
+1925,7.47,43.775,France,Roccabruna
+1925,7.6,47.55,Switzerland,Basilea
+1925,7.625,47.497,Switzerland,Arlesheim
+1925,7.72,48.57,France,Strasbourg
+1925,7.82,47.53,Switzerland,Rheinfelden
+1925,8.54,47.38,Switzerland,Zurigo
+1925,8.6,47.71,Switzerland,Sciaffusa
+1925,8.78,41.95,France,Ajaccio
+1925,8.95,46.03,Switzerland,Lugano
+1925,9.37,47.42,Switzerland,San Gallo
+1925,9.53,46.85,Switzerland,Coira
+1925,10.26,46.765,Switzerland,Tarasp
+1930,-4.45,48.42,France,Brest
+1930,-0.58,44.84,France,Bordeaux
+1930,0.2,48.0,France,Le Mans
+1930,0.2,49.52,France,Le Havre
+1930,0.68,47.42,France,Tours
+1930,1.09,49.43,France,Rouen
+1930,1.44,43.6,France,Toulouse
+1930,1.49,48.44,France,Chartres
+1930,1.87,50.93,France,Calais
+1930,1.9,47.91,France,Orleans
+1930,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
+1930,2.29,49.89,France,Amiens
+1930,2.35,48.86,France,Paris
+1930,2.74,50.29,France,Arras
+1930,2.86,50.43,France,Lens
+1930,2.87,50.1,France,Bapaume
+1930,2.95,49.94,France,Peronne
+1930,3.0,49.6,France,Noyon
+1930,3.06,50.63,France,Lille
+1930,3.62,49.56,France,Laon
+1930,4.03,49.25,France,Reims
+1930,4.08,48.29,France,Troyes
+1930,4.71,49.76,France,Mezieres
+1930,4.84,45.76,France,Lyon
+1930,5.37,49.15,France,Verdun
+1930,5.42,43.32,France,Marseille
+1930,5.56,48.89,France,Saint-Mihiel
+1930,5.93,49.25,France,Briey
+1930,6.02,47.24,France,Besancon
+1930,6.07,46.438,France,Dappes
+1930,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1930,6.08,46.23,Switzerland,Meyrin
+1930,6.116,46.497,Switzerland,Noirmont (bosco)
+1930,6.145,46.2,Switzerland,Ginevra
+1930,6.15,46.285,Switzerland,Versoix
+1930,6.17,48.68,France,Nancy
+1930,6.17,49.11,France,Metz
+1930,6.65,46.54,Switzerland,Losanna
+1930,6.85,47.64,France,Belfort
+1930,6.9,47.01,Switzerland,Neuchatel
+1930,7.05,48.73,France,Sarrebourg
+1930,7.07,47.41,Switzerland,Porrentruy
+1930,7.08,47.81,France,Thann
+1930,7.22,48.48,France,Schirmeck
+1930,7.24,47.14,Switzerland,Bienne
+1930,7.25,47.62,France,Altkirch
+1930,7.34,47.75,France,Mulhouse
+1930,7.35,47.365,Switzerland,Delemont
+1930,7.36,46.23,Switzerland,Sion
+1930,7.36,48.08,France,Colmar
+1930,7.405,43.742,Monaco,Monaco
+1930,7.45,46.95,Switzerland,Berna
+1930,7.47,43.775,France,Roccabruna
+1930,7.6,47.55,Switzerland,Basilea
+1930,7.625,47.497,Switzerland,Arlesheim
+1930,7.72,48.57,France,Strasbourg
+1930,7.82,47.53,Switzerland,Rheinfelden
+1930,8.54,47.38,Switzerland,Zurigo
+1930,8.6,47.71,Switzerland,Sciaffusa
+1930,8.78,41.95,France,Ajaccio
+1930,8.95,46.03,Switzerland,Lugano
+1930,9.37,47.42,Switzerland,San Gallo
+1930,9.53,46.85,Switzerland,Coira
+1930,10.26,46.765,Switzerland,Tarasp
+1935,-4.45,48.42,France,Brest
+1935,-0.58,44.84,France,Bordeaux
+1935,0.2,48.0,France,Le Mans
+1935,0.2,49.52,France,Le Havre
+1935,0.68,47.42,France,Tours
+1935,1.09,49.43,France,Rouen
+1935,1.44,43.6,France,Toulouse
+1935,1.49,48.44,France,Chartres
+1935,1.87,50.93,France,Calais
+1935,1.9,47.91,France,Orleans
+1935,1.985,42.465,Second Spanish Republic,Llivia (enclave spagnola)
+1935,2.29,49.89,France,Amiens
+1935,2.35,48.86,France,Paris
+1935,2.74,50.29,France,Arras
+1935,2.86,50.43,France,Lens
+1935,2.87,50.1,France,Bapaume
+1935,2.95,49.94,France,Peronne
+1935,3.0,49.6,France,Noyon
+1935,3.06,50.63,France,Lille
+1935,3.62,49.56,France,Laon
+1935,4.03,49.25,France,Reims
+1935,4.08,48.29,France,Troyes
+1935,4.71,49.76,France,Mezieres
+1935,4.84,45.76,France,Lyon
+1935,5.37,49.15,France,Verdun
+1935,5.42,43.32,France,Marseille
+1935,5.56,48.89,France,Saint-Mihiel
+1935,5.93,49.25,France,Briey
+1935,6.02,47.24,France,Besancon
+1935,6.07,46.438,France,Dappes
+1935,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1935,6.08,46.23,Switzerland,Meyrin
+1935,6.116,46.497,Switzerland,Noirmont (bosco)
+1935,6.145,46.2,Switzerland,Ginevra
+1935,6.15,46.285,Switzerland,Versoix
+1935,6.17,48.68,France,Nancy
+1935,6.17,49.11,France,Metz
+1935,6.65,46.54,Switzerland,Losanna
+1935,6.85,47.64,France,Belfort
+1935,6.9,47.01,Switzerland,Neuchatel
+1935,7.05,48.73,France,Sarrebourg
+1935,7.07,47.41,Switzerland,Porrentruy
+1935,7.08,47.81,France,Thann
+1935,7.22,48.48,France,Schirmeck
+1935,7.24,47.14,Switzerland,Bienne
+1935,7.25,47.62,France,Altkirch
+1935,7.34,47.75,France,Mulhouse
+1935,7.35,47.365,Switzerland,Delemont
+1935,7.36,46.23,Switzerland,Sion
+1935,7.36,48.08,France,Colmar
+1935,7.405,43.742,Monaco,Monaco
+1935,7.45,46.95,Switzerland,Berna
+1935,7.47,43.775,France,Roccabruna
+1935,7.6,47.55,Switzerland,Basilea
+1935,7.625,47.497,Switzerland,Arlesheim
+1935,7.72,48.57,France,Strasbourg
+1935,7.82,47.53,Switzerland,Rheinfelden
+1935,8.54,47.38,Switzerland,Zurigo
+1935,8.6,47.71,Switzerland,Sciaffusa
+1935,8.78,41.95,France,Ajaccio
+1935,8.95,46.03,Switzerland,Lugano
+1935,9.37,47.42,Switzerland,San Gallo
+1935,9.53,46.85,Switzerland,Coira
+1935,10.26,46.765,Switzerland,Tarasp
+1940,-4.45,48.42,France (German-occupied zone),Brest
+1940,-1.45,43.48,France (German-occupied zone),Bayonne
+1940,-0.58,44.84,France (German-occupied zone),Bordeaux
+1940,-0.52,43.9,France (German-occupied zone),Mont-de-Marsan
+1940,-0.37,43.3,French State,Pau
+1940,-0.24,44.92,France (German-occupied zone),Libourne
+1940,0.0,44.58,French State,La Reole
+1940,0.16,45.65,France (German-occupied zone),Angouleme
+1940,0.2,48.0,France (German-occupied zone),Le Mans
+1940,0.2,49.52,France (German-occupied zone),Le Havre
+1940,0.34,46.58,France (German-occupied zone),Poitiers
+1940,0.48,44.85,French State,Bergerac
+1940,0.68,47.42,France (German-occupied zone),Tours
+1940,0.7,46.01,French State,Confolens
+1940,0.72,45.18,French State,Perigueux
+1940,0.87,46.42,French State,Montmorillon
+1940,1.03,47.12,French State,Loches
+1940,1.09,49.43,France (German-occupied zone),Rouen
+1940,1.44,43.6,French State,Toulouse
+1940,1.49,48.44,France (German-occupied zone),Chartres
+1940,1.69,46.81,French State,Chateauroux
+1940,1.87,50.93,Belgium (German military administration),Calais
+1940,1.9,47.91,France (German-occupied zone),Orleans
+1940,1.985,42.465,Spain,Llivia (enclave spagnola)
+1940,2.29,49.89,France (German-occupied zone),Amiens
+1940,2.35,48.86,France (German-occupied zone),Paris
+1940,2.4,47.1,France (German-occupied zone),Bourges
+1940,2.74,50.29,Belgium (German military administration),Arras
+1940,2.86,50.43,Belgium (German military administration),Lens
+1940,2.87,50.1,Belgium (German military administration),Bapaume
+1940,2.95,49.94,France (German-occupied zone),Peronne
+1940,3.0,49.6,France (German-occupied zone),Noyon
+1940,3.06,50.63,Belgium (German military administration),Lille
+1940,3.35,46.565,France (German-occupied zone),Moulins
+1940,3.43,46.13,French State,Vichy
+1940,3.62,49.56,France (German-occupied zone),Laon
+1940,4.03,49.25,France (German-occupied zone),Reims
+1940,4.08,48.29,France (German-occupied zone),Troyes
+1940,4.34,46.68,France (German-occupied zone),Montceau-les-Mines
+1940,4.71,49.76,France (German-occupied zone),Mezieres
+1940,4.8,46.31,French State,Macon
+1940,4.84,45.76,French State,Lyon
+1940,5.37,49.15,France (German-occupied zone),Verdun
+1940,5.42,43.32,French State,Marseille
+1940,5.48,47.1,France (German-occupied zone),Dole
+1940,5.55,46.67,French State,Lons-le-Saunier
+1940,5.56,48.89,France (German-occupied zone),Saint-Mihiel
+1940,5.77,46.92,France (German-occupied zone),Arbois
+1940,5.8,46.07,French State,Bellegarde (sud)
+1940,5.93,49.25,France (German-occupied zone),Briey
+1940,6.02,47.24,France (German-occupied zone),Besancon
+1940,6.06,46.33,France (German-occupied zone),Gex
+1940,6.07,46.438,France (German-occupied zone),Dappes
+1940,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1940,6.08,46.23,Switzerland,Meyrin
+1940,6.116,46.497,Switzerland,Noirmont (bosco)
+1940,6.13,45.9,French State,Annecy
+1940,6.145,46.2,Switzerland,Ginevra
+1940,6.15,46.285,Switzerland,Versoix
+1940,6.17,48.68,France (German-occupied zone),Nancy
+1940,6.17,49.11,Alsace-Lorraine (German-annexed de facto),Metz
+1940,6.48,46.34,French State,Thonon
+1940,6.65,46.54,Switzerland,Losanna
+1940,6.72,44.93,France (Italian occupation zone),Montgenevre
+1940,6.75,45.64,French State,Bourg-Saint-Maurice
+1940,6.85,47.64,France (German-occupied zone),Belfort
+1940,6.88,45.29,France (Italian occupation zone),Lanslebourg
+1940,6.9,47.01,Switzerland,Neuchatel
+1940,7.0,45.32,France (Italian occupation zone),Bessans
+1940,7.05,48.73,Alsace-Lorraine (German-annexed de facto),Sarrebourg
+1940,7.07,47.41,Switzerland,Porrentruy
+1940,7.08,47.81,Alsace-Lorraine (German-annexed de facto),Thann
+1940,7.22,48.48,Alsace-Lorraine (German-annexed de facto),Schirmeck
+1940,7.24,47.14,Switzerland,Bienne
+1940,7.25,43.73,French State,Nizza
+1940,7.25,47.62,Alsace-Lorraine (German-annexed de facto),Altkirch
+1940,7.34,47.75,Alsace-Lorraine (German-annexed de facto),Mulhouse
+1940,7.35,47.365,Switzerland,Delemont
+1940,7.36,46.23,Switzerland,Sion
+1940,7.36,48.08,Alsace-Lorraine (German-annexed de facto),Colmar
+1940,7.405,43.742,Monaco,Monaco
+1940,7.45,46.95,Switzerland,Berna
+1940,7.6,47.55,Switzerland,Basilea
+1940,7.625,47.497,Switzerland,Arlesheim
+1940,7.72,48.57,Alsace-Lorraine (German-annexed de facto),Strasbourg
+1940,7.82,47.53,Switzerland,Rheinfelden
+1940,8.54,47.38,Switzerland,Zurigo
+1940,8.6,47.71,Switzerland,Sciaffusa
+1940,8.78,41.95,French State,Ajaccio
+1940,8.95,46.03,Switzerland,Lugano
+1940,9.37,47.42,Switzerland,San Gallo
+1940,9.53,46.85,Switzerland,Coira
+1940,10.26,46.765,Switzerland,Tarasp
+1945,-4.45,48.42,France,Brest
+1945,-0.58,44.84,France,Bordeaux
+1945,0.2,48.0,France,Le Mans
+1945,0.2,49.52,France,Le Havre
+1945,0.68,47.42,France,Tours
+1945,1.09,49.43,France,Rouen
+1945,1.44,43.6,France,Toulouse
+1945,1.49,48.44,France,Chartres
+1945,1.87,50.93,France,Calais
+1945,1.9,47.91,France,Orleans
+1945,1.985,42.465,Spain,Llivia (enclave spagnola)
+1945,2.29,49.89,France,Amiens
+1945,2.35,48.86,France,Paris
+1945,2.74,50.29,France,Arras
+1945,2.86,50.43,France,Lens
+1945,2.87,50.1,France,Bapaume
+1945,2.95,49.94,France,Peronne
+1945,3.0,49.6,France,Noyon
+1945,3.06,50.63,France,Lille
+1945,3.62,49.56,France,Laon
+1945,4.03,49.25,France,Reims
+1945,4.08,48.29,France,Troyes
+1945,4.71,49.76,France,Mezieres
+1945,4.84,45.76,France,Lyon
+1945,5.37,49.15,France,Verdun
+1945,5.42,43.32,France,Marseille
+1945,5.56,48.89,France,Saint-Mihiel
+1945,5.93,49.25,France,Briey
+1945,6.02,47.24,France,Besancon
+1945,6.07,46.438,France,Dappes
+1945,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1945,6.08,46.23,Switzerland,Meyrin
+1945,6.116,46.497,Switzerland,Noirmont (bosco)
+1945,6.145,46.2,Switzerland,Ginevra
+1945,6.15,46.285,Switzerland,Versoix
+1945,6.17,48.68,France,Nancy
+1945,6.17,49.11,France,Metz
+1945,6.65,46.54,Switzerland,Losanna
+1945,6.85,47.64,France,Belfort
+1945,6.9,47.01,Switzerland,Neuchatel
+1945,7.05,48.73,France,Sarrebourg
+1945,7.07,47.41,Switzerland,Porrentruy
+1945,7.08,47.81,France,Thann
+1945,7.22,48.48,France,Schirmeck
+1945,7.24,47.14,Switzerland,Bienne
+1945,7.25,47.62,France,Altkirch
+1945,7.34,47.75,France,Mulhouse
+1945,7.35,47.365,Switzerland,Delemont
+1945,7.36,46.23,Switzerland,Sion
+1945,7.36,48.08,France,Colmar
+1945,7.405,43.742,Monaco,Monaco
+1945,7.45,46.95,Switzerland,Berna
+1945,7.47,43.775,France,Roccabruna
+1945,7.6,47.55,Switzerland,Basilea
+1945,7.625,47.497,Switzerland,Arlesheim
+1945,7.72,48.57,France,Strasbourg
+1945,7.82,47.53,Switzerland,Rheinfelden
+1945,8.54,47.38,Switzerland,Zurigo
+1945,8.6,47.71,Switzerland,Sciaffusa
+1945,8.78,41.95,France,Ajaccio
+1945,8.95,46.03,Switzerland,Lugano
+1945,9.37,47.42,Switzerland,San Gallo
+1945,9.53,46.85,Switzerland,Coira
+1945,10.26,46.765,Switzerland,Tarasp
+1950,-4.45,48.42,France,Brest
+1950,-0.58,44.84,France,Bordeaux
+1950,0.2,48.0,France,Le Mans
+1950,0.2,49.52,France,Le Havre
+1950,0.68,47.42,France,Tours
+1950,1.09,49.43,France,Rouen
+1950,1.44,43.6,France,Toulouse
+1950,1.49,48.44,France,Chartres
+1950,1.87,50.93,France,Calais
+1950,1.9,47.91,France,Orleans
+1950,1.985,42.465,Spain,Llivia (enclave spagnola)
+1950,2.29,49.89,France,Amiens
+1950,2.35,48.86,France,Paris
+1950,2.74,50.29,France,Arras
+1950,2.86,50.43,France,Lens
+1950,2.87,50.1,France,Bapaume
+1950,2.95,49.94,France,Peronne
+1950,3.0,49.6,France,Noyon
+1950,3.06,50.63,France,Lille
+1950,3.62,49.56,France,Laon
+1950,4.03,49.25,France,Reims
+1950,4.08,48.29,France,Troyes
+1950,4.71,49.76,France,Mezieres
+1950,4.84,45.76,France,Lyon
+1950,5.37,49.15,France,Verdun
+1950,5.42,43.32,France,Marseille
+1950,5.56,48.89,France,Saint-Mihiel
+1950,5.93,49.25,France,Briey
+1950,6.02,47.24,France,Besancon
+1950,6.07,46.438,France,Dappes
+1950,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1950,6.08,46.23,Switzerland,Meyrin
+1950,6.116,46.497,Switzerland,Noirmont (bosco)
+1950,6.145,46.2,Switzerland,Ginevra
+1950,6.15,46.285,Switzerland,Versoix
+1950,6.17,48.68,France,Nancy
+1950,6.17,49.11,France,Metz
+1950,6.65,46.54,Switzerland,Losanna
+1950,6.85,47.64,France,Belfort
+1950,6.9,47.01,Switzerland,Neuchatel
+1950,7.05,48.73,France,Sarrebourg
+1950,7.07,47.41,Switzerland,Porrentruy
+1950,7.08,47.81,France,Thann
+1950,7.22,48.48,France,Schirmeck
+1950,7.24,47.14,Switzerland,Bienne
+1950,7.25,47.62,France,Altkirch
+1950,7.34,47.75,France,Mulhouse
+1950,7.35,47.365,Switzerland,Delemont
+1950,7.36,46.23,Switzerland,Sion
+1950,7.36,48.08,France,Colmar
+1950,7.405,43.742,Monaco,Monaco
+1950,7.45,46.95,Switzerland,Berna
+1950,7.47,43.775,France,Roccabruna
+1950,7.6,47.55,Switzerland,Basilea
+1950,7.625,47.497,Switzerland,Arlesheim
+1950,7.72,48.57,France,Strasbourg
+1950,7.82,47.53,Switzerland,Rheinfelden
+1950,8.54,47.38,Switzerland,Zurigo
+1950,8.6,47.71,Switzerland,Sciaffusa
+1950,8.78,41.95,France,Ajaccio
+1950,8.95,46.03,Switzerland,Lugano
+1950,9.37,47.42,Switzerland,San Gallo
+1950,9.53,46.85,Switzerland,Coira
+1950,10.26,46.765,Switzerland,Tarasp
+1955,-4.45,48.42,France,Brest
+1955,-0.58,44.84,France,Bordeaux
+1955,0.2,48.0,France,Le Mans
+1955,0.2,49.52,France,Le Havre
+1955,0.68,47.42,France,Tours
+1955,1.09,49.43,France,Rouen
+1955,1.44,43.6,France,Toulouse
+1955,1.49,48.44,France,Chartres
+1955,1.87,50.93,France,Calais
+1955,1.9,47.91,France,Orleans
+1955,1.985,42.465,Spain,Llivia (enclave spagnola)
+1955,2.29,49.89,France,Amiens
+1955,2.35,48.86,France,Paris
+1955,2.74,50.29,France,Arras
+1955,2.86,50.43,France,Lens
+1955,2.87,50.1,France,Bapaume
+1955,2.95,49.94,France,Peronne
+1955,3.0,49.6,France,Noyon
+1955,3.06,50.63,France,Lille
+1955,3.62,49.56,France,Laon
+1955,4.03,49.25,France,Reims
+1955,4.08,48.29,France,Troyes
+1955,4.71,49.76,France,Mezieres
+1955,4.84,45.76,France,Lyon
+1955,5.37,49.15,France,Verdun
+1955,5.42,43.32,France,Marseille
+1955,5.56,48.89,France,Saint-Mihiel
+1955,5.93,49.25,France,Briey
+1955,6.02,47.24,France,Besancon
+1955,6.07,46.438,France,Dappes
+1955,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1955,6.08,46.23,Switzerland,Meyrin
+1955,6.116,46.497,Switzerland,Noirmont (bosco)
+1955,6.145,46.2,Switzerland,Ginevra
+1955,6.15,46.285,Switzerland,Versoix
+1955,6.17,48.68,France,Nancy
+1955,6.17,49.11,France,Metz
+1955,6.65,46.54,Switzerland,Losanna
+1955,6.85,47.64,France,Belfort
+1955,6.9,47.01,Switzerland,Neuchatel
+1955,7.05,48.73,France,Sarrebourg
+1955,7.07,47.41,Switzerland,Porrentruy
+1955,7.08,47.81,France,Thann
+1955,7.22,48.48,France,Schirmeck
+1955,7.24,47.14,Switzerland,Bienne
+1955,7.25,47.62,France,Altkirch
+1955,7.34,47.75,France,Mulhouse
+1955,7.35,47.365,Switzerland,Delemont
+1955,7.36,46.23,Switzerland,Sion
+1955,7.36,48.08,France,Colmar
+1955,7.405,43.742,Monaco,Monaco
+1955,7.45,46.95,Switzerland,Berna
+1955,7.47,43.775,France,Roccabruna
+1955,7.6,47.55,Switzerland,Basilea
+1955,7.625,47.497,Switzerland,Arlesheim
+1955,7.72,48.57,France,Strasbourg
+1955,7.82,47.53,Switzerland,Rheinfelden
+1955,8.54,47.38,Switzerland,Zurigo
+1955,8.6,47.71,Switzerland,Sciaffusa
+1955,8.78,41.95,France,Ajaccio
+1955,8.95,46.03,Switzerland,Lugano
+1955,9.37,47.42,Switzerland,San Gallo
+1955,9.53,46.85,Switzerland,Coira
+1955,10.26,46.765,Switzerland,Tarasp
+1960,-4.45,48.42,France,Brest
+1960,-0.58,44.84,France,Bordeaux
+1960,0.2,48.0,France,Le Mans
+1960,0.2,49.52,France,Le Havre
+1960,0.68,47.42,France,Tours
+1960,1.09,49.43,France,Rouen
+1960,1.44,43.6,France,Toulouse
+1960,1.49,48.44,France,Chartres
+1960,1.87,50.93,France,Calais
+1960,1.9,47.91,France,Orleans
+1960,1.985,42.465,Spain,Llivia (enclave spagnola)
+1960,2.29,49.89,France,Amiens
+1960,2.35,48.86,France,Paris
+1960,2.74,50.29,France,Arras
+1960,2.86,50.43,France,Lens
+1960,2.87,50.1,France,Bapaume
+1960,2.95,49.94,France,Peronne
+1960,3.0,49.6,France,Noyon
+1960,3.06,50.63,France,Lille
+1960,3.62,49.56,France,Laon
+1960,4.03,49.25,France,Reims
+1960,4.08,48.29,France,Troyes
+1960,4.71,49.76,France,Mezieres
+1960,4.84,45.76,France,Lyon
+1960,5.37,49.15,France,Verdun
+1960,5.42,43.32,France,Marseille
+1960,5.56,48.89,France,Saint-Mihiel
+1960,5.93,49.25,France,Briey
+1960,6.02,47.24,France,Besancon
+1960,6.07,46.438,France,Dappes
+1960,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1960,6.08,46.23,Switzerland,Meyrin
+1960,6.116,46.497,Switzerland,Noirmont (bosco)
+1960,6.145,46.2,Switzerland,Ginevra
+1960,6.15,46.285,Switzerland,Versoix
+1960,6.17,48.68,France,Nancy
+1960,6.17,49.11,France,Metz
+1960,6.65,46.54,Switzerland,Losanna
+1960,6.85,47.64,France,Belfort
+1960,6.9,47.01,Switzerland,Neuchatel
+1960,7.05,48.73,France,Sarrebourg
+1960,7.07,47.41,Switzerland,Porrentruy
+1960,7.08,47.81,France,Thann
+1960,7.22,48.48,France,Schirmeck
+1960,7.24,47.14,Switzerland,Bienne
+1960,7.25,47.62,France,Altkirch
+1960,7.34,47.75,France,Mulhouse
+1960,7.35,47.365,Switzerland,Delemont
+1960,7.36,46.23,Switzerland,Sion
+1960,7.36,48.08,France,Colmar
+1960,7.405,43.742,Monaco,Monaco
+1960,7.45,46.95,Switzerland,Berna
+1960,7.47,43.775,France,Roccabruna
+1960,7.6,47.55,Switzerland,Basilea
+1960,7.625,47.497,Switzerland,Arlesheim
+1960,7.72,48.57,France,Strasbourg
+1960,7.82,47.53,Switzerland,Rheinfelden
+1960,8.54,47.38,Switzerland,Zurigo
+1960,8.6,47.71,Switzerland,Sciaffusa
+1960,8.78,41.95,France,Ajaccio
+1960,8.95,46.03,Switzerland,Lugano
+1960,9.37,47.42,Switzerland,San Gallo
+1960,9.53,46.85,Switzerland,Coira
+1960,10.26,46.765,Switzerland,Tarasp
+1965,-4.45,48.42,France,Brest
+1965,-0.58,44.84,France,Bordeaux
+1965,0.2,48.0,France,Le Mans
+1965,0.2,49.52,France,Le Havre
+1965,0.68,47.42,France,Tours
+1965,1.09,49.43,France,Rouen
+1965,1.44,43.6,France,Toulouse
+1965,1.49,48.44,France,Chartres
+1965,1.87,50.93,France,Calais
+1965,1.9,47.91,France,Orleans
+1965,1.985,42.465,Spain,Llivia (enclave spagnola)
+1965,2.29,49.89,France,Amiens
+1965,2.35,48.86,France,Paris
+1965,2.74,50.29,France,Arras
+1965,2.86,50.43,France,Lens
+1965,2.87,50.1,France,Bapaume
+1965,2.95,49.94,France,Peronne
+1965,3.0,49.6,France,Noyon
+1965,3.06,50.63,France,Lille
+1965,3.62,49.56,France,Laon
+1965,4.03,49.25,France,Reims
+1965,4.08,48.29,France,Troyes
+1965,4.71,49.76,France,Mezieres
+1965,4.84,45.76,France,Lyon
+1965,5.37,49.15,France,Verdun
+1965,5.42,43.32,France,Marseille
+1965,5.56,48.89,France,Saint-Mihiel
+1965,5.93,49.25,France,Briey
+1965,6.02,47.24,France,Besancon
+1965,6.07,46.438,France,Dappes
+1965,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1965,6.08,46.23,Switzerland,Meyrin
+1965,6.116,46.497,Switzerland,Noirmont (bosco)
+1965,6.145,46.2,Switzerland,Ginevra
+1965,6.15,46.285,Switzerland,Versoix
+1965,6.17,48.68,France,Nancy
+1965,6.17,49.11,France,Metz
+1965,6.65,46.54,Switzerland,Losanna
+1965,6.85,47.64,France,Belfort
+1965,6.9,47.01,Switzerland,Neuchatel
+1965,7.05,48.73,France,Sarrebourg
+1965,7.07,47.41,Switzerland,Porrentruy
+1965,7.08,47.81,France,Thann
+1965,7.22,48.48,France,Schirmeck
+1965,7.24,47.14,Switzerland,Bienne
+1965,7.25,47.62,France,Altkirch
+1965,7.34,47.75,France,Mulhouse
+1965,7.35,47.365,Switzerland,Delemont
+1965,7.36,46.23,Switzerland,Sion
+1965,7.36,48.08,France,Colmar
+1965,7.405,43.742,Monaco,Monaco
+1965,7.45,46.95,Switzerland,Berna
+1965,7.47,43.775,France,Roccabruna
+1965,7.6,47.55,Switzerland,Basilea
+1965,7.625,47.497,Switzerland,Arlesheim
+1965,7.72,48.57,France,Strasbourg
+1965,7.82,47.53,Switzerland,Rheinfelden
+1965,8.54,47.38,Switzerland,Zurigo
+1965,8.6,47.71,Switzerland,Sciaffusa
+1965,8.78,41.95,France,Ajaccio
+1965,8.95,46.03,Switzerland,Lugano
+1965,9.37,47.42,Switzerland,San Gallo
+1965,9.53,46.85,Switzerland,Coira
+1965,10.26,46.765,Switzerland,Tarasp
+1970,-4.45,48.42,France,Brest
+1970,-0.58,44.84,France,Bordeaux
+1970,0.2,48.0,France,Le Mans
+1970,0.2,49.52,France,Le Havre
+1970,0.68,47.42,France,Tours
+1970,1.09,49.43,France,Rouen
+1970,1.44,43.6,France,Toulouse
+1970,1.49,48.44,France,Chartres
+1970,1.87,50.93,France,Calais
+1970,1.9,47.91,France,Orleans
+1970,1.985,42.465,Spain,Llivia (enclave spagnola)
+1970,2.29,49.89,France,Amiens
+1970,2.35,48.86,France,Paris
+1970,2.74,50.29,France,Arras
+1970,2.86,50.43,France,Lens
+1970,2.87,50.1,France,Bapaume
+1970,2.95,49.94,France,Peronne
+1970,3.0,49.6,France,Noyon
+1970,3.06,50.63,France,Lille
+1970,3.62,49.56,France,Laon
+1970,4.03,49.25,France,Reims
+1970,4.08,48.29,France,Troyes
+1970,4.71,49.76,France,Mezieres
+1970,4.84,45.76,France,Lyon
+1970,5.37,49.15,France,Verdun
+1970,5.42,43.32,France,Marseille
+1970,5.56,48.89,France,Saint-Mihiel
+1970,5.93,49.25,France,Briey
+1970,6.02,47.24,France,Besancon
+1970,6.07,46.438,France,Dappes
+1970,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1970,6.08,46.23,Switzerland,Meyrin
+1970,6.116,46.497,Switzerland,Noirmont (bosco)
+1970,6.145,46.2,Switzerland,Ginevra
+1970,6.15,46.285,Switzerland,Versoix
+1970,6.17,48.68,France,Nancy
+1970,6.17,49.11,France,Metz
+1970,6.65,46.54,Switzerland,Losanna
+1970,6.85,47.64,France,Belfort
+1970,6.9,47.01,Switzerland,Neuchatel
+1970,7.05,48.73,France,Sarrebourg
+1970,7.07,47.41,Switzerland,Porrentruy
+1970,7.08,47.81,France,Thann
+1970,7.22,48.48,France,Schirmeck
+1970,7.24,47.14,Switzerland,Bienne
+1970,7.25,47.62,France,Altkirch
+1970,7.34,47.75,France,Mulhouse
+1970,7.35,47.365,Switzerland,Delemont
+1970,7.36,46.23,Switzerland,Sion
+1970,7.36,48.08,France,Colmar
+1970,7.405,43.742,Monaco,Monaco
+1970,7.45,46.95,Switzerland,Berna
+1970,7.47,43.775,France,Roccabruna
+1970,7.6,47.55,Switzerland,Basilea
+1970,7.625,47.497,Switzerland,Arlesheim
+1970,7.72,48.57,France,Strasbourg
+1970,7.82,47.53,Switzerland,Rheinfelden
+1970,8.54,47.38,Switzerland,Zurigo
+1970,8.6,47.71,Switzerland,Sciaffusa
+1970,8.78,41.95,France,Ajaccio
+1970,8.95,46.03,Switzerland,Lugano
+1970,9.37,47.42,Switzerland,San Gallo
+1970,9.53,46.85,Switzerland,Coira
+1970,10.26,46.765,Switzerland,Tarasp
+1975,-4.45,48.42,France,Brest
+1975,-0.58,44.84,France,Bordeaux
+1975,0.2,48.0,France,Le Mans
+1975,0.2,49.52,France,Le Havre
+1975,0.68,47.42,France,Tours
+1975,1.09,49.43,France,Rouen
+1975,1.44,43.6,France,Toulouse
+1975,1.49,48.44,France,Chartres
+1975,1.87,50.93,France,Calais
+1975,1.9,47.91,France,Orleans
+1975,1.985,42.465,Spain,Llivia (enclave spagnola)
+1975,2.29,49.89,France,Amiens
+1975,2.35,48.86,France,Paris
+1975,2.74,50.29,France,Arras
+1975,2.86,50.43,France,Lens
+1975,2.87,50.1,France,Bapaume
+1975,2.95,49.94,France,Peronne
+1975,3.0,49.6,France,Noyon
+1975,3.06,50.63,France,Lille
+1975,3.62,49.56,France,Laon
+1975,4.03,49.25,France,Reims
+1975,4.08,48.29,France,Troyes
+1975,4.71,49.76,France,Mezieres
+1975,4.84,45.76,France,Lyon
+1975,5.37,49.15,France,Verdun
+1975,5.42,43.32,France,Marseille
+1975,5.56,48.89,France,Saint-Mihiel
+1975,5.93,49.25,France,Briey
+1975,6.02,47.24,France,Besancon
+1975,6.07,46.438,France,Dappes
+1975,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1975,6.08,46.23,Switzerland,Meyrin
+1975,6.116,46.497,Switzerland,Noirmont (bosco)
+1975,6.145,46.2,Switzerland,Ginevra
+1975,6.15,46.285,Switzerland,Versoix
+1975,6.17,48.68,France,Nancy
+1975,6.17,49.11,France,Metz
+1975,6.65,46.54,Switzerland,Losanna
+1975,6.85,47.64,France,Belfort
+1975,6.9,47.01,Switzerland,Neuchatel
+1975,7.05,48.73,France,Sarrebourg
+1975,7.07,47.41,Switzerland,Porrentruy
+1975,7.08,47.81,France,Thann
+1975,7.22,48.48,France,Schirmeck
+1975,7.24,47.14,Switzerland,Bienne
+1975,7.25,47.62,France,Altkirch
+1975,7.34,47.75,France,Mulhouse
+1975,7.35,47.365,Switzerland,Delemont
+1975,7.36,46.23,Switzerland,Sion
+1975,7.36,48.08,France,Colmar
+1975,7.405,43.742,Monaco,Monaco
+1975,7.45,46.95,Switzerland,Berna
+1975,7.47,43.775,France,Roccabruna
+1975,7.6,47.55,Switzerland,Basilea
+1975,7.625,47.497,Switzerland,Arlesheim
+1975,7.72,48.57,France,Strasbourg
+1975,7.82,47.53,Switzerland,Rheinfelden
+1975,8.54,47.38,Switzerland,Zurigo
+1975,8.6,47.71,Switzerland,Sciaffusa
+1975,8.78,41.95,France,Ajaccio
+1975,8.95,46.03,Switzerland,Lugano
+1975,9.37,47.42,Switzerland,San Gallo
+1975,9.53,46.85,Switzerland,Coira
+1975,10.26,46.765,Switzerland,Tarasp
+1980,-4.45,48.42,France,Brest
+1980,-0.58,44.84,France,Bordeaux
+1980,0.2,48.0,France,Le Mans
+1980,0.2,49.52,France,Le Havre
+1980,0.68,47.42,France,Tours
+1980,1.09,49.43,France,Rouen
+1980,1.44,43.6,France,Toulouse
+1980,1.49,48.44,France,Chartres
+1980,1.87,50.93,France,Calais
+1980,1.9,47.91,France,Orleans
+1980,1.985,42.465,Spain,Llivia (enclave spagnola)
+1980,2.29,49.89,France,Amiens
+1980,2.35,48.86,France,Paris
+1980,2.74,50.29,France,Arras
+1980,2.86,50.43,France,Lens
+1980,2.87,50.1,France,Bapaume
+1980,2.95,49.94,France,Peronne
+1980,3.0,49.6,France,Noyon
+1980,3.06,50.63,France,Lille
+1980,3.62,49.56,France,Laon
+1980,4.03,49.25,France,Reims
+1980,4.08,48.29,France,Troyes
+1980,4.71,49.76,France,Mezieres
+1980,4.84,45.76,France,Lyon
+1980,5.37,49.15,France,Verdun
+1980,5.42,43.32,France,Marseille
+1980,5.56,48.89,France,Saint-Mihiel
+1980,5.93,49.25,France,Briey
+1980,6.02,47.24,France,Besancon
+1980,6.07,46.438,France,Dappes
+1980,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1980,6.08,46.23,Switzerland,Meyrin
+1980,6.116,46.497,Switzerland,Noirmont (bosco)
+1980,6.145,46.2,Switzerland,Ginevra
+1980,6.15,46.285,Switzerland,Versoix
+1980,6.17,48.68,France,Nancy
+1980,6.17,49.11,France,Metz
+1980,6.65,46.54,Switzerland,Losanna
+1980,6.85,47.64,France,Belfort
+1980,6.9,47.01,Switzerland,Neuchatel
+1980,7.05,48.73,France,Sarrebourg
+1980,7.07,47.41,Switzerland,Porrentruy
+1980,7.08,47.81,France,Thann
+1980,7.22,48.48,France,Schirmeck
+1980,7.24,47.14,Switzerland,Bienne
+1980,7.25,47.62,France,Altkirch
+1980,7.34,47.75,France,Mulhouse
+1980,7.35,47.365,Switzerland,Delemont
+1980,7.36,46.23,Switzerland,Sion
+1980,7.36,48.08,France,Colmar
+1980,7.405,43.742,Monaco,Monaco
+1980,7.45,46.95,Switzerland,Berna
+1980,7.47,43.775,France,Roccabruna
+1980,7.6,47.55,Switzerland,Basilea
+1980,7.625,47.497,Switzerland,Arlesheim
+1980,7.72,48.57,France,Strasbourg
+1980,7.82,47.53,Switzerland,Rheinfelden
+1980,8.54,47.38,Switzerland,Zurigo
+1980,8.6,47.71,Switzerland,Sciaffusa
+1980,8.78,41.95,France,Ajaccio
+1980,8.95,46.03,Switzerland,Lugano
+1980,9.37,47.42,Switzerland,San Gallo
+1980,9.53,46.85,Switzerland,Coira
+1980,10.26,46.765,Switzerland,Tarasp
+1985,-4.45,48.42,France,Brest
+1985,-0.58,44.84,France,Bordeaux
+1985,0.2,48.0,France,Le Mans
+1985,0.2,49.52,France,Le Havre
+1985,0.68,47.42,France,Tours
+1985,1.09,49.43,France,Rouen
+1985,1.44,43.6,France,Toulouse
+1985,1.49,48.44,France,Chartres
+1985,1.87,50.93,France,Calais
+1985,1.9,47.91,France,Orleans
+1985,1.985,42.465,Spain,Llivia (enclave spagnola)
+1985,2.29,49.89,France,Amiens
+1985,2.35,48.86,France,Paris
+1985,2.74,50.29,France,Arras
+1985,2.86,50.43,France,Lens
+1985,2.87,50.1,France,Bapaume
+1985,2.95,49.94,France,Peronne
+1985,3.0,49.6,France,Noyon
+1985,3.06,50.63,France,Lille
+1985,3.62,49.56,France,Laon
+1985,4.03,49.25,France,Reims
+1985,4.08,48.29,France,Troyes
+1985,4.71,49.76,France,Mezieres
+1985,4.84,45.76,France,Lyon
+1985,5.37,49.15,France,Verdun
+1985,5.42,43.32,France,Marseille
+1985,5.56,48.89,France,Saint-Mihiel
+1985,5.93,49.25,France,Briey
+1985,6.02,47.24,France,Besancon
+1985,6.07,46.438,France,Dappes
+1985,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1985,6.08,46.23,Switzerland,Meyrin
+1985,6.116,46.497,Switzerland,Noirmont (bosco)
+1985,6.145,46.2,Switzerland,Ginevra
+1985,6.15,46.285,Switzerland,Versoix
+1985,6.17,48.68,France,Nancy
+1985,6.17,49.11,France,Metz
+1985,6.65,46.54,Switzerland,Losanna
+1985,6.85,47.64,France,Belfort
+1985,6.9,47.01,Switzerland,Neuchatel
+1985,7.05,48.73,France,Sarrebourg
+1985,7.07,47.41,Switzerland,Porrentruy
+1985,7.08,47.81,France,Thann
+1985,7.22,48.48,France,Schirmeck
+1985,7.24,47.14,Switzerland,Bienne
+1985,7.25,47.62,France,Altkirch
+1985,7.34,47.75,France,Mulhouse
+1985,7.35,47.365,Switzerland,Delemont
+1985,7.36,46.23,Switzerland,Sion
+1985,7.36,48.08,France,Colmar
+1985,7.405,43.742,Monaco,Monaco
+1985,7.45,46.95,Switzerland,Berna
+1985,7.47,43.775,France,Roccabruna
+1985,7.6,47.55,Switzerland,Basilea
+1985,7.625,47.497,Switzerland,Arlesheim
+1985,7.72,48.57,France,Strasbourg
+1985,7.82,47.53,Switzerland,Rheinfelden
+1985,8.54,47.38,Switzerland,Zurigo
+1985,8.6,47.71,Switzerland,Sciaffusa
+1985,8.78,41.95,France,Ajaccio
+1985,8.95,46.03,Switzerland,Lugano
+1985,9.37,47.42,Switzerland,San Gallo
+1985,9.53,46.85,Switzerland,Coira
+1985,10.26,46.765,Switzerland,Tarasp
+1990,-4.45,48.42,France,Brest
+1990,-0.58,44.84,France,Bordeaux
+1990,0.2,48.0,France,Le Mans
+1990,0.2,49.52,France,Le Havre
+1990,0.68,47.42,France,Tours
+1990,1.09,49.43,France,Rouen
+1990,1.44,43.6,France,Toulouse
+1990,1.49,48.44,France,Chartres
+1990,1.87,50.93,France,Calais
+1990,1.9,47.91,France,Orleans
+1990,1.985,42.465,Spain,Llivia (enclave spagnola)
+1990,2.29,49.89,France,Amiens
+1990,2.35,48.86,France,Paris
+1990,2.74,50.29,France,Arras
+1990,2.86,50.43,France,Lens
+1990,2.87,50.1,France,Bapaume
+1990,2.95,49.94,France,Peronne
+1990,3.0,49.6,France,Noyon
+1990,3.06,50.63,France,Lille
+1990,3.62,49.56,France,Laon
+1990,4.03,49.25,France,Reims
+1990,4.08,48.29,France,Troyes
+1990,4.71,49.76,France,Mezieres
+1990,4.84,45.76,France,Lyon
+1990,5.37,49.15,France,Verdun
+1990,5.42,43.32,France,Marseille
+1990,5.56,48.89,France,Saint-Mihiel
+1990,5.93,49.25,France,Briey
+1990,6.02,47.24,France,Besancon
+1990,6.07,46.438,France,Dappes
+1990,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1990,6.08,46.23,Switzerland,Meyrin
+1990,6.116,46.497,Switzerland,Noirmont (bosco)
+1990,6.145,46.2,Switzerland,Ginevra
+1990,6.15,46.285,Switzerland,Versoix
+1990,6.17,48.68,France,Nancy
+1990,6.17,49.11,France,Metz
+1990,6.65,46.54,Switzerland,Losanna
+1990,6.85,47.64,France,Belfort
+1990,6.9,47.01,Switzerland,Neuchatel
+1990,7.05,48.73,France,Sarrebourg
+1990,7.07,47.41,Switzerland,Porrentruy
+1990,7.08,47.81,France,Thann
+1990,7.22,48.48,France,Schirmeck
+1990,7.24,47.14,Switzerland,Bienne
+1990,7.25,47.62,France,Altkirch
+1990,7.34,47.75,France,Mulhouse
+1990,7.35,47.365,Switzerland,Delemont
+1990,7.36,46.23,Switzerland,Sion
+1990,7.36,48.08,France,Colmar
+1990,7.405,43.742,Monaco,Monaco
+1990,7.45,46.95,Switzerland,Berna
+1990,7.47,43.775,France,Roccabruna
+1990,7.6,47.55,Switzerland,Basilea
+1990,7.625,47.497,Switzerland,Arlesheim
+1990,7.72,48.57,France,Strasbourg
+1990,7.82,47.53,Switzerland,Rheinfelden
+1990,8.54,47.38,Switzerland,Zurigo
+1990,8.6,47.71,Switzerland,Sciaffusa
+1990,8.78,41.95,France,Ajaccio
+1990,8.95,46.03,Switzerland,Lugano
+1990,9.37,47.42,Switzerland,San Gallo
+1990,9.53,46.85,Switzerland,Coira
+1990,10.26,46.765,Switzerland,Tarasp
+1995,-4.45,48.42,France,Brest
+1995,-0.58,44.84,France,Bordeaux
+1995,0.2,48.0,France,Le Mans
+1995,0.2,49.52,France,Le Havre
+1995,0.68,47.42,France,Tours
+1995,1.09,49.43,France,Rouen
+1995,1.44,43.6,France,Toulouse
+1995,1.49,48.44,France,Chartres
+1995,1.87,50.93,France,Calais
+1995,1.9,47.91,France,Orleans
+1995,1.985,42.465,Spain,Llivia (enclave spagnola)
+1995,2.29,49.89,France,Amiens
+1995,2.35,48.86,France,Paris
+1995,2.74,50.29,France,Arras
+1995,2.86,50.43,France,Lens
+1995,2.87,50.1,France,Bapaume
+1995,2.95,49.94,France,Peronne
+1995,3.0,49.6,France,Noyon
+1995,3.06,50.63,France,Lille
+1995,3.62,49.56,France,Laon
+1995,4.03,49.25,France,Reims
+1995,4.08,48.29,France,Troyes
+1995,4.71,49.76,France,Mezieres
+1995,4.84,45.76,France,Lyon
+1995,5.37,49.15,France,Verdun
+1995,5.42,43.32,France,Marseille
+1995,5.56,48.89,France,Saint-Mihiel
+1995,5.93,49.25,France,Briey
+1995,6.02,47.24,France,Besancon
+1995,6.07,46.438,France,Dappes
+1995,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+1995,6.08,46.23,Switzerland,Meyrin
+1995,6.116,46.497,Switzerland,Noirmont (bosco)
+1995,6.145,46.2,Switzerland,Ginevra
+1995,6.15,46.285,Switzerland,Versoix
+1995,6.17,48.68,France,Nancy
+1995,6.17,49.11,France,Metz
+1995,6.65,46.54,Switzerland,Losanna
+1995,6.85,47.64,France,Belfort
+1995,6.9,47.01,Switzerland,Neuchatel
+1995,7.05,48.73,France,Sarrebourg
+1995,7.07,47.41,Switzerland,Porrentruy
+1995,7.08,47.81,France,Thann
+1995,7.22,48.48,France,Schirmeck
+1995,7.24,47.14,Switzerland,Bienne
+1995,7.25,47.62,France,Altkirch
+1995,7.34,47.75,France,Mulhouse
+1995,7.35,47.365,Switzerland,Delemont
+1995,7.36,46.23,Switzerland,Sion
+1995,7.36,48.08,France,Colmar
+1995,7.405,43.742,Monaco,Monaco
+1995,7.45,46.95,Switzerland,Berna
+1995,7.47,43.775,France,Roccabruna
+1995,7.6,47.55,Switzerland,Basilea
+1995,7.625,47.497,Switzerland,Arlesheim
+1995,7.72,48.57,France,Strasbourg
+1995,7.82,47.53,Switzerland,Rheinfelden
+1995,8.54,47.38,Switzerland,Zurigo
+1995,8.6,47.71,Switzerland,Sciaffusa
+1995,8.78,41.95,France,Ajaccio
+1995,8.95,46.03,Switzerland,Lugano
+1995,9.37,47.42,Switzerland,San Gallo
+1995,9.53,46.85,Switzerland,Coira
+1995,10.26,46.765,Switzerland,Tarasp
+2000,-4.45,48.42,France,Brest
+2000,-0.58,44.84,France,Bordeaux
+2000,0.2,48.0,France,Le Mans
+2000,0.2,49.52,France,Le Havre
+2000,0.68,47.42,France,Tours
+2000,1.09,49.43,France,Rouen
+2000,1.44,43.6,France,Toulouse
+2000,1.49,48.44,France,Chartres
+2000,1.87,50.93,France,Calais
+2000,1.9,47.91,France,Orleans
+2000,1.985,42.465,Spain,Llivia (enclave spagnola)
+2000,2.29,49.89,France,Amiens
+2000,2.35,48.86,France,Paris
+2000,2.74,50.29,France,Arras
+2000,2.86,50.43,France,Lens
+2000,2.87,50.1,France,Bapaume
+2000,2.95,49.94,France,Peronne
+2000,3.0,49.6,France,Noyon
+2000,3.06,50.63,France,Lille
+2000,3.62,49.56,France,Laon
+2000,4.03,49.25,France,Reims
+2000,4.08,48.29,France,Troyes
+2000,4.71,49.76,France,Mezieres
+2000,4.84,45.76,France,Lyon
+2000,5.37,49.15,France,Verdun
+2000,5.42,43.32,France,Marseille
+2000,5.56,48.89,France,Saint-Mihiel
+2000,5.93,49.25,France,Briey
+2000,6.02,47.24,France,Besancon
+2000,6.07,46.438,France,Dappes
+2000,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+2000,6.08,46.23,Switzerland,Meyrin
+2000,6.116,46.497,Switzerland,Noirmont (bosco)
+2000,6.145,46.2,Switzerland,Ginevra
+2000,6.15,46.285,Switzerland,Versoix
+2000,6.17,48.68,France,Nancy
+2000,6.17,49.11,France,Metz
+2000,6.65,46.54,Switzerland,Losanna
+2000,6.85,47.64,France,Belfort
+2000,6.9,47.01,Switzerland,Neuchatel
+2000,7.05,48.73,France,Sarrebourg
+2000,7.07,47.41,Switzerland,Porrentruy
+2000,7.08,47.81,France,Thann
+2000,7.22,48.48,France,Schirmeck
+2000,7.24,47.14,Switzerland,Bienne
+2000,7.25,47.62,France,Altkirch
+2000,7.34,47.75,France,Mulhouse
+2000,7.35,47.365,Switzerland,Delemont
+2000,7.36,46.23,Switzerland,Sion
+2000,7.36,48.08,France,Colmar
+2000,7.405,43.742,Monaco,Monaco
+2000,7.45,46.95,Switzerland,Berna
+2000,7.47,43.775,France,Roccabruna
+2000,7.6,47.55,Switzerland,Basilea
+2000,7.625,47.497,Switzerland,Arlesheim
+2000,7.72,48.57,France,Strasbourg
+2000,7.82,47.53,Switzerland,Rheinfelden
+2000,8.54,47.38,Switzerland,Zurigo
+2000,8.6,47.71,Switzerland,Sciaffusa
+2000,8.78,41.95,France,Ajaccio
+2000,8.95,46.03,Switzerland,Lugano
+2000,9.37,47.42,Switzerland,San Gallo
+2000,9.53,46.85,Switzerland,Coira
+2000,10.26,46.765,Switzerland,Tarasp
+2005,-4.45,48.42,France,Brest
+2005,-0.58,44.84,France,Bordeaux
+2005,0.2,48.0,France,Le Mans
+2005,0.2,49.52,France,Le Havre
+2005,0.68,47.42,France,Tours
+2005,1.09,49.43,France,Rouen
+2005,1.44,43.6,France,Toulouse
+2005,1.49,48.44,France,Chartres
+2005,1.87,50.93,France,Calais
+2005,1.9,47.91,France,Orleans
+2005,1.985,42.465,Spain,Llivia (enclave spagnola)
+2005,2.29,49.89,France,Amiens
+2005,2.35,48.86,France,Paris
+2005,2.74,50.29,France,Arras
+2005,2.86,50.43,France,Lens
+2005,2.87,50.1,France,Bapaume
+2005,2.95,49.94,France,Peronne
+2005,3.0,49.6,France,Noyon
+2005,3.06,50.63,France,Lille
+2005,3.62,49.56,France,Laon
+2005,4.03,49.25,France,Reims
+2005,4.08,48.29,France,Troyes
+2005,4.71,49.76,France,Mezieres
+2005,4.84,45.76,France,Lyon
+2005,5.37,49.15,France,Verdun
+2005,5.42,43.32,France,Marseille
+2005,5.56,48.89,France,Saint-Mihiel
+2005,5.93,49.25,France,Briey
+2005,6.02,47.24,France,Besancon
+2005,6.07,46.438,France,Dappes
+2005,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+2005,6.08,46.23,Switzerland,Meyrin
+2005,6.116,46.497,Switzerland,Noirmont (bosco)
+2005,6.145,46.2,Switzerland,Ginevra
+2005,6.15,46.285,Switzerland,Versoix
+2005,6.17,48.68,France,Nancy
+2005,6.17,49.11,France,Metz
+2005,6.65,46.54,Switzerland,Losanna
+2005,6.85,47.64,France,Belfort
+2005,6.9,47.01,Switzerland,Neuchatel
+2005,7.05,48.73,France,Sarrebourg
+2005,7.07,47.41,Switzerland,Porrentruy
+2005,7.08,47.81,France,Thann
+2005,7.22,48.48,France,Schirmeck
+2005,7.24,47.14,Switzerland,Bienne
+2005,7.25,47.62,France,Altkirch
+2005,7.34,47.75,France,Mulhouse
+2005,7.35,47.365,Switzerland,Delemont
+2005,7.36,46.23,Switzerland,Sion
+2005,7.36,48.08,France,Colmar
+2005,7.405,43.742,Monaco,Monaco
+2005,7.45,46.95,Switzerland,Berna
+2005,7.47,43.775,France,Roccabruna
+2005,7.6,47.55,Switzerland,Basilea
+2005,7.625,47.497,Switzerland,Arlesheim
+2005,7.72,48.57,France,Strasbourg
+2005,7.82,47.53,Switzerland,Rheinfelden
+2005,8.54,47.38,Switzerland,Zurigo
+2005,8.6,47.71,Switzerland,Sciaffusa
+2005,8.78,41.95,France,Ajaccio
+2005,8.95,46.03,Switzerland,Lugano
+2005,9.37,47.42,Switzerland,San Gallo
+2005,9.53,46.85,Switzerland,Coira
+2005,10.26,46.765,Switzerland,Tarasp
+2010,-4.45,48.42,France,Brest
+2010,-0.58,44.84,France,Bordeaux
+2010,0.2,48.0,France,Le Mans
+2010,0.2,49.52,France,Le Havre
+2010,0.68,47.42,France,Tours
+2010,1.09,49.43,France,Rouen
+2010,1.44,43.6,France,Toulouse
+2010,1.49,48.44,France,Chartres
+2010,1.87,50.93,France,Calais
+2010,1.9,47.91,France,Orleans
+2010,1.985,42.465,Spain,Llivia (enclave spagnola)
+2010,2.29,49.89,France,Amiens
+2010,2.35,48.86,France,Paris
+2010,2.74,50.29,France,Arras
+2010,2.86,50.43,France,Lens
+2010,2.87,50.1,France,Bapaume
+2010,2.95,49.94,France,Peronne
+2010,3.0,49.6,France,Noyon
+2010,3.06,50.63,France,Lille
+2010,3.62,49.56,France,Laon
+2010,4.03,49.25,France,Reims
+2010,4.08,48.29,France,Troyes
+2010,4.71,49.76,France,Mezieres
+2010,4.84,45.76,France,Lyon
+2010,5.37,49.15,France,Verdun
+2010,5.42,43.32,France,Marseille
+2010,5.56,48.89,France,Saint-Mihiel
+2010,5.93,49.25,France,Briey
+2010,6.02,47.24,France,Besancon
+2010,6.07,46.438,France,Dappes
+2010,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+2010,6.08,46.23,Switzerland,Meyrin
+2010,6.116,46.497,Switzerland,Noirmont (bosco)
+2010,6.145,46.2,Switzerland,Ginevra
+2010,6.15,46.285,Switzerland,Versoix
+2010,6.17,48.68,France,Nancy
+2010,6.17,49.11,France,Metz
+2010,6.65,46.54,Switzerland,Losanna
+2010,6.85,47.64,France,Belfort
+2010,6.9,47.01,Switzerland,Neuchatel
+2010,7.05,48.73,France,Sarrebourg
+2010,7.07,47.41,Switzerland,Porrentruy
+2010,7.08,47.81,France,Thann
+2010,7.22,48.48,France,Schirmeck
+2010,7.24,47.14,Switzerland,Bienne
+2010,7.25,47.62,France,Altkirch
+2010,7.34,47.75,France,Mulhouse
+2010,7.35,47.365,Switzerland,Delemont
+2010,7.36,46.23,Switzerland,Sion
+2010,7.36,48.08,France,Colmar
+2010,7.405,43.742,Monaco,Monaco
+2010,7.45,46.95,Switzerland,Berna
+2010,7.47,43.775,France,Roccabruna
+2010,7.6,47.55,Switzerland,Basilea
+2010,7.625,47.497,Switzerland,Arlesheim
+2010,7.72,48.57,France,Strasbourg
+2010,7.82,47.53,Switzerland,Rheinfelden
+2010,8.54,47.38,Switzerland,Zurigo
+2010,8.6,47.71,Switzerland,Sciaffusa
+2010,8.78,41.95,France,Ajaccio
+2010,8.95,46.03,Switzerland,Lugano
+2010,9.37,47.42,Switzerland,San Gallo
+2010,9.53,46.85,Switzerland,Coira
+2010,10.26,46.765,Switzerland,Tarasp
+2015,-4.45,48.42,France,Brest
+2015,-0.58,44.84,France,Bordeaux
+2015,0.2,48.0,France,Le Mans
+2015,0.2,49.52,France,Le Havre
+2015,0.68,47.42,France,Tours
+2015,1.09,49.43,France,Rouen
+2015,1.44,43.6,France,Toulouse
+2015,1.49,48.44,France,Chartres
+2015,1.87,50.93,France,Calais
+2015,1.9,47.91,France,Orleans
+2015,1.985,42.465,Spain,Llivia (enclave spagnola)
+2015,2.29,49.89,France,Amiens
+2015,2.35,48.86,France,Paris
+2015,2.74,50.29,France,Arras
+2015,2.86,50.43,France,Lens
+2015,2.87,50.1,France,Bapaume
+2015,2.95,49.94,France,Peronne
+2015,3.0,49.6,France,Noyon
+2015,3.06,50.63,France,Lille
+2015,3.62,49.56,France,Laon
+2015,4.03,49.25,France,Reims
+2015,4.08,48.29,France,Troyes
+2015,4.71,49.76,France,Mezieres
+2015,4.84,45.76,France,Lyon
+2015,5.37,49.15,France,Verdun
+2015,5.42,43.32,France,Marseille
+2015,5.56,48.89,France,Saint-Mihiel
+2015,5.93,49.25,France,Briey
+2015,6.02,47.24,France,Besancon
+2015,6.07,46.438,France,Dappes
+2015,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+2015,6.08,46.23,Switzerland,Meyrin
+2015,6.116,46.497,Switzerland,Noirmont (bosco)
+2015,6.145,46.2,Switzerland,Ginevra
+2015,6.15,46.285,Switzerland,Versoix
+2015,6.17,48.68,France,Nancy
+2015,6.17,49.11,France,Metz
+2015,6.65,46.54,Switzerland,Losanna
+2015,6.85,47.64,France,Belfort
+2015,6.9,47.01,Switzerland,Neuchatel
+2015,7.05,48.73,France,Sarrebourg
+2015,7.07,47.41,Switzerland,Porrentruy
+2015,7.08,47.81,France,Thann
+2015,7.22,48.48,France,Schirmeck
+2015,7.24,47.14,Switzerland,Bienne
+2015,7.25,47.62,France,Altkirch
+2015,7.34,47.75,France,Mulhouse
+2015,7.35,47.365,Switzerland,Delemont
+2015,7.36,46.23,Switzerland,Sion
+2015,7.36,48.08,France,Colmar
+2015,7.405,43.742,Monaco,Monaco
+2015,7.45,46.95,Switzerland,Berna
+2015,7.47,43.775,France,Roccabruna
+2015,7.6,47.55,Switzerland,Basilea
+2015,7.625,47.497,Switzerland,Arlesheim
+2015,7.72,48.57,France,Strasbourg
+2015,7.82,47.53,Switzerland,Rheinfelden
+2015,8.54,47.38,Switzerland,Zurigo
+2015,8.6,47.71,Switzerland,Sciaffusa
+2015,8.78,41.95,France,Ajaccio
+2015,8.95,46.03,Switzerland,Lugano
+2015,9.37,47.42,Switzerland,San Gallo
+2015,9.53,46.85,Switzerland,Coira
+2015,10.26,46.765,Switzerland,Tarasp
+2020,-4.45,48.42,France,Brest
+2020,-0.58,44.84,France,Bordeaux
+2020,0.2,48.0,France,Le Mans
+2020,0.2,49.52,France,Le Havre
+2020,0.68,47.42,France,Tours
+2020,1.09,49.43,France,Rouen
+2020,1.44,43.6,France,Toulouse
+2020,1.49,48.44,France,Chartres
+2020,1.87,50.93,France,Calais
+2020,1.9,47.91,France,Orleans
+2020,1.985,42.465,Spain,Llivia (enclave spagnola)
+2020,2.29,49.89,France,Amiens
+2020,2.35,48.86,France,Paris
+2020,2.74,50.29,France,Arras
+2020,2.86,50.43,France,Lens
+2020,2.87,50.1,France,Bapaume
+2020,2.95,49.94,France,Peronne
+2020,3.0,49.6,France,Noyon
+2020,3.06,50.63,France,Lille
+2020,3.62,49.56,France,Laon
+2020,4.03,49.25,France,Reims
+2020,4.08,48.29,France,Troyes
+2020,4.71,49.76,France,Mezieres
+2020,4.84,45.76,France,Lyon
+2020,5.37,49.15,France,Verdun
+2020,5.42,43.32,France,Marseille
+2020,5.56,48.89,France,Saint-Mihiel
+2020,5.93,49.25,France,Briey
+2020,6.02,47.24,France,Besancon
+2020,6.07,46.438,France,Dappes
+2020,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+2020,6.08,46.23,Switzerland,Meyrin
+2020,6.116,46.497,Switzerland,Noirmont (bosco)
+2020,6.145,46.2,Switzerland,Ginevra
+2020,6.15,46.285,Switzerland,Versoix
+2020,6.17,48.68,France,Nancy
+2020,6.17,49.11,France,Metz
+2020,6.65,46.54,Switzerland,Losanna
+2020,6.85,47.64,France,Belfort
+2020,6.9,47.01,Switzerland,Neuchatel
+2020,7.05,48.73,France,Sarrebourg
+2020,7.07,47.41,Switzerland,Porrentruy
+2020,7.08,47.81,France,Thann
+2020,7.22,48.48,France,Schirmeck
+2020,7.24,47.14,Switzerland,Bienne
+2020,7.25,47.62,France,Altkirch
+2020,7.34,47.75,France,Mulhouse
+2020,7.35,47.365,Switzerland,Delemont
+2020,7.36,46.23,Switzerland,Sion
+2020,7.36,48.08,France,Colmar
+2020,7.405,43.742,Monaco,Monaco
+2020,7.45,46.95,Switzerland,Berna
+2020,7.47,43.775,France,Roccabruna
+2020,7.6,47.55,Switzerland,Basilea
+2020,7.625,47.497,Switzerland,Arlesheim
+2020,7.72,48.57,France,Strasbourg
+2020,7.82,47.53,Switzerland,Rheinfelden
+2020,8.54,47.38,Switzerland,Zurigo
+2020,8.6,47.71,Switzerland,Sciaffusa
+2020,8.78,41.95,France,Ajaccio
+2020,8.95,46.03,Switzerland,Lugano
+2020,9.37,47.42,Switzerland,San Gallo
+2020,9.53,46.85,Switzerland,Coira
+2020,10.26,46.765,Switzerland,Tarasp
+2025,-4.45,48.42,France,Brest
+2025,-0.58,44.84,France,Bordeaux
+2025,0.2,48.0,France,Le Mans
+2025,0.2,49.52,France,Le Havre
+2025,0.68,47.42,France,Tours
+2025,1.09,49.43,France,Rouen
+2025,1.44,43.6,France,Toulouse
+2025,1.49,48.44,France,Chartres
+2025,1.87,50.93,France,Calais
+2025,1.9,47.91,France,Orleans
+2025,1.985,42.465,Spain,Llivia (enclave spagnola)
+2025,2.29,49.89,France,Amiens
+2025,2.35,48.86,France,Paris
+2025,2.74,50.29,France,Arras
+2025,2.86,50.43,France,Lens
+2025,2.87,50.1,France,Bapaume
+2025,2.95,49.94,France,Peronne
+2025,3.0,49.6,France,Noyon
+2025,3.06,50.63,France,Lille
+2025,3.62,49.56,France,Laon
+2025,4.03,49.25,France,Reims
+2025,4.08,48.29,France,Troyes
+2025,4.71,49.76,France,Mezieres
+2025,4.84,45.76,France,Lyon
+2025,5.37,49.15,France,Verdun
+2025,5.42,43.32,France,Marseille
+2025,5.56,48.89,France,Saint-Mihiel
+2025,5.93,49.25,France,Briey
+2025,6.02,47.24,France,Besancon
+2025,6.07,46.438,France,Dappes
+2025,6.08,46.175,Switzerland,Bernex (Savoia fino al 1816)
+2025,6.08,46.23,Switzerland,Meyrin
+2025,6.116,46.497,Switzerland,Noirmont (bosco)
+2025,6.145,46.2,Switzerland,Ginevra
+2025,6.15,46.285,Switzerland,Versoix
+2025,6.17,48.68,France,Nancy
+2025,6.17,49.11,France,Metz
+2025,6.65,46.54,Switzerland,Losanna
+2025,6.85,47.64,France,Belfort
+2025,6.9,47.01,Switzerland,Neuchatel
+2025,7.05,48.73,France,Sarrebourg
+2025,7.07,47.41,Switzerland,Porrentruy
+2025,7.08,47.81,France,Thann
+2025,7.22,48.48,France,Schirmeck
+2025,7.24,47.14,Switzerland,Bienne
+2025,7.25,47.62,France,Altkirch
+2025,7.34,47.75,France,Mulhouse
+2025,7.35,47.365,Switzerland,Delemont
+2025,7.36,46.23,Switzerland,Sion
+2025,7.36,48.08,France,Colmar
+2025,7.405,43.742,Monaco,Monaco
+2025,7.45,46.95,Switzerland,Berna
+2025,7.47,43.775,France,Roccabruna
+2025,7.6,47.55,Switzerland,Basilea
+2025,7.625,47.497,Switzerland,Arlesheim
+2025,7.72,48.57,France,Strasbourg
+2025,7.82,47.53,Switzerland,Rheinfelden
+2025,8.54,47.38,Switzerland,Zurigo
+2025,8.6,47.71,Switzerland,Sciaffusa
+2025,8.78,41.95,France,Ajaccio
+2025,8.95,46.03,Switzerland,Lugano
+2025,9.37,47.42,Switzerland,San Gallo
+2025,9.53,46.85,Switzerland,Coira
+2025,10.26,46.765,Switzerland,Tarasp

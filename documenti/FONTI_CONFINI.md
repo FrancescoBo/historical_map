@@ -7,8 +7,11 @@ Registro unico, a partire dal 30/12/2026. Ogni confine nuovo o corretto deve ave
 |---|---|---|---|
 | Italia | 1 | 1850–2025 | **chiuso il 30/12/2026** (punti 0 errori, fuori maschera 0, nessun buco ≥5 km²); Benevento, Pontecorvo, Tenda e Briga, Moncenisio, Valle Stretta, Chaberton e Fiume in APPROX; limiti noti in «Aperto» |
 | Italia | 2 | 1800–1845 | **chiuso il 30/12/2026**: punti 0 errori su 392, fuori maschera 0, bordi non chiusi 0; linee napoleoniche APPROX |
+| Francia, Svizzera, Monaco | unico (3) | 1800–2025 | **chiuso il 30/12/2026**: punti 0 errori (2984; blocco 1: 1035; blocco 2: 392), bordi non chiusi 0, fuori maschera 0, buco più grande 2,8 km²; 147 schede-anno con spunta verde, 0 senza |
 
-Area di lavoro: Italia di oggi più Savoia, Nizza, Briga, Tenda, Moncenisio, Istria, Fiume e Zara.
+Area di lavoro Francia: Francia europea, Svizzera e Monaco di oggi (`dati/maschera_francia.geojson`). I dipartimenti francesi del 1800–1810 in Belgio, Renania e Olanda restano grigi: si faranno con quelle aree.
+
+Area di lavoro Italia: Italia di oggi più Savoia, Nizza, Briga, Tenda, Moncenisio, Istria, Fiume e Zara.
 
 ## 2. Fonti
 «Letta»: **sì** = pagina o dati aperti; **estratto** = visto solo il passaggio nei risultati di ricerca; **no** = da leggere.
@@ -82,6 +85,56 @@ Area di lavoro: Italia di oggi più Savoia, Nizza, Briga, Tenda, Moncenisio, Ist
 | SM-1862 | Convenzione Italia–San Marino, 22/3/1862 | scheda San Marino | estratto | https://en.wikipedia.org/wiki/Italy%E2%80%93San_Marino_relations |
 | NE | Natural Earth (costa, fiumi, laghi) | solo disegno della pagina | sì | https://github.com/nvkelso/natural-earth-vector |
 
+### Fonti di Francia, Svizzera e Monaco
+| ID | fonte | serve per | letta | link |
+|---|---|---|---|---|
+| OHM (relazioni) | 2852249, 2747012, 2852042, 2747011, 2852090 (Svizzera); 2748491 (Neuchâtel); 2956014 (Vallese); 2690945 (Alsazia-Lorena); 2913644, 2742091 (Francia) | linee interne 1800–1915 | sì | https://overpass-api.openhistoricalmap.org/api/interpreter |
+| COMUNI-CH | Comuni svizzeri 2014 (pacchetto npm swiss-maps) | Tarasp, Birseck | sì | https://www.npmjs.com/package/swiss-maps |
+| T-1814-15 | Parigi, 30/5/1814 e 20/11/1815 | ritorno ai confini del 1790 circa | estratto | https://mjp.univ-perp.fr/traites/1815paris.htm |
+| T-1816-GE | Torino, 16/3/1816 | comuni savoiardi a Ginevra | estratto | https://silgeneve.ch/legis/data/rsg_a1_07.htm |
+| DSS-COMMUNES | Dizionario storico della Svizzera (DSS), Communes réunies | 49,3 km² dal Gex, 108,8 km² dalla Savoia | estratto | https://hls-dhs-dss.ch/fr/articles/030186/ |
+| T-1862-DAPPES | Trattato dell'8/12/1862 | valle di Dappes | estratto | https://justement.ch/fr/doc/act/ch/0_132_349_24 |
+| DSS-DAPPES | DSS, Vallée des Dappes | alla Francia nel 1805, vodese dal 1814, 700 ettari | sì | https://hls-dhs-dss.ch/fr/articles/007047 |
+| DSS-MONTTERRIBLE | DSS, Mont-Terrible e Haut-Rhin | vescovado di Basilea francese, 1793–1814 | estratto | https://hls-dhs-dss.ch/fr/articles/008642/2018-03-15/ |
+| DSS-BIRSECK | DSS, Birseck | francese fino al 1814 (OHM mette Arlesheim in Svizzera: corretto) | estratto | https://hls-dhs-dss.ch/fr/articles/007560/2004-08-10/ |
+| DSS-FRICKTAL | DSS, Fricktal; archivio cantonale di Argovia | 1797–1803 | sì (voce DSS) | https://hls-dhs-dss.ch/de/articles/008297/2006-11-09/ |
+| DSS-TARASP | DSS, Tarasp | austriaca fino al 1803 | estratto | https://hls-dhs-dss.ch/de/articles/001524/2017-07-12/ |
+| DSS-SIMPLON | DSS, Simplon | annessione del Vallese, 12–14/11/1810 | estratto | https://hls-dhs-dss.ch/fr/articles/008643/2011-05-16/ |
+| DSS-TICINO | DSS, Mediazione | truppe italiane in Ticino, 31/10/1810–7/11/1813 | estratto | https://hls-dhs-dss.ch/it/articles/009798/ |
+| DSS-NEUCHATEL | DSS, Neuchâtel e Affaire de Neuchâtel | Prussia fino al 1806, Berthier 1806–1814, crisi del 1856–57 | estratto | https://hls-dhs-dss.ch/fr/articles/007397/2017-05-30/ |
+| T-1805-SCH | Schönbrunn 15/12/1805, Parigi 15/2/1806 | cessione di Neuchâtel | estratto | https://en.wikipedia.org/wiki/Treaty_of_Sch%C3%B6nbrunn_(1805) |
+| T-1861-MC | Trattato Francia–Monaco, 2/2/1861 | Mentone e Roccabruna | estratto | https://mjp.univ-perp.fr/constit/mon1861.htm |
+| GOV-MC | Governo di Monaco; en.wikipedia, Free Cities of Menton and Roquebrune | secessione del 1848 | estratto | https://en.wikipedia.org/wiki/Free_Cities_of_Menton_and_Roquebrune |
+| T-1871 | Preliminari 26/2/1871 e Francoforte 10/5/1871 | Alsazia-Lorena | estratto | https://www.napoleon.org/histoire-des-2-empires/articles/document-preliminaires-de-paix-versailles-le-26-fevrier-1871-et-traite-de-francfort-10-mai-1871 |
+| GG-1870 | Governatorati tedeschi. Lorena: Wikisource, «Les Allemands à Nancy». Reims: Dieuleveut (Gallica). Versailles: J. Simon, cap. VIII; data: ADB, voce Fabrice | zona occupata al 31/12/1870 | estratto | https://fr.wikisource.org/wiki/La_Lorraine_sous_le_r%C3%A9gime_prussien_-_Les_Allemands_%C3%A0_Nancy ; http://mediterranee-antique.fr/Auteurs/Fichiers/PQRS/Simon_J/Thiers/T2/Thiers_2_2.htm |
+| WWI-OCC | en.wikipedia, German occupation of north-east France | quote di dipartimento occupate | estratto | https://en.wikipedia.org/wiki/German_occupation_of_north-east_France_during_World_War_I |
+| WWI-FRONTE | nessuna carta del fronte letta: linea tracciata a mano dalle località note del fronte | fronte al 31/12/1915 | **no** | — |
+| WWI-ALSAZIA | Presses universitaires de Rennes; Revue d'Alsace 139 | Thann, Masevaux, Dannemarie: 91 comuni | estratto | https://books.openedition.org/pur/48944 |
+| WP-LIGNE | fr.wikipedia, Ligne de démarcation | tracciato località per località | sì | https://fr.wikipedia.org/wiki/Ligne_de_d%C3%A9marcation_(France) |
+| WP-ZONELIBRE | en.wikipedia, Zone libre | 246.618 km² | estratto | https://en.wikipedia.org/wiki/Zone_libre |
+| PANICACCI | J.-L. Panicacci, L'occupation italienne | i 13 comuni, 840 km² | estratto | https://books.openedition.org/pur/130161 |
+| WP-RESTAUR | en.wikipedia, Bourbon Restoration in France | scheda 1814–1830, trattato del 20/11/1815 | sì | https://en.wikipedia.org/wiki/Bourbon_Restoration_in_France |
+| WP-JUILLET | en.wikipedia, July Monarchy | scheda 1830–1848 | sì | https://en.wikipedia.org/wiki/July_Monarchy |
+| WP-2REP | en.wikipedia, French Second Republic | scheda 1848–1852 | sì | https://en.wikipedia.org/wiki/French_Second_Republic |
+| WP-2EMP | en.wikipedia, Second French Empire | scheda 1852–1870 | sì | https://en.wikipedia.org/wiki/Second_French_Empire |
+| WP-3REP | en.wikipedia, French Third Republic | schede 1870–1940 | sì | https://en.wikipedia.org/wiki/French_Third_Republic |
+| WP-ALSLOR | en.wikipedia, Alsace–Lorraine | 1871–1918, 1940–1945 | sì | https://en.wikipedia.org/wiki/Alsace%E2%80%93Lorraine |
+| WP-GPRF | en.wikipedia, Provisional Government of the French Republic | scheda 1944–1946 | sì | https://en.wikipedia.org/wiki/Provisional_Government_of_the_French_Republic |
+| WP-FRICKTAL | en.wikipedia, Canton of Fricktal | truppe francesi dal 1799, cantone 20/2/1802 | sì | https://en.wikipedia.org/wiki/Canton_of_Fricktal |
+| WPDE-1825 | de.wikipedia, Grenzkonvention zwischen Bayern und Frankreich | convenzione del 5/7/1825 | estratto | https://de.wikipedia.org/wiki/Grenzkonvention_zwischen_Bayern_und_Frankreich |
+| T-1919-ART51 | FRUS, Parigi 1919, note all'art. 51 di Versailles | Alsazia-Lorena francese dall'11/11/1918 | estratto | https://history.state.gov/historicaldocuments/frus1919Parisv13/ch12subch5 |
+| CDZ-1940 | M. Muschalek, Die Zivilverwaltung im Elsass 1940–1944 | decreto del 2/8/1940 | estratto | https://books.wlb-stuttgart.de/index.php/regiopen/catalog/download/349/588/1306?inline=1 |
+| T-1801 | Trattato di Lunéville, 9/2/1801 | Fricktal | estratto | https://mjp.univ-perp.fr/traites/1801luneville.htm |
+
+### Geometrie di Francia, Svizzera e Monaco
+Costruite con `strumenti/francia.py` da `dati/strati_francia.geojson`. Contorni esterni: quelli già nella mappa.
+- **APPROX** zona occupata 1870: dipartimenti di oggi, solo quelli sotto un governatore tedesco. Parigi e la prima cintura restano francesi (assedio), così come l'arrondissement di Le Havre (non verificato). Occupazioni parziali fuori dai governatorati non disegnate.
+- **APPROX** fronte 1915: linea a mano. Superficie occupata circa 21.500 km². Confronto con WWI-OCC: Nord 74% (fonte 70), Pas-de-Calais 18 (25), Somme 18 (16), Aisne 69 (55), Marna 9 (12), Mosa 33 (30). L'Aisne è lo scarto maggiore.
+- **APPROX** linea di demarcazione 1940: a mano sulle località di WP-LIGNE. Zona libera più zona italiana 245.900 km² sui dipartimenti di oggi, contro 246.618.
+- **APPROX** zona italiana 1940: 11 dei 13 comuni con i limiti di oggi (Val-Cenis ne riunisce cinque); gli otto casali non sono disegnati. Circa 780 km² contro 840.
+- Alsazia-Lorena: OHM 14.541 km²; nella griglia circa 14.270.
+- Schegge fra linee OHM e linee della mappa (sotto 25 km² nel 1800–1820, sotto 12 nel 1870–1940) date allo Stato vicino da `frammenti_francia.py`.
+
 ### Geometrie APPROX (blocco 1)
 Costruite con `strumenti/costruisci_I1.py`; i file applicati sono in `nuovi/`.
 - **APPROX** Benevento (circa 151 km²): comuni di oggi di Benevento, San Leucio del Sannio e Sant'Angelo a Cupolo.
@@ -146,6 +199,18 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 | 15/9/1947 | Istria, Fiume, Zara | Italia → Jugoslavia | WP-1947 | 1950 |
 | 15/9/1947 | Briga, Tenda, Moncenisio, Chaberton | Italia → Francia | WP-1947 | 1950 |
 | 5–25/10/1954 | Trieste, Zona A | amministrazione alleata → Italia | WP-1947 | 1955 |
+| 1793; 1798 | vescovado di Basilea; Ginevra e Mulhouse | → Francia | DSS-MONTTERRIBLE, OHM | 1800 |
+| agosto 1802 | Vallese | Rep. Elvetica → repubblica | DSS-SIMPLON | 1805 |
+| 1803 | Fricktal, Tarasp | → Confederazione Svizzera | DSS-FRICKTAL, DSS-TARASP | 1805 |
+| febbraio 1806 | Neuchâtel | Prussia → Berthier | T-1805-SCH | 1810 |
+| 12/11/1810 | Vallese | → Francia | DSS-SIMPLON | 1810 |
+| 1814–1815 | Ginevra, Giura, Neuchâtel, Vallese | → Svizzera | DSS-COMMUNES, DSS-BIRSECK | 1815 |
+| 16/3/1816 | comuni savoiardi | Sardegna → Ginevra | T-1816-GE | 1820 |
+| marzo 1848 | Mentone, Roccabruna | Monaco → amministrazione sarda (1849) | GOV-MC | 1850 |
+| 8/12/1862 | valle di Dappes, Noirmont | scambio Francia–Svizzera | T-1862-DAPPES | 1865 |
+| 10/5/1871 | Alsazia-Lorena | Francia → Germania | T-1871 | 1875 |
+| novembre 1918 | Alsazia-Lorena | Germania → Francia | OHM | 1920 |
+| giugno 1940 | Francia | zone di occupazione | WP-LIGNE, PANICACCI | 1940 |
 
 ## 4. Errori corretti
 | anni | errore | correzione | fonte |
@@ -162,16 +227,25 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 | schede | Pace di Vienna datata 12/10/1866 (en.wikipedia) | 3/10/1866 | T-1866 |
 | schede | italia-1925: «massima estensione in Europa» | frase tolta (non vera: nel 1941–43 ci furono altre annessioni) | — |
 | schede | italia-1945: ufficiale alleato «in charge» a Tenda | ufficiale di collegamento | FRUS-TENDA |
+| 1800–1845 | Francia e Svizzera «Not yet researched» (circa 573.000 km²) | disegnate | OHM |
+| 1800–1815 | una parte del Ginevrino segnata svizzera | Francia fino al 1810, Sardegna nel 1815 | DSS-COMMUNES |
+| 1815–1845 | Mentone e Roccabruna sarde | Monaco | GOV-MC |
+| 1870–1915, 1940 | Alto Reno (Colmar, Mulhouse) francese: circa 3.500 km² | Alsazia-Lorena | OHM, T-1871 |
+| 1870 | nessuna zona occupata fuori dall'Alsazia-Lorena | zona dei governatorati tedeschi | GG-1870 |
+| 1915 | fronte sbagliato: Verdun occupata; Lens, Noyon, Roye, Saint-Mihiel, Bapaume, Senones francesi | nuova linea | WWI-OCC |
+| 1940 | linea di demarcazione sbagliata: Angoulême, Libourne, Mont-de-Marsan, Moulins, Dole, Gex libere; Loches, Montmorillon, Thonon occupate | nuova linea | WP-LIGNE |
+| 1940 | zona italiana assente | disegnata | PANICACCI |
+| 1850–2025 | valle di Dappes e Noirmont | scambio applicato | T-1862-DAPPES |
 
 ## 5. Aperto
 - 1915: parti di Ampezzo e del Friuli austriaco occupate dall'Italia dal maggio 1915. Ora sono segnate austriache.
-- 1940: piccola zona di Mentone occupata dall'Italia.
+- 1940: zona di occupazione italiana: risolta nel blocco Francia.
 - Repubblica di Cospaia (fino al 1826) e Città del Vaticano: troppo piccole per la griglia.
 - 31/12/1805 (risolto, regola 2): Veneto di terraferma, Trento, Trieste e Istria erano occupati dai francesi (in Tirolo poi dai bavaresi). Venezia città aveva ancora gli austriaci fino a gennaio 1806 ed è segnata con il resto del Veneto. La contea di Pisino è segnata occupata come il resto del litorale.
 - Punto di controllo «Piombino» spostato a 10,60 E 42,97 N: quello iniziale cadeva in mare (errore di chi ha scritto i punti, non della mappa).
 - 31/12/1800: Mantova fortezza ancora austriaca (ceduta a inizio 1801), segnata Cisalpina; Trento segnata austriaca (francesi dal 7/1/1801).
 - Elba 1805–1810 segnata tutta francese. Feudi estensi di Lunigiana segnati Modena già nel 1815. Casola toscana fino al 1841/1849. Aggiustamenti Parma–Modena del 1847 sull'Enza ignorati.
-- 1815–1845: Francia, Svizzera e Monaco dentro l'area sono senza scheda; lo stesso vale per la Svizzera nel 1800–1810.
+- 1815–1845: Francia, Svizzera e Monaco dentro l'area sono senza scheda; lo stesso vale per la Svizzera nel 1800–1810 (risolto nel blocco Francia).
 - Mappe 1800–1845: fuori dall'area di lavoro l'Europa resta «Not yet researched», quindi Francia e Austria appariranno solo in parte.
 - Confine italo-francese del 1860–1947: non sono disegnate le zone italiane dell'alta Tinée, Vésubie e Roya (Mollières, Piena, Libri ecc.), circa 300 km² (580 nel promemoria francese contro 270 disegnati).
 - Il confine Italia–Francia della mappa è spostato di 1–5 km verso ovest rispetto a ISTAT e ai comuni, anche negli anni recenti. Corrette solo le zone cedute nel 1947.
@@ -184,3 +258,13 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 - Controllo del blocco 2 (30/12/2026): pezzi sotto gli 8 km² assegnati allo Stato vicino (al massimo 137 km² per anno). Corretti nel 1800–1810 la zona di Bazzano e Valsamoggia (101 km², era pontificia), il confine dell'Ossola e la Capraia (ligure nel 1800). Le correzioni sono in `index.html`, non nei file di `nuovi/`.
 - 1810: 33 km² in Lunigiana (9,78 E 44,25 N) segnati Regno d'Italia dentro l'Impero francese: da verificare.
 - 1800–1810: confronto con la carta dei dipartimenti del 1812 (FN-1812) ancora da fare.
+- Francia: la maschera italiana contiene Mentone, Roccabruna e un lembo del Ginevrino. Sono gli unici punti già chiusi che il blocco francese cambia; il confine con l'Italia di oggi resta identico.
+- Monaco è disegnato circa 15–19 km² invece di 2, e spostato verso ovest: difetto già presente nella mappa.
+- 1815–1825: quattro pezzi di 5–7 km² al confine con la Prussia (convenzione del 1829) non disegnati: da fare con la Germania.
+- Rhäzüns (64 km², signoria austriaca fino al 1819) segnata svizzera: faceva parte delle Tre Leghe.
+- 1810: il Ticino, occupato dalle truppe del Regno d'Italia, resta svizzero: il cantone continuava a governare (interpretazione).
+- 1815: occupazione alleata della Francia (fino al 1818) non disegnata: l'amministrazione restava francese.
+- 1860: Mentone e Roccabruna segnate francesi, anche se la cessione formale è del 2/2/1861.
+- Zone interdette del 1940 e zona annessa all'Alto comando di Bruxelles: solo la seconda è disegnata, com'era già.
+- Scheda Fricktal: il periodo ora parte dal 1799 (truppe francesi, WP-FRICKTAL); Campo Formio (1797) è la base giuridica. Il DSS non dà la data di inizio dell'occupazione.
+- Controllo nel browser del blocco Francia: fatto senza i fiumi, i laghi e la costa di Natural Earth (CDN non raggiungibile). Da guardare sulla pagina pubblicata.
