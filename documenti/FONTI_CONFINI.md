@@ -11,6 +11,7 @@ Registro unico, a partire dal 30/12/2026. Ogni confine nuovo o corretto deve ave
 | Belgio, Paesi Bassi, Lussemburgo | unico (4) | 1800–2025 | **chiuso il 31/12/2026**: punti 0 errori (Benelux 5022; Francia 2984; blocco 1: 1035; blocco 2: 392), bordi non chiusi 0, fuori maschera 0, buco più grande 0,3 km²; 132 schede-anno con spunta verde, 0 senza |
 | Spagna, Portogallo, Andorra, Gibilterra | unico (5) | 1800–2025 | **chiuso il 31/12/2026**: punti 0 errori (Iberia 9281; Benelux 5022; Francia 2984; blocco 1: 1035; blocco 2: 392), bordi non chiusi 0, fuori maschera 0, buco più grande 0,3 km²; 204 schede-anno con spunta verde, 0 senza |
 | Marocco, Sahara Occidentale | unico (6) | 1800–2025 | **chiuso il 31/12/2026**: punti 0 errori (Marocco 4353; Iberia 9281; Benelux 5022; Francia 2984; blocco 1: 1035; blocco 2: 392), bordi non chiusi 0, fuori maschera 0, buchi 0; Spagna, Algeria e Mauritania identiche; 164 schede-anno con spunta verde, 0 senza; molte linee del 1910–1930 e 1975–1985 APPROX |
+| Mauritania, Senegal, Gambia | unico (7) | 1800–2025 | **chiuso il 31/12/2026**: punti 0 errori (Senegambia 3854; Marocco 4353; Iberia 9281; Benelux 5022; Francia 2984; blocco 1: 1035; blocco 2: 392; ritocchi 493), bordi non chiusi 0, fuori maschera 0, buchi 0; Mali, Guinea, Guinea-Bissau, Algeria e Sahara Occidentale identici (salvo pezzetti sotto 8 km² con nomi vecchi, vedi «Errori corretti»); 608 schede-anno con spunta verde; quasi tutte le linee interne 1800–1900 APPROX |
 
 Area di lavoro Francia: Francia europea, Svizzera e Monaco di oggi (`dati/maschera_francia.geojson`). I dipartimenti francesi del 1800–1810 in Belgio, Renania e Olanda restano grigi: si faranno con quelle aree.
 
@@ -19,6 +20,8 @@ Area di lavoro Benelux: territorio europeo di Belgio, Paesi Bassi e Lussemburgo,
 Area di lavoro Iberia: Spagna, Portogallo, Andorra e Gibilterra, con Baleari, Canarie, Azzorre, Madera, Ceuta e Melilla (`dati/maschera_iberia.geojson`). Escluse le altre colonie e il Marocco, grigio nel 1800–1845. Il confine con la Francia è quello del blocco 3.
 
 Area di lavoro Marocco: Marocco di oggi e Sahara Occidentale, con Ifni, Tarfaya, Rif e Tangeri (`dati/maschera_marocco.geojson`). Escluse Algeria e Mauritania (grigie nel 1800–1845), Ceuta, Melilla, isole spagnole e Canarie.
+
+Area di lavoro Senegambia: Mauritania, Senegal e Gambia di oggi, con Gorée, l'isola James, Tidra e Arguin (`dati/maschera_senegambia.geojson`). Escluse Mali, Guinea, Guinea-Bissau (grigie nel 1800–1845) e Algeria. Il confine con il Sahara Occidentale è quello del blocco 6.
 
 Area di lavoro Italia: Italia di oggi più Savoia, Nizza, Briga, Tenda, Moncenisio, Istria, Fiume e Zara.
 
@@ -317,6 +320,50 @@ Costruite con `strumenti/marocco.py` da `dati/strati_marocco.geojson` (ogni stra
 - **APPROX** 1980: triangolo Bojador–Bou Craa–Smara e Dakhla. **APPROX** 1985: linea di oggi a nord di Bir Anzarane, poi verso la costa a sud di Dakhla.
 - 1990–2025: linea del muro di Natural Earth. Dal 2020 il Marocco arriva al confine mauritano a Guerguerat (330 km² con la penisola a ovest).
 
+### Fonti di Mauritania, Senegal e Gambia
+| ID | fonte | serve per | letta | link |
+|---|---|---|---|---|
+| OHM (relazioni) | 2879269, 2879282, 2879278, 2879271, 2879275, 2879270, 2879807, 2879810, 2879806, 2869648 (regni, da carte di Wikipedia); 2861457, 2906140 (Mauritania 1904–12 e 1920–44, da una carta dell'AOF del 1936); 2926369 (Senegal di oggi); CC0 | linee dei regni, limite dello Hodh, fiume Senegal | sì | https://overpass-api.openhistoricalmap.org/api/interpreter |
+| NE-RIV | Natural Earth 1:10m, fiumi | corso del Gambia | sì | https://github.com/nvkelso/natural-earth-vector |
+| WS-SEN | WorldStatesmen, Senegal | Saint-Louis e Gorée 1758–1817, Dakar, 1960, Senegambia | sì (in gran parte; non la pagina degli Stati tradizionali) | https://www.worldstatesmen.org/Senegal.html |
+| WS-GAM | WorldStatesmen, Gambia | Bathurst, MacCarthy, Ceded Mile, Kombo, Albreda, protettorato | sì | https://www.worldstatesmen.org/Gambia.html |
+| IDOWU | H. O. Idowu, The Establishment of Protectorate Administration in Senegal, JHSN 1968 | che cosa era annesso e che cosa protetto nel 1890; 1891, 1895, 1904; Casamance non sottomessa prima del 1900 | sì | https://www.cooperative-individualism.org/idowu-h-o_the-establishment-of-protectorate-in-senegal-1968-jun.pdf |
+| UNESCO-7 | Histoire générale de l'Afrique, vol. VII, cap. 6 (M'Baye Gueye, Boahen) | Cayor 1864–1886; annessi al 1880 Waalo, nord del Cayor, Diander | sì | https://bokundoli.org/wp-content/uploads/2021/12/T7-9.pdf |
+| TRAITES | Aminata Fall, testi dei trattati | Dimar 1860, Damga settembre 1860, Lao e Irlabé 24/10/1877 | estratto | https://aminatafall.com/histoire_colonisation_afrique_1850.htm |
+| ANNALES | «Une souveraineté à l'encre sympathique?», Annales 2014 | smembramento del Futa Toro | estratto | https://www.cairn.info/journal-annales-2014-2-page-313.htm |
+| WIKISOURCE-SEN | Sénégal et Soudan français, fr.wikisource | trattati 1858–59, Toro annesso nel 1863 | estratto | https://fr.wikisource.org/wiki/S%C3%A9n%C3%A9gal_et_Soudan_fran%C3%A7ais |
+| FAIDHERBE | testo su Gutenberg n. 74286 (cronologia, trattato con Umar del 1860) | Paesi «sotto la salvaguardia» della Francia; Saldé 1859 | estratto | https://www.gutenberg.org/ebooks/74286 |
+| GAJAAGA | articolo sul Gajaaga, Cahiers CRA 1987 | cessione Bakel–Falémé, 19/8/1858 | estratto | https://halshs.archives-ouvertes.fr/halshs-02264645v1 |
+| RANCON | Le Bondou, étude de géographie et d'histoire (Gutenberg 74481) | limiti del Bundu: Falémé a est | estratto | https://gutenberg.org/ebooks/74481 |
+| NDARINFO-WALO, NDARINFO-LAT | Ndarinfo | Waalo 1855; battaglie di Lat Dior, Rip 30/11/1865 | estratto | https://www.ndarinfo.com |
+| NAPOLEON | napoleon.org, Dakar 1857 | Dakar, maggio 1857 | estratto | https://napoleon.org/histoire-des-2-empires/articles/dakar-ville-francaise-en-mai-1857/ |
+| UNIVERSALIS | Encyclopaedia Universalis, Faidherbe | annessione del Cayor 1861–1865 | estratto | https://www.universalis.fr/encyclopedie/louis-faidherbe/ |
+| AUSENEGAL | au-senegal.com, Lat Dior | Cayor e Baol 1871–1886 | estratto | https://www.au-senegal.com/lat-dior-dernier-damel-du-cayor,1567 |
+| VFAYE | V. Faye, Saloum 1887–1914, FASTEF | protettorato del Saloum | estratto | https://fastef.ucad.sn/liens/LIEN13/article_VFaye.pdf |
+| CODESRIA | tesi sull'Alta Casamance (indice) | trattato di protettorato del Fuladu, 1883 | estratto | https://publication.codesria.org/index.php/pub/catalog/download/1165/2167/6235 |
+| AREQ | areq.net, Casamance | Sédhiou 1837, trattati con villaggi diola | estratto | https://areq.net/lang/fr/Casamance.html |
+| WP-CONQ, WP-FULADU, WP-MLMR | en.wikipedia: French conquest of Senegal; Fuladu; Mali–Mauritania border | 1855–1859; 1867–1903; 1913, 1944, 1963 | sì | https://en.wikipedia.org/wiki/French_conquest_of_Senegal |
+| WP-CAYOR, WP-LATJOR, WP-JOLOF, WP-NIANI, WP-WULI, WP-BUNDU, WP-FUTA, WP-MABA, WP-LAMINE, WP-ZIG, WP-GAMSEN, WP-TRARZA | en.wikipedia, voci omonime | date dei regni e dei personaggi | estratto | https://en.wikipedia.org/wiki/Cayor |
+| WP-COLMAUR, WP-GOVMAUR | en.wikipedia: Colonial Mauritania; List of colonial governors | 12/5/1903, 18/10/1904 | estratto | https://en.wikipedia.org/wiki/Colonial_Mauritania |
+| COUNTRYST | Library of Congress, Mauritania | 1904–1909 | estratto | https://countrystudies.us/mauritania/11.htm |
+| IREMAM | Chronologie, IREMAM (OpenEdition; pagina non leggibile per intero) | emirati nel XVIII secolo, 1920 | estratto | https://books.openedition.org/iremam/1253 |
+| REIM | P. Bonte, REIM 11 (2011) | Tagant 1905, Adrar 1909 | estratto | https://revistas.uam.es/reim/article/download/865/853/2174 |
+| GRDR | Atlas GRDR, tavole 065 e 066 | Atar 1909, Tichitt e Oualata 1912, Hodh nel Sudan | estratto | https://grdr.org |
+| HALSHS-BLANC | «Le blanc de la carte» | occupazione completa solo nel 1934–35 | estratto | https://halshs.archives-ouvertes.fr/halshs-00005613v1 |
+| NDARINFO-MR | Ndarinfo, La Mauritanité | decreto del 5/7/1944 | estratto | https://www.ndarinfo.com/La-Mauritanite--Qu-en-dit-l-histoire_a1208.html |
+| AA-MAUR | Anadolu Agency | riva destra unita alla Mauritania nel 1904 | estratto | https://www.aa.com.tr/en/africa/mauritania-french-colonial-crimes-still-under-wraps/2070517 |
+
+### Geometrie di Mauritania, Senegal e Gambia
+Costruite con `strumenti/senegambia.py` da `dati/strati_senegambia.geojson` (ogni strato porta la sua fonte). Coste e confini esterni: quelli già nella mappa.
+- Confine Senegal–Mauritania, tutti gli anni: linea di OHM sul fiume. Kaédi risultava in Senegal, Waoundé in Mauritania. Gambia: linea già presente (nessuna località dallo Stato sbagliato).
+- Differenza di superficie con OHM, spiegata: Senegal 11.450 km² su 11.700 sono mare ed estuari nei nostri dati; Gambia 2.370 km² su 2.420. OHM comprende le acque costiere.
+- **APPROX** regni 1800–1890: OHM (Waalo, Cayor, Baol, Jolof, Sine, Saloum, Niani, Wuli, Bundu, Futa Toro). Bundu allungato fino alla Falémé.
+- **APPROX**, a mano da località: Badibu/Rip, Kombo, stati mandinka della Gambia, Kaabu/Fuladu, media e bassa Casamance, alto Gambia, Gajaaga, Guidimakha, province del Futa Toro, Diander, Gandiole.
+- **APPROX** emirati mauri 1800–1905: linee dritte fra località (Boutilimit nel Trarza, Aleg nel Brakna, Tidjikja e Kiffa nel Tagant, Atar nell'Adrar). Il limite a 22,2° N e quello a 10,4° O non sono confini storici: separano solo zone dichiarate diverse.
+- Hodh 1915–1940: differenza fra OHM 2917197 e 2906140. Tolto il piccolo triangolo a 25° N, 5° O, che OHM dà al Sudan.
+- Posti isolati: cerchi simbolici di 3–6 km. Gorée e isola James disegnate più grandi del vero (2,3 e 1,2 km²).
+- Nomi: «(French protectorate)» = Stato con un suo capo sotto protettorato, tinta chiara. Dal 1895 colonia e protettorati erano sotto lo stesso governatore: un solo «Senegal (France)», tranne Fuladu.
+
 ### Geometrie APPROX (blocco 1)
 Costruite con `strumenti/costruisci_I1.py`; i file applicati sono in `nuovi/`.
 - **APPROX** Benevento (circa 151 km²): comuni di oggi di Benevento, San Leucio del Sannio e Sant'Angelo a Cupolo.
@@ -432,6 +479,20 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 | agosto 1980–16/4/1987 | Sahara Occidentale | sei muri marocchini | WP-MURO | 1980–1990 |
 | 13/11/2020 | Guerguerat | → Marocco | WP-GUERG | 2020 |
 
+| 4/4/1800; 18/1 e 9/3/1804; 13/7/1809; 25/1/1817 | Gorée; Saint-Louis | Francia ↔ Regno Unito | WS-SEN | 1800–1820 |
+| 23/8/1816; 14/4/1823; 9/6/1826; 18/7/1840; 24/5/1853 | Bathurst; MacCarthy; Ceded Mile; Kombo | → Regno Unito | WS-GAM | 1820–1855 |
+| 1855 | Waalo | → Francia | WP-CONQ, NDARINFO-WALO | 1855 |
+| 19/5/1857 | Albreda | Francia → Regno Unito | WS-GAM | 1860 |
+| 19/8/1858; 1860; 1863 | Bakel–Falémé; Dimar e Damga; Toro | → Francia | GAJAAGA, TRAITES, WIKISOURCE-SEN | 1860, 1865 |
+| 1864–65; 15/7/1870 | Cayor | → Francia → di nuovo regno | UNESCO-7, WP-LATJOR | 1865, 1870 |
+| 1867 | Kaabu | → Fuladu | WP-FULADU | 1870 |
+| 24/10/1877; 1883; agosto 1883 | Lao e Irlabé; Fuladu; Cayor | protettorato francese | TRAITES, CODESRIA, UNESCO-7 | 1880, 1885 |
+| ottobre 1886; 1887; 22/4/1888; 1890; 1891 | Cayor abolito; Sine, Saloum e Rip; Ziguinchor; Jolof; Bosseya | → Francia | UNESCO-7, VFAYE, WP-ZIG, WP-JOLOF, IDOWU | 1890, 1895 |
+| 28/12/1894; 1902; 1903 | interno della Gambia; Fuladu britannico; Fuladu francese | → Regno Unito; → Francia | WS-GAM, WP-FULADU | 1895, 1905 |
+| 1903–04; 1905; gennaio 1909; 1912; 1934–35 | Trarza e Brakna; Tagant; Adrar; Tichitt e Oualata; nord | → Francia | WP-COLMAUR, REIM, GRDR, HALSHS-BLANC | 1905, 1910, 1915, 1935 |
+| 5/7/1944 | Hodh | Sudan francese → Mauritania | NDARINFO-MR, WP-MLMR | 1945 |
+| 20/8/1960; 28/11/1960; 18/2/1965 | Senegal; Mauritania; Gambia | indipendenza | WS-SEN, WS-GAM, PAGINA | 1960, 1965 |
+
 ## 4. Errori corretti
 | anni | errore | correzione | fonte |
 |---|---|---|---|
@@ -483,6 +544,13 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 | 1805–1810 | Trient e Champex svizzeri | Vallese, poi Francia | OHM |
 | 1850–1855 | enclave austriaca a ovest di Pavia | Regno di Sardegna | — |
 | 1920–1940 | confine Italia–Jugoslavia, Zara | linea di Rapallo | OHM, T-1920 |
+
+- Senegambia 1850–1885: «Senegal (France)» di 184.900 km² e Casamance tutta portoghese. La Francia aveva solo posti, il Portogallo solo Ziguinchor.
+- Senegambia 1850–1890: la Gambia aveva già la forma di oggi. Erano poche località; protettorato dal 28/12/1894.
+- Mauritania 1850–1900: due blocchi inventati («Adrar and Tagant», «Trarza, Brakna and Hodh»). Ora quattro emirati, lo Hodh e il nord.
+- 1905: Tagant segnato indipendente. 1905–1940: Hodh in Mauritania. 1910–1930: tutto il nord segnato francese.
+- 1800–2025: Kaédi in Senegal, Waoundé in Mauritania, e la lingua di terra a sud di Saint-Louis in Mauritania.
+- Pezzetti sotto 8 km² oltre i confini con Mali, Guinea-Bissau e Sahara, che prima del 1895 avevano ancora i nomi vecchi: dati al vicino.
 
 ## 5. Aperto
 - 1915: parti di Ampezzo e del Friuli austriaco occupate dall'Italia dal maggio 1915. Ora sono segnate austriache.
@@ -559,3 +627,24 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 - **Costa unica (31/12/2026).** Aggiunte 48 isole (`dati/isole.geojson`); il Caspio, che nei dati era terra senza padrone, è diventato mare; macchioline vuote sotto 5 km² date al vicino in tutto il mondo (circa 2.000 km² per anno in totale); macchie grigie e schegge costiere tolte nelle zone chiuse. Nessuna linea esistente è cambiata.
 - Isole aggiunte: verificate Ponza, Capri, Tremiti, Giannutri, Plavnik, Cazza, Sansego (fonti sotto). Le altre seguono il punto di riferimento.
 - **Confine di Rapallo 1920–1940: risolto il 31/12/2026.** La linea era sbagliata in più punti, non solo nelle tre enclavi: Circhina, Monte Nevoso e la zona a est di Idria risultavano jugoslave, Castua italiana, Zara grande il doppio. Ora è quella di OHM (`strumenti/ritocchi_italia.py`).
+- **Senegambia, da completare.** Date note ma non trovate nelle fonti lette: Dagana (circa 1821), Podor (1854), Kaolack e Joal (1859), Thiès (1864). I posti sono disegnati, le date vanno confermate.
+- Senegambia: linee dei regni solo da carte di Wikipedia, tramite OHM. Da confrontare con l'Atlas du Sénégal (Jeune Afrique) o una carta di Faidherbe.
+- WP-CONQ dà la presa inglese di Gorée nel 1803, WorldStatesmen il 4/4/1800 e di nuovo il 9/3/1804: seguito WorldStatesmen, più preciso.
+- Ceded Mile: la pagina di WorldStatesmen, così come è stata letta, parla della riva sud; la riva di Barra è quella nord, usata qui. Larghezza disegnata circa 1,8 km.
+- Capo Verde 1800–1855: i Lebu erano di fatto autonomi dal Cayor, ma nessuna fonte letta dà limiti: segnato Cayor.
+- 1855: El Hadj Umar tenne il Bundu per un periodo nei primi anni Cinquanta; nessuna fonte dice chi lo controllava il 31/12/1855. Segnato Bundu.
+- 1865: Ma Ba Diakhou su tutto il Saloum (riconosciuto dai francesi nell'ottobre 1864), ma la parte occidentale gli sfuggiva. Mamadou Lamine (febbraio 1886–dicembre 1887): nessun 31/12 delle mappe.
+- 1860–1890: Dimar, Damga e Toro annessi per trattato; quanto fossero davvero amministrati non è chiaro (ANNALES parla di «anomalia»). L'entroterra del Ferlo è assegnato alla provincia più vicina.
+- 1870–1885: del «nord del Cayor» rimasto francese (UNESCO-7) non c'è il limite: disegnato solo il Gandiole. Mancano la fascia costiera e i posti della linea telegrafica.
+- 1875: Lat Dior tenne anche il Baol; date esatte non trovate, i due regni restano separati. Protettorato sul Baol: anno esatto da confermare (1883–85).
+- 1860–1900: riva destra del Senegal. A est di Boghé segnata Futa Toro fino al 1890, poi Senegal fino al 1904. Guidimakha: passaggio alla Francia intorno al 1891 da confermare.
+- 1895–1900: bassa Casamance segnata fuori dal controllo francese, dal 1905 Senegal. La resistenza di alcuni villaggi continuò fino agli anni Dieci: manca una linea. Possibile fonte: C. Roche, Histoire de la Casamance.
+- 1895–1900: Fuladu a sud del Gambia segnato con il nome del protettorato francese, anche se la zona spettava alla Gran Bretagna dal 1889.
+- 1895–1910: nello Hodh meridionale il Sudan francese aveva già influenza (Nioro, Goumbou); nessuna linea trovata, segnato indipendente fino al 1912.
+- 1910–1930: limite nord del controllo francese a 22,2° N, indicativo. GRDR dà la fine della conquista nel 1932, HALSHS-BLANC nel 1934–35.
+- 1924–1946: circoscrizione di Dakar separata dal Senegal, non disegnata (sempre francese). Gorée staccata 1854–1859: idem.
+- 1945–1960: confine Mauritania–Mali di oggi. Il trattato di Kayes del 16/2/1963 lo ritoccò «leggermente»: geometria precedente non trovata.
+- Casamance dal 1982: nessuna fonte delimita le zone dei ribelli, non disegnate.
+- **Per la zona del Mali:** «Médine/Kayes (French protection)» compare solo dal 1855 al 1880 e il «Tukulor Empire» già nel 1850: da rivedere. Confine Mauritania–Mali e Senegal–Mali: la mappa differisce da OHM in alcuni tratti (circa 420 km² a 6,3° O 22,7° N; 265 km² a 9,3° O 15,6° N).
+- **Per la zona della Guinea-Bissau:** nel 1850–1905 l'interno è un cerchio; Kaabu e Fuladu continuano a sud del confine.
+- Controllo nel browser della Senegambia: fatto con fiumi e laghi di Natural Earth, senza il rilievo Esri (non raggiungibile).

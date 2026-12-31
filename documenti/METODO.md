@@ -56,6 +56,8 @@ In inglese, come il sito. Tre righe: periodo · `Before:` · `Change:` (con `Fut
 | `strumenti/iberia.py`, `frammenti_iberia.py`, `buchi_iberia.py` | costruzione e controlli del blocco Iberia |
 | `dati/*_marocco.*` | strati, maschera, area, punti e schede di Marocco e Sahara Occidentale |
 | `strumenti/marocco.py`, `frammenti_marocco.py`, `buchi_marocco.py` | costruzione e controlli del blocco Marocco |
+| `dati/*_senegambia.*` | strati, maschera, area, punti e schede di Mauritania, Senegal e Gambia |
+| `strumenti/senegambia.py`, `frammenti_senegambia.py`, `buchi_senegambia.py` | costruzione e controlli del blocco Senegambia |
 | `strumenti/mappa.py` | legge e riscrive i dati dentro `index.html` |
 | `strumenti/ritocchi_italia.py`, `ritocchi_tabella.py`, `dati/punti_ritocchi.csv` | correzioni a zone chiuse e loro punti di controllo |
 | `strumenti/coste.py`, `dati/isole.geojson` | costa unica, isole aggiunte, macchioline (vedi «Costa») |
@@ -82,6 +84,8 @@ Dal 31/12/2026 conviene aggiungere `fermo` in fondo ad `aggiorna`: `python3 stru
 Nei territori occupati `KEYS` contiene chi controlla e non lo Stato occupato: altrimenti la pagina può colorarli con il colore sbagliato.
 
 Se due aree chiuse si toccano, le linee interne nuove devono finire su un vertice già esistente del confine: altrimenti l'arrotondamento sposta il vicino di una maglia, e `confronta` non lo vede perché è dentro la maschera. Vedi `aggancia` e `pulisci` in `marocco.py`.
+
+Con molti Stati piccoli conviene il metodo di `senegambia.py`: tutte le linee degli strati si intersecano una volta sola e ogni anno assegna le facce che ne escono. Non nascono schegge fra un anno e l'altro, e lo script avvisa se una linea non si è chiusa. Se servono isole nuove, `coste.py isole` va lanciato **prima** dello script della zona.
 
 I nomi nuovi devono avere anche `GROUP` e `KEYS` nei dati (e `SUBJECTO`, `CONTESTED` se occupati o dipendenti), altrimenti la pagina non li colora con il loro Stato: vedi la fine di `frammenti_benelux.py`.
 

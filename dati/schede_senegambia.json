@@ -1,0 +1,1931 @@
+{
+ "nota": "Mini descrizioni del blocco 7 (Mauritania, Senegal, Gambia). Testi propri. Fonti: ID in FONTI_CONFINI.md",
+ "lineage": {
+  "Cayor (French protectorate)": "Kingdom of Cayor",
+  "Baol (French protectorate)": "Kingdom of Baol",
+  "Jolof (French protectorate)": "Kingdom of Jolof",
+  "Sine (French protectorate)": "Kingdom of Sine",
+  "Saloum (French protectorate)": "Kingdom of Saloum",
+  "Niani and Wuli (French protectorate)": "Kingdom of Niani",
+  "Bundu (French protectorate)": "Bundu",
+  "Toro (French protectorate)": "Imamate of Futa Toro",
+  "Lao and Irlabe (French protectorate)": "Imamate of Futa Toro",
+  "Fuladu (French protectorate)": "Fuladu",
+  "Senegal (British occupation)": "Senegal",
+  "Gorée (British occupation)": "Senegal"
+ },
+ "schede": [
+  {
+   "id": "sg-01",
+   "blocco": 7,
+   "nome": "Senegal (France)",
+   "anni": [
+    1800,
+    1805
+   ],
+   "wiki": "Saint-Louis, Senegal",
+   "periodo": "until 1960",
+   "prima": "Before: a French settlement since 1659, with gum and slave trade along the river.",
+   "cambio": "Change: France held only the island town of Saint-Louis; the kingdoms around it were independent. Future: British troops took it on 13 July 1809.",
+   "spunta": 2,
+   "fonti": [
+    "WS-SEN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-02",
+   "blocco": 7,
+   "nome": "Senegal (France)",
+   "anni": [
+    1820
+   ],
+   "wiki": "Saint-Louis, Senegal",
+   "periodo": "until 1960",
+   "prima": "Before: Britain gave Saint-Louis back on 25 January 1817, and then Gorée.",
+   "cambio": "Change: only posts, shown as small symbolic areas: Saint-Louis, Gorée, Bakel (fort of 1820) and Albreda on the Gambia.",
+   "spunta": 2,
+   "fonti": [
+    "WS-SEN",
+    "WS-GAM",
+    "WP-BUNDU"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-03",
+   "blocco": 7,
+   "nome": "Senegal (France)",
+   "anni": [
+    1825,
+    1830,
+    1835
+   ],
+   "wiki": "History of Senegal",
+   "periodo": "until 1960",
+   "prima": "Before: Saint-Louis and Gorée were returned by Britain in 1817.",
+   "cambio": "Change: still only posts, now with Dagana on the lower Senegal. The areas shown are symbolic; the kingdoms stayed independent.",
+   "spunta": 2,
+   "fonti": [
+    "WS-SEN",
+    "WP-BUNDU"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-04",
+   "blocco": 7,
+   "nome": "Senegal (France)",
+   "anni": [
+    1840,
+    1845,
+    1850
+   ],
+   "wiki": "History of Senegal",
+   "periodo": "until 1960",
+   "prima": "Before: posts on the coast and on the Senegal river.",
+   "cambio": "Change: new posts in Casamance: Carabane (1836) and Sédhiou (1837); Sénoudébou, in Bundu, followed in 1845. The areas shown are symbolic.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ZIG",
+    "AREQ",
+    "WP-BUNDU"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-05",
+   "blocco": 7,
+   "nome": "Senegal (France)",
+   "anni": [
+    1855
+   ],
+   "wiki": "French conquest of Senegal",
+   "periodo": "until 1960",
+   "prima": "Before: isolated posts, and a kingdom of Waalo under Trarza influence.",
+   "cambio": "Change: Governor Faidherbe conquered Waalo in 1855; Podor had been fortified the year before. The first real territory of the colony.",
+   "spunta": 2,
+   "fonti": [
+    "NDARINFO-WALO",
+    "WP-CONQ"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-06",
+   "blocco": 7,
+   "nome": "Senegal (France)",
+   "anni": [
+    1860
+   ],
+   "wiki": "French conquest of Senegal",
+   "periodo": "until 1960",
+   "prima": "Before: Waalo and a line of forts on the river.",
+   "cambio": "Change: Dakar was occupied in May 1857; Dimar and Damga, parts of Futa Toro, were annexed in 1860; the land from Bakel to the Falémé was ceded in 1858. Approximate limits.",
+   "spunta": 2,
+   "fonti": [
+    "NAPOLEON",
+    "TRAITES",
+    "GAJAAGA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-07",
+   "blocco": 7,
+   "nome": "Senegal (France)",
+   "anni": [
+    1865
+   ],
+   "wiki": "Cayor",
+   "periodo": "until 1960",
+   "prima": "Before: Cayor was independent, but had lost its coast near Dakar.",
+   "cambio": "Change: Lat Jor was driven out in January 1864 and Cayor was annexed; Toro followed in 1863. Future: France recognised Lat Jor again in 1870.",
+   "spunta": 2,
+   "fonti": [
+    "UNESCO-7",
+    "UNIVERSALIS",
+    "WIKISOURCE-SEN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-08",
+   "blocco": 7,
+   "nome": "Senegal (France)",
+   "anni": [
+    1870,
+    1875,
+    1880,
+    1885
+   ],
+   "wiki": "History of Senegal",
+   "periodo": "until 1960",
+   "prima": "Before: Cayor, annexed in 1865.",
+   "cambio": "Change: Cayor was given back to Lat Jor (recognised on 15 July 1870). France kept Waalo, Diander, the north of Cayor, Dimar, Toro and Damga, besides its posts. Approximate limits.",
+   "spunta": 2,
+   "fonti": [
+    "UNESCO-7",
+    "WP-LATJOR",
+    "IDOWU"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-09",
+   "blocco": 7,
+   "nome": "Senegal (France)",
+   "anni": [
+    1890
+   ],
+   "wiki": "History of Senegal",
+   "periodo": "until 1960",
+   "prima": "Before: Cayor was a protectorate; Ziguinchor was Portuguese.",
+   "cambio": "Change: the title of damel was abolished in October 1886; Rip was conquered in 1887; Portugal handed over Ziguinchor on 22 April 1888. The states still under a ruler are shown apart.",
+   "spunta": 2,
+   "fonti": [
+    "UNESCO-7",
+    "WP-ZIG",
+    "VFAYE"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-10",
+   "blocco": 7,
+   "nome": "Senegal (France)",
+   "anni": [
+    1895,
+    1900
+   ],
+   "wiki": "History of Senegal",
+   "periodo": "until 1960",
+   "prima": "Before: a small annexed territory and many protected states.",
+   "cambio": "Change: Bosseya, the last free part of Futa Toro, was occupied in 1891. From May 1895 the whole country outside four towns was run as a protectorate by the same governor. It joined French West Africa in June 1895.",
+   "spunta": 2,
+   "fonti": [
+    "IDOWU"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-11",
+   "blocco": 7,
+   "nome": "Senegal (France)",
+   "anni": [
+    1905,
+    1910,
+    1915,
+    1920,
+    1925,
+    1930,
+    1935,
+    1940
+   ],
+   "wiki": "History of Senegal",
+   "periodo": "until 1960",
+   "prima": "Before: Fuladu had its own king until 1903, and Lower Casamance was not controlled.",
+   "cambio": "Change: the present borders. The right bank of the river went to Mauritania in 1904. Dakar had a separate administration from 1924 to 1946.",
+   "spunta": 2,
+   "fonti": [
+    "WP-FULADU",
+    "IDOWU",
+    "AA-MAUR",
+    "WS-SEN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-12",
+   "blocco": 7,
+   "nome": "Senegal (France)",
+   "anni": [
+    1945,
+    1950,
+    1955
+   ],
+   "wiki": "History of Senegal",
+   "periodo": "until 1960",
+   "prima": "Before: a colony of French West Africa, loyal to Vichy until November 1942.",
+   "cambio": "Change: overseas territory from 27 October 1946. Future: independence in 1960, first inside the Mali Federation.",
+   "spunta": 2,
+   "fonti": [
+    "WS-SEN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-13",
+   "blocco": 7,
+   "nome": "Senegal",
+   "anni": [
+    1960,
+    1965,
+    1970,
+    1975,
+    1980,
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "wiki": "Senegal",
+   "periodo": "1960 – present",
+   "prima": "Before: French Senegal, then part of the Mali Federation.",
+   "cambio": "Change: Senegal left the federation on 20 August 1960. From 1982 to 1989 it formed a loose confederation with the Gambia; both stayed sovereign. A separatist conflict began in Casamance in December 1982; no reliable line is known, so none is drawn.",
+   "spunta": 2,
+   "fonti": [
+    "WS-SEN",
+    "WP-GAMSEN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-14",
+   "blocco": 7,
+   "nome": "Gorée (British occupation)",
+   "anni": [
+    1800,
+    1805
+   ],
+   "wiki": "Gorée",
+   "periodo": "1800–1804, 1804–1817",
+   "prima": "Before: French since 1677.",
+   "cambio": "Change: British from April 1800; the French came back in January 1804, but lost it again on 9 March 1804. Island drawn larger than it is.",
+   "spunta": 2,
+   "fonti": [
+    "WS-SEN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-15",
+   "blocco": 7,
+   "nome": "Senegal (British occupation)",
+   "anni": [
+    1810,
+    1815
+   ],
+   "wiki": "Saint-Louis, Senegal",
+   "periodo": "1809–1817",
+   "prima": "Before: Saint-Louis was French; Gorée was already British.",
+   "cambio": "Change: Britain took Saint-Louis on 13 July 1809. Future: it was returned on 25 January 1817. The areas shown are symbolic.",
+   "spunta": 2,
+   "fonti": [
+    "WS-SEN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-16",
+   "blocco": 7,
+   "nome": "Kingdom of Waalo",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850
+   ],
+   "wiki": "Waalo",
+   "periodo": "until 1855",
+   "prima": "Before: part of the Jolof empire until 1549.",
+   "cambio": "Change: a Wolof kingdom at the mouth of the Senegal, under strong pressure from Trarza. Future: conquered by Faidherbe in 1855. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-CONQ",
+    "NDARINFO-WALO",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-17",
+   "blocco": 7,
+   "nome": "Kingdom of Cayor",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855
+   ],
+   "wiki": "Cayor",
+   "periodo": "until 1886",
+   "prima": "Before: free from Jolof since the battle of Danki (1549).",
+   "cambio": "Change: the largest Wolof kingdom, between Saint-Louis and Cape Verde. Future: annexed in 1865. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-CAYOR",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-18",
+   "blocco": 7,
+   "nome": "Kingdom of Cayor",
+   "anni": [
+    1860
+   ],
+   "wiki": "Cayor",
+   "periodo": "until 1886",
+   "prima": "Before: it also held the Cape Verde peninsula.",
+   "cambio": "Change: the French had occupied Dakar in May 1857. Future: annexed in 1865. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "NAPOLEON",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-19",
+   "blocco": 7,
+   "nome": "Kingdom of Cayor",
+   "anni": [
+    1870,
+    1875,
+    1880
+   ],
+   "wiki": "Lat Jor",
+   "periodo": "until 1886",
+   "prima": "Before: annexed by France in 1865.",
+   "cambio": "Change: Lat Jor came back and France recognised him as damel on 15 July 1870. For some years he also ruled Baol. Future: driven out in the winter of 1882–83 over the railway. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LATJOR",
+    "UNESCO-7",
+    "AUSENEGAL"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-20",
+   "blocco": 7,
+   "nome": "Cayor (French protectorate)",
+   "anni": [
+    1885
+   ],
+   "wiki": "Cayor",
+   "periodo": "1883–1886",
+   "prima": "Before: Lat Jor opposed the railway from Dakar to Saint-Louis.",
+   "cambio": "Change: in August 1883 the governor put Samba Laobe Fall on the throne; the railway opened in 1885. Future: the kingdom was abolished in October 1886.",
+   "spunta": 2,
+   "fonti": [
+    "UNESCO-7",
+    "AUSENEGAL"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-21",
+   "blocco": 7,
+   "nome": "Kingdom of Baol",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880
+   ],
+   "wiki": "Baol",
+   "periodo": "until 1894",
+   "prima": "Before: united with Cayor at times, separate again since 1756.",
+   "cambio": "Change: a Wolof and Serer kingdom south of Cayor, ruled by a teigne. Lat Jor of Cayor held it for some years in the 1870s. Future: French protection. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-CAYOR",
+    "AUSENEGAL",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-22",
+   "blocco": 7,
+   "nome": "Baol (French protectorate)",
+   "anni": [
+    1885,
+    1890
+   ],
+   "wiki": "Baol",
+   "periodo": "about 1883–1894",
+   "prima": "Before: an independent kingdom.",
+   "cambio": "Change: placed under French protection in the years of the Cayor railway; its king stayed in place. Future: run directly from 1894–95. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "AUSENEGAL",
+    "IDOWU",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-23",
+   "blocco": 7,
+   "nome": "Kingdom of Jolof",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885
+   ],
+   "wiki": "Kingdom of Jolof",
+   "periodo": "until 1890",
+   "prima": "Before: the heart of an empire that broke up in 1549.",
+   "cambio": "Change: a dry inland kingdom. Lat Jor invaded it for Ma Ba in 1865, but left in October of that year. Future: occupied by France in 1890. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-JOLOF",
+    "WP-MABA",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-24",
+   "blocco": 7,
+   "nome": "Jolof (French protectorate)",
+   "anni": [
+    1890
+   ],
+   "wiki": "Kingdom of Jolof",
+   "periodo": "1890–1895",
+   "prima": "Before: ruled by Alboury Ndiaye, an opponent of the French.",
+   "cambio": "Change: French troops occupied it in 1890 and Alboury left for the east. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-JOLOF",
+    "IDOWU"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-25",
+   "blocco": 7,
+   "nome": "Kingdom of Sine",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885
+   ],
+   "wiki": "Kingdom of Sine",
+   "periodo": "until 1887",
+   "prima": "Before: a Serer kingdom since the 14th century.",
+   "cambio": "Change: beaten by the French at Logandème in 1859, it kept its independence, and in July 1867 it defeated and killed Ma Ba. Future: French protection. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-CONQ",
+    "WP-MABA",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-26",
+   "blocco": 7,
+   "nome": "Sine (French protectorate)",
+   "anni": [
+    1890
+   ],
+   "wiki": "Kingdom of Sine",
+   "periodo": "from 1887",
+   "prima": "Before: an independent Serer kingdom.",
+   "cambio": "Change: brought under French protection with Saloum. Its kings kept their title until 1969. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "IDOWU",
+    "WP-CONQ"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-27",
+   "blocco": 7,
+   "nome": "Kingdom of Saloum",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860
+   ],
+   "wiki": "Saloum",
+   "periodo": "until 1887",
+   "prima": "Before: a Serer dynasty since about 1500.",
+   "cambio": "Change: the French had a post at Kaolack by the early 1860s. Future: overrun by Ma Ba from 1861–64. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MABA",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-28",
+   "blocco": 7,
+   "nome": "Kingdom of Saloum",
+   "anni": [
+    1870,
+    1875,
+    1880,
+    1885
+   ],
+   "wiki": "Saloum",
+   "periodo": "until 1887",
+   "prima": "Before: partly held by Ma Ba until his death on 18 July 1867.",
+   "cambio": "Change: weakened by war with the marabouts of Rip. Future: its king asked for French help in 1887. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "VFAYE",
+    "WP-MABA",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-29",
+   "blocco": 7,
+   "nome": "Saloum (French protectorate)",
+   "anni": [
+    1890
+   ],
+   "wiki": "Saloum",
+   "periodo": "1887–1898",
+   "prima": "Before: at war with the marabouts of Rip.",
+   "cambio": "Change: protectorate signed in 1887 with King Guédel Mbodj and ratified in 1891. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "VFAYE"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-30",
+   "blocco": 7,
+   "nome": "Kingdom of Badibu",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860
+   ],
+   "wiki": "Maba Diakhou Bâ",
+   "periodo": "until 1861",
+   "prima": "Before: a Mandinka kingdom on the north bank of the Gambia.",
+   "cambio": "Change: ruled by the Marong family. Future: overthrown by the marabout Ma Ba in 1861. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MABA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-31",
+   "blocco": 7,
+   "nome": "Rip (marabout state)",
+   "anni": [
+    1865
+   ],
+   "wiki": "Maba Diakhou Bâ",
+   "periodo": "1861–1887",
+   "prima": "Before: the Mandinka kingdom of Badibu, and Saloum.",
+   "cambio": "Change: Ma Ba Diakhou Bâ took power in 1861; in October 1864 the French recognised him as ruler of Badibu and Saloum. French troops fought him in Rip on 30 November 1865. His hold on western Saloum was weak. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MABA",
+    "NDARINFO-LAT"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-32",
+   "blocco": 7,
+   "nome": "Rip (marabout state)",
+   "anni": [
+    1870,
+    1875,
+    1880,
+    1885
+   ],
+   "wiki": "Maba Diakhou Bâ",
+   "periodo": "1861–1887",
+   "prima": "Before: Ma Ba was killed fighting Sine in July 1867.",
+   "cambio": "Change: his successors kept Rip, but lost most of Saloum. Future: conquered by France in 1887. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MABA",
+    "VFAYE"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-33",
+   "blocco": 7,
+   "nome": "Kingdom of Niani",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885
+   ],
+   "wiki": "Kingdom of Niani",
+   "periodo": "until 1888",
+   "prima": "Before: free from Jolof since the 16th century.",
+   "cambio": "Change: a Mandinka kingdom on the north bank of the Gambia, in two parts. In 1823 the king of Kataba ceded MacCarthy Island to Britain. Future: French protection. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-NIANI",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-34",
+   "blocco": 7,
+   "nome": "Wuli (Mandinka kingdom)",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885
+   ],
+   "wiki": "Kingdom of Wuli",
+   "periodo": "until 1888",
+   "prima": "Before: free from Jolof since the 16th century.",
+   "cambio": "Change: a trading state on the upper Gambia, attacked by Bundu in the 1860s. Future: French protection in 1888. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-WULI",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-35",
+   "blocco": 7,
+   "nome": "Niani and Wuli (French protectorate)",
+   "anni": [
+    1890
+   ],
+   "wiki": "Kingdom of Wuli",
+   "periodo": "from 1888",
+   "prima": "Before: two independent Mandinka kingdoms.",
+   "cambio": "Change: under French protection after the war with Mahmadu Lamine (1887). The 1889 agreement gave the river bank to Britain, which did not yet govern it. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-WULI",
+    "WP-NIANI",
+    "WP-GAMSEN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-36",
+   "blocco": 7,
+   "nome": "Bundu",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855
+   ],
+   "wiki": "Bundu (state)",
+   "periodo": "until 1858",
+   "prima": "Before: founded about 1690 by Fula Muslims.",
+   "cambio": "Change: a Fula state between the Gambia and the Falémé. A French fort stood at Sénoudébou from 1845. In the early 1850s Umar Tall held it for a time. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-BUNDU",
+    "RANCON",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-37",
+   "blocco": 7,
+   "nome": "Bundu (French protectorate)",
+   "anni": [
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890
+   ],
+   "wiki": "Bundu (state)",
+   "periodo": "1858–1895",
+   "prima": "Before: torn by civil war and by the passage of Umar Tall.",
+   "cambio": "Change: Bokar Saada became almamy with French support. Mahmadu Lamine took the capital in February 1886, but was defeated and killed in December 1887. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-BUNDU",
+    "WP-LAMINE",
+    "IDOWU"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-38",
+   "blocco": 7,
+   "nome": "Gajaaga",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855
+   ],
+   "wiki": "Gajaaga",
+   "periodo": "until 1858",
+   "prima": "Before: an old Soninke kingdom, reduced by the rise of Bundu.",
+   "cambio": "Change: a trading country on the upper Senegal; France built a fort at Bakel in 1820. Future: the land between Bakel and the Falémé was ceded on 19 August 1858. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "GAJAAGA",
+    "WP-BUNDU"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-39",
+   "blocco": 7,
+   "nome": "Imamate of Futa Toro",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855
+   ],
+   "wiki": "Imamate of Futa Toro",
+   "periodo": "1776 – 1891",
+   "prima": "Before: ruled by the Denianke until 1776.",
+   "cambio": "Change: a Muslim federation on both banks of the Senegal. Its provinces were largely self-governing. Outline approximate. Future: divided by French treaties from 1858.",
+   "spunta": 2,
+   "fonti": [
+    "WP-FUTA",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-40",
+   "blocco": 7,
+   "nome": "Imamate of Futa Toro",
+   "anni": [
+    1860,
+    1865,
+    1870,
+    1875
+   ],
+   "wiki": "Imamate of Futa Toro",
+   "periodo": "until 1891",
+   "prima": "Before: it also held Dimar, Toro and Damga.",
+   "cambio": "Change: French treaties detached Dimar (1858), Toro and Damga (1859). The centre signed a peace treaty on 15 August 1859 and stayed independent. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "TRAITES",
+    "WIKISOURCE-SEN",
+    "ANNALES"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-41",
+   "blocco": 7,
+   "nome": "Imamate of Futa Toro",
+   "anni": [
+    1880,
+    1885,
+    1890
+   ],
+   "wiki": "Imamate of Futa Toro",
+   "periodo": "until 1891",
+   "prima": "Before: Lao and Irlabe left it in 1877.",
+   "cambio": "Change: only Bosseya, led by Abdul Bokar Kane, and part of the right bank were left. Future: occupied by the French in 1891. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "TRAITES",
+    "IDOWU",
+    "WP-FUTA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-42",
+   "blocco": 7,
+   "nome": "Toro (French protectorate)",
+   "anni": [
+    1860
+   ],
+   "wiki": "Imamate of Futa Toro",
+   "periodo": "1859–1863",
+   "prima": "Before: the western part of Futa Toro.",
+   "cambio": "Change: a separate state under French protection by the treaty of 10 April 1859. Future: annexed in 1863. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WIKISOURCE-SEN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-43",
+   "blocco": 7,
+   "nome": "Lao and Irlabe (French protectorate)",
+   "anni": [
+    1880,
+    1885,
+    1890
+   ],
+   "wiki": "Imamate of Futa Toro",
+   "periodo": "1877–1891",
+   "prima": "Before: two provinces of central Futa Toro.",
+   "cambio": "Change: separated from the rest and placed under French protection by the treaty of Galoya, 24 October 1877. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "TRAITES",
+    "ANNALES"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-44",
+   "blocco": 7,
+   "nome": "Kaabu",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865
+   ],
+   "wiki": "Kaabu",
+   "periodo": "until 1867",
+   "prima": "Before: a province of the Mali empire.",
+   "cambio": "Change: a Mandinka federation between the Gambia and present Guinea-Bissau. Only the part in this area is shown. Outline approximate. Future: overthrown by the Fula in 1867.",
+   "spunta": 2,
+   "fonti": [
+    "WP-FULADU"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-45",
+   "blocco": 7,
+   "nome": "Fuladu",
+   "anni": [
+    1870,
+    1875,
+    1880
+   ],
+   "wiki": "Fuladu",
+   "periodo": "1867–1903",
+   "prima": "Before: part of the Mandinka federation of Kaabu.",
+   "cambio": "Change: founded by Alfa Molo Balde after a Fula revolt in 1867; his son Musa Molo followed in 1881. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-FULADU"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-46",
+   "blocco": 7,
+   "nome": "Fuladu (French protectorate)",
+   "anni": [
+    1885,
+    1890,
+    1895,
+    1900
+   ],
+   "wiki": "Fuladu",
+   "periodo": "1883–1903",
+   "prima": "Before: an independent Fula kingdom.",
+   "cambio": "Change: Musa Molo accepted a French protectorate in 1883. He also ruled the south bank of the Gambia, which the 1889 agreement had given to Britain. Future: Britain annexed its part in 1902, and in 1903 he fled to British territory. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "CODESRIA",
+    "WP-FULADU"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-47",
+   "blocco": 7,
+   "nome": "Jola of Lower Casamance",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900
+   ],
+   "wiki": "Jola people",
+   "periodo": "until about 1905",
+   "prima": "Before: village communities, without a central state.",
+   "cambio": "Change: Portugal held only Ziguinchor (until 1888) and France only Carabane. Treaties with single villages did not bring control; the region was not under French rule before 1900. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "IDOWU",
+    "WP-ZIG",
+    "AREQ"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-48",
+   "blocco": 7,
+   "nome": "Peoples of Middle Casamance",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885
+   ],
+   "wiki": "Casamance",
+   "periodo": "until about 1887",
+   "prima": "Before: small Mandinka, Balanta and Bainuk communities.",
+   "cambio": "Change: no single state; the French had a fort at Sédhiou from 1837. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "AREQ"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-49",
+   "blocco": 7,
+   "nome": "Peoples of the Upper Gambia (Tenda, Bassari, Malinke)",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890
+   ],
+   "wiki": "Bassari people",
+   "periodo": "until about 1891",
+   "prima": "Before: small village communities.",
+   "cambio": "Change: no single state; exposed to raids from Futa Jallon and Bundu. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "RANCON"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-50",
+   "blocco": 7,
+   "nome": "Mandinka states of the Gambia",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885
+   ],
+   "wiki": "History of the Gambia",
+   "periodo": "until 1894",
+   "prima": "Before: several small kingdoms along the river.",
+   "cambio": "Change: Niumi, Kiang, Jarra and others, drawn together. Niumi had to cede a strip of its shore to Britain in 1826. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WS-GAM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-51",
+   "blocco": 7,
+   "nome": "Mandinka states of the Gambia",
+   "anni": [
+    1890
+   ],
+   "wiki": "History of the Gambia",
+   "periodo": "until 1894",
+   "prima": "Before: independent kingdoms.",
+   "cambio": "Change: the agreement of 10 August 1889 left them on the British side of the line, but Britain had no officers there until 1893. Future: protectorate from 28 December 1894. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WS-GAM",
+    "WP-GAMSEN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-52",
+   "blocco": 7,
+   "nome": "Kingdom of Kombo",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890
+   ],
+   "wiki": "History of the Gambia",
+   "periodo": "until 1894",
+   "prima": "Before: a Mandinka kingdom south of the river mouth.",
+   "cambio": "Change: its king sold Banjul Island to Britain in 1816 and ceded land in 1840 and 1853. Future: the rest was annexed in April 1894. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WS-GAM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-53",
+   "blocco": 7,
+   "nome": "Gambia Colony",
+   "anni": [
+    1820,
+    1825,
+    1830,
+    1835
+   ],
+   "wiki": "Gambia Colony and Protectorate",
+   "periodo": "until 1965",
+   "prima": "Before: the old fort on James Island had been given up.",
+   "cambio": "Change: Bathurst was founded on Banjul Island in 1816; MacCarthy Island was added in 1823 and a strip of the north bank in 1826. The rest of the river was independent.",
+   "spunta": 2,
+   "fonti": [
+    "WS-GAM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-54",
+   "blocco": 7,
+   "nome": "Gambia Colony",
+   "anni": [
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890
+   ],
+   "wiki": "Gambia Colony and Protectorate",
+   "periodo": "until 1965",
+   "prima": "Before: Bathurst, MacCarthy Island and the Ceded Mile.",
+   "cambio": "Change: land in Kombo was added in 1840 and 1853; France gave up Albreda on 19 May 1857. The interior was not governed before 1893.",
+   "spunta": 2,
+   "fonti": [
+    "WS-GAM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-55",
+   "blocco": 7,
+   "nome": "Gambia Colony and Protectorate",
+   "anni": [
+    1895,
+    1900
+   ],
+   "wiki": "Gambia Colony and Protectorate",
+   "periodo": "until 1965",
+   "prima": "Before: a few settlements at the river mouth.",
+   "cambio": "Change: the protectorate over the interior was proclaimed on 28 December 1894, within the border agreed in 1889. Fuladu, on the south bank, was still ruled by Musa Molo.",
+   "spunta": 2,
+   "fonti": [
+    "WS-GAM",
+    "WP-GAMSEN",
+    "WP-FULADU"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-56",
+   "blocco": 7,
+   "nome": "Gambia Colony and Protectorate",
+   "anni": [
+    1905,
+    1910,
+    1915,
+    1920,
+    1925,
+    1930,
+    1935,
+    1940,
+    1945,
+    1950,
+    1955,
+    1960
+   ],
+   "wiki": "Gambia Colony and Protectorate",
+   "periodo": "until 1965",
+   "prima": "Before: the last part, Fuladu, was annexed in 1902.",
+   "cambio": "Change: a narrow strip on both banks, about 10 km wide on each side. Future: independence on 18 February 1965.",
+   "spunta": 2,
+   "fonti": [
+    "WS-GAM",
+    "WP-GAMSEN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-57",
+   "blocco": 7,
+   "nome": "The Gambia",
+   "anni": [
+    1965,
+    1970,
+    1975,
+    1980,
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "wiki": "The Gambia",
+   "periodo": "1965 – present",
+   "prima": "Before: a British colony and protectorate.",
+   "cambio": "Change: independent on 18 February 1965. From 1982 to 1989 it was in a confederation with Senegal, but remained a sovereign state.",
+   "spunta": 2,
+   "fonti": [
+    "WS-GAM",
+    "WP-GAMSEN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-58",
+   "blocco": 7,
+   "nome": "Portuguese Guinea",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845
+   ],
+   "wiki": "Ziguinchor",
+   "periodo": "until 1888 (Ziguinchor)",
+   "prima": "Before: a Portuguese post since 1645.",
+   "cambio": "Change: only Ziguinchor is shown here, as a symbolic area; the rest of Portuguese Guinea has not been studied yet for these years.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ZIG"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-59",
+   "blocco": 7,
+   "nome": "Emirate of Trarza",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855
+   ],
+   "wiki": "Emirate of Trarza",
+   "periodo": "until 1903",
+   "prima": "Before: formed by Arab warrior tribes in the 17th and 18th centuries.",
+   "cambio": "Change: the emirate of the lower Senegal; it also dominated Waalo, across the river, until 1855. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "IREMAM",
+    "WP-TRARZA",
+    "NDARINFO-WALO"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-60",
+   "blocco": 7,
+   "nome": "Emirate of Trarza",
+   "anni": [
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900
+   ],
+   "wiki": "Emirate of Trarza",
+   "periodo": "until 1903",
+   "prima": "Before: it dominated Waalo until 1855.",
+   "cambio": "Change: limited to the north bank after the war with Faidherbe. Future: French protectorate in 1903. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-TRARZA",
+    "WP-COLMAUR"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-61",
+   "blocco": 7,
+   "nome": "Emirate of Brakna",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900
+   ],
+   "wiki": "Brakna Region",
+   "periodo": "until 1903",
+   "prima": "Before: formed by Arab warrior tribes in the 17th and 18th centuries.",
+   "cambio": "Change: the emirate north of the middle Senegal. Future: occupied by the French in 1903–04. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "IREMAM",
+    "COUNTRYST"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-62",
+   "blocco": 7,
+   "nome": "Emirate of Tagant",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900
+   ],
+   "wiki": "Tagant Region",
+   "periodo": "until 1905",
+   "prima": "Before: founded by the Idaw Aish, of Berber origin.",
+   "cambio": "Change: it covered the Tagant plateau and the Assaba. Future: the French occupied Tidjikja in 1905. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "IREMAM",
+    "REIM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-63",
+   "blocco": 7,
+   "nome": "Emirate of Adrar",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900,
+    1905
+   ],
+   "wiki": "Adrar Region",
+   "periodo": "until 1909",
+   "prima": "Before: formed by Arab warrior tribes in the 18th century.",
+   "cambio": "Change: its centres were Atar and Chinguetti. Future: Atar was taken in January 1909. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "IREMAM",
+    "GRDR",
+    "COUNTRYST"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-64",
+   "blocco": 7,
+   "nome": "Moors of the Hodh",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900,
+    1905,
+    1910
+   ],
+   "wiki": "Aoukar",
+   "periodo": "until 1912",
+   "prima": "Before: nomadic tribes, without one ruler.",
+   "cambio": "Change: the Mashduf and other tribes, with the old towns of Tichitt and Oualata. Future: both were occupied in 1912. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "GRDR"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-65",
+   "blocco": 7,
+   "nome": "Reguibat and other Saharan tribes",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900,
+    1905,
+    1910,
+    1915,
+    1920,
+    1925,
+    1930
+   ],
+   "wiki": "Reguibat",
+   "periodo": "until 1934",
+   "prima": "Before: nomadic tribes, without a state.",
+   "cambio": "Change: the desert of the north and east, large parts of it empty. The line of 1904 between France and Spain existed only on paper. Future: French columns from north and south met in 1934. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "HALSHS-BLANC",
+    "WP-COLMAUR"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-66",
+   "blocco": 7,
+   "nome": "Soninke of Guidimakha",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890
+   ],
+   "wiki": "Guidimaka Region",
+   "periodo": "until about 1891",
+   "prima": "Before: farming villages on the right bank of the Senegal.",
+   "cambio": "Change: no single state; France counted it among the lands under its protection from 1860, but did not govern it. Outline approximate.",
+   "spunta": 2,
+   "fonti": [
+    "TRAITES"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-67",
+   "blocco": 7,
+   "nome": "Mauritania (France)",
+   "anni": [
+    1905
+   ],
+   "wiki": "Colonial Mauritania",
+   "periodo": "1903–1960",
+   "prima": "Before: the emirates of Trarza, Brakna and Tagant.",
+   "cambio": "Change: protectorate from 12 May 1903 and civil territory from 18 October 1904. Tidjikja was occupied in 1905; Xavier Coppolani was killed there on 12 May. Adrar was still independent.",
+   "spunta": 2,
+   "fonti": [
+    "WP-COLMAUR",
+    "REIM",
+    "WP-GOVMAUR"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-68",
+   "blocco": 7,
+   "nome": "Mauritania (France)",
+   "anni": [
+    1910
+   ],
+   "wiki": "Colonial Mauritania",
+   "periodo": "1903–1960",
+   "prima": "Before: Adrar was the last free emirate.",
+   "cambio": "Change: Colonel Gouraud took Atar in January 1909. Tichitt, Oualata and the far north were not yet occupied.",
+   "spunta": 2,
+   "fonti": [
+    "GRDR",
+    "COUNTRYST",
+    "REIM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-69",
+   "blocco": 7,
+   "nome": "Mauritania (France)",
+   "anni": [
+    1915,
+    1920,
+    1925,
+    1930
+   ],
+   "wiki": "Colonial Mauritania",
+   "periodo": "1903–1960",
+   "prima": "Before: a civil territory without the east and the north.",
+   "cambio": "Change: Tichitt was occupied in 1912; a colony from December 1920. The Hodh belonged to French Sudan, and the far north was outside French control.",
+   "spunta": 2,
+   "fonti": [
+    "GRDR",
+    "WP-MLMR",
+    "HALSHS-BLANC"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-70",
+   "blocco": 7,
+   "nome": "Mauritania (France)",
+   "anni": [
+    1935,
+    1940
+   ],
+   "wiki": "Colonial Mauritania",
+   "periodo": "1903–1960",
+   "prima": "Before: the far north was held by free tribes.",
+   "cambio": "Change: the whole territory was occupied in 1934–35. The Hodh was still part of French Sudan.",
+   "spunta": 2,
+   "fonti": [
+    "HALSHS-BLANC",
+    "WP-MLMR"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-71",
+   "blocco": 7,
+   "nome": "Mauritania (France)",
+   "anni": [
+    1945,
+    1950,
+    1955
+   ],
+   "wiki": "Colonial Mauritania",
+   "periodo": "1903–1960",
+   "prima": "Before: without the Hodh, which was in French Sudan.",
+   "cambio": "Change: the decree of 5 July 1944 moved the Hodh, with Néma and Oualata, to Mauritania. Future: independence on 28 November 1960.",
+   "spunta": 2,
+   "fonti": [
+    "NDARINFO-MR",
+    "WP-MLMR"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sg-72",
+   "blocco": 7,
+   "nome": "Mauritania",
+   "anni": [
+    1960,
+    1965,
+    1970,
+    1975,
+    1980,
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "wiki": "Mauritania",
+   "periodo": "1960 – present",
+   "prima": "Before: an overseas territory of France.",
+   "cambio": "Change: independent on 28 November 1960. The border with Mali was slightly changed by the treaty of 16 February 1963. From 1975 to 1979 it also held the south of Western Sahara.",
+   "spunta": 2,
+   "fonti": [
+    "PAGINA",
+    "WP-MLMR"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  }
+ ]
+}
