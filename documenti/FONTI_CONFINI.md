@@ -10,12 +10,15 @@ Registro unico, a partire dal 30/12/2026. Ogni confine nuovo o corretto deve ave
 | Francia, Svizzera, Monaco | unico (3) | 1800–2025 | **chiuso il 30/12/2026**: punti 0 errori (2984; blocco 1: 1035; blocco 2: 392), bordi non chiusi 0, fuori maschera 0, buco più grande 2,8 km²; 147 schede-anno con spunta verde, 0 senza |
 | Belgio, Paesi Bassi, Lussemburgo | unico (4) | 1800–2025 | **chiuso il 31/12/2026**: punti 0 errori (Benelux 5022; Francia 2984; blocco 1: 1035; blocco 2: 392), bordi non chiusi 0, fuori maschera 0, buco più grande 0,3 km²; 132 schede-anno con spunta verde, 0 senza |
 | Spagna, Portogallo, Andorra, Gibilterra | unico (5) | 1800–2025 | **chiuso il 31/12/2026**: punti 0 errori (Iberia 9281; Benelux 5022; Francia 2984; blocco 1: 1035; blocco 2: 392), bordi non chiusi 0, fuori maschera 0, buco più grande 0,3 km²; 204 schede-anno con spunta verde, 0 senza |
+| Marocco, Sahara Occidentale | unico (6) | 1800–2025 | **chiuso il 31/12/2026**: punti 0 errori (Marocco 4353; Iberia 9281; Benelux 5022; Francia 2984; blocco 1: 1035; blocco 2: 392), bordi non chiusi 0, fuori maschera 0, buchi 0; Spagna, Algeria e Mauritania identiche; 164 schede-anno con spunta verde, 0 senza; molte linee del 1910–1930 e 1975–1985 APPROX |
 
 Area di lavoro Francia: Francia europea, Svizzera e Monaco di oggi (`dati/maschera_francia.geojson`). I dipartimenti francesi del 1800–1810 in Belgio, Renania e Olanda restano grigi: si faranno con quelle aree.
 
 Area di lavoro Benelux: territorio europeo di Belgio, Paesi Bassi e Lussemburgo, più Elten e il Selfkant (1949–1963) e le strisce sul confine tedesco che la mappa dava allo Stato sbagliato (`dati/maschera_benelux.geojson`). La Germania del 1800–1845 resta grigia.
 
 Area di lavoro Iberia: Spagna, Portogallo, Andorra e Gibilterra, con Baleari, Canarie, Azzorre, Madera, Ceuta e Melilla (`dati/maschera_iberia.geojson`). Escluse le altre colonie e il Marocco, grigio nel 1800–1845. Il confine con la Francia è quello del blocco 3.
+
+Area di lavoro Marocco: Marocco di oggi e Sahara Occidentale, con Ifni, Tarfaya, Rif e Tangeri (`dati/maschera_marocco.geojson`). Escluse Algeria e Mauritania (grigie nel 1800–1845), Ceuta, Melilla, isole spagnole e Canarie.
 
 Area di lavoro Italia: Italia di oggi più Savoia, Nizza, Briga, Tenda, Moncenisio, Istria, Fiume e Zara.
 
@@ -248,6 +251,57 @@ Costruite con `strumenti/iberia.py` da `dati/strati_iberia.geojson`. Coste e con
 - **APPROX** Ceuta fino al 1855: tagliata a 5,345° O, poco oltre l'istmo. Melilla fino al 1860: segno simbolico di 2 km², la fortezza era molto più piccola.
 - Andorra: lato spagnolo da OHM, lato francese quello della mappa. Gibilterra: 5,2 km² (prima 2,7); il resto dei 6,8 km² è mare nella costa della mappa, in parte terreno riempito.
 
+### Fonti di Marocco e Sahara Occidentale
+| ID | fonte | serve per | letta | link |
+|---|---|---|---|---|
+| OHM (relazioni) | 2963549 (sultanato), 2866017, 2866016, 2866015 (zona francese 1907–12, 1912–21, 1921–26), 2860422 e 2860423 (zona spagnola), 2860425 (Rif), 2690847 (Ifni), 2860488 (est del muro). Solo 2963549 dichiara una fonte (carta DPL «North Africa or Barbary»); CC0 | linee interne | sì | https://overpass-api.openhistoricalmap.org/api/interpreter |
+| NE-DISP | Natural Earth 1:10m, admin_0_disputed_areas | linea del muro 1990–2025 (uguale a OHM e alla mappa) | sì | https://github.com/nvkelso/natural-earth-vector |
+| GEONAMES | GeoNames, dal pacchetto npm all-the-cities | coordinate dei punti di controllo | sì | https://www.npmjs.com/package/all-the-cities |
+| TIR-0 | E. de Fleurian, Maroc 1907–1934, fascicolo generalità | posti e fronti francesi anno per anno | sì (due terzi) | https://les-tirailleurs.fr/documents/a9c12fb8-2230-4b78-ac0c-78ed1e68bae3/afficher |
+| TIR-1 | stesso autore, operazioni 1907–1918 | posti nel 1908–1914 | sì (fino a luglio 1914) | https://les-tirailleurs.fr/documents/19f6e984-6f66-4c34-b9a4-2bb78b38296c/afficher |
+| TIR-3 | stesso autore, operazioni 1927–1934 | posti nel 1928–1934, fronte del 1930 | sì | https://les-tirailleurs.fr/documents/ff69a5ea-8396-4e4e-a6ce-7ea36f48e56d/afficher |
+| WP-FRCONQ | en.wikipedia, French conquest of Morocco | 1903–1934 | sì | https://en.wikipedia.org/wiki/French_conquest_of_Morocco |
+| WIKIMONDE | Campagne du Maroc (copia di fr.wikipedia) | 1907–1934 | sì | https://wikimonde.com/article/Campagne_du_Maroc |
+| WP-SOUSEXP | en.wikipedia, Sous expedition | Sous, Oued Noun, Tarfaya, 1895 | sì | https://en.wikipedia.org/wiki/Sous_expedition |
+| WP-TAZEROUALT | en.wikipedia, Kingdom of Tazeroualt | autonomia, nessun limite indicato | sì | https://en.wikipedia.org/wiki/Kingdom_of_Tazeroualt |
+| WP-BOUHMARA, WP-ABDELAZIZ | en.wikipedia, Bou Hmara; Abdelaziz of Morocco | pretendente 1902–1909, Tuat | estratto | https://en.wikipedia.org/wiki/Bou_Hmara |
+| UM-PROT | Anales de Historia Contemporánea 24 (2008) | zona spagnola controllata solo dal 1927 | estratto | https://digitum.um.es/digitum/bitstream/10201/11947/1/2573079.pdf |
+| FARO | El Faro de Ceuta, Las seis fases del Protectorado | fasi, 27/11/1912 | sì | https://elfarodeceuta.es/fases-protectorado-espanol/ |
+| ESP-1911 | schema scolastico su coggle.it | Larache e Alcazarquivir 1911 (fonte debole) | estratto | https://coggle.it/diagram/Zb-17zDFf2PP7rMw/t/marruecos |
+| WP-ALHUCEMAS | en.wikipedia, Alhucemas landing | settembre 1925 | estratto | https://en.wikipedia.org/wiki/Alhucemas_landing |
+| WP-SPSAHARA | en.wikipedia, Spanish Sahara | 1884–1976, interno occupato nel 1934 | sì | https://en.wikipedia.org/wiki/Spanish_Sahara |
+| WS-SAHARA | WorldStatesmen, Western Sahara | La Güera 29/11/1920 | estratto | https://www.worldstatesmen.org/Western_Sahara.html |
+| WP-BORDER | en.wikipedia, Morocco–Western Sahara border | Draa e 27°40′, muro | estratto | https://en.wikipedia.org/wiki/Morocco%E2%80%93Western_Sahara_border |
+| WP-IFNI, WP-IFNIWAR | en.wikipedia, Ifni; Ifni War | 1860, 1934, 1957–58, 1969 | estratto | https://en.wikipedia.org/wiki/Ifni |
+| GEC-IFNI | Gran Enciclopèdia Catalana, Ifni | dopo il 1958 controllo limitato alla capitale | estratto | https://www.enciclopedia.cat/EC-GEC-0033407 |
+| LOPEZ-POZAS | J. C. López-Pozas, La guerra de Ifni-Sahara | linea difensiva attorno a Sidi Ifni | estratto | https://dialnet.unirioja.es/descarga/articulo/4401275.pdf |
+| WP-SAHARAWAR, WP-SMARA | en.wikipedia, Western Sahara War; Battle of Smara (1979) | Smara 27/11 ed El Aaiún 11/12/1975 | estratto | https://en.wikipedia.org/wiki/Western_Sahara_War |
+| LAROUSSE-76 | Larousse, Journal de l'année 1976 | il nord occupato poco a poco | estratto | https://www.larousse.fr/archives/journaux_annee/1976/108/afrique |
+| WP-GUERA | en.wikipedia, Battles of La Güera and Tichla | metà sud del Río de Oro alla Mauritania a fine 1975 | estratto | https://en.wikipedia.org/wiki/Battles_of_La_G%C3%BCera_and_Tichla |
+| WP-AMGALA, PFP, UCA-SAHARA | First Battle of Amgala; PfP Consortium; UCA DADM | Dakhla spagnola fino a gennaio 1976 | estratto | https://uca.edu/politicalscience/dadm-project/middle-eastnorth-africapersian-gulf-region/spanish-sahara-1965-1976 |
+| WP-GREENMARCH | en.wikipedia, Green March | avamposto mauritano a La Güera | estratto | https://en.wikipedia.org/wiki/Green_March |
+| WP-POLISARIO | en.wikipedia, Polisario Front | agosto 1979 | estratto | https://en.wikipedia.org/wiki/Polisario_Front |
+| WP-MURO | en.wikipedia, Moroccan Western Sahara Wall | sei fasi 1980–1987 con località | sì | https://en.wikipedia.org/wiki/Moroccan_Western_Sahara_Wall |
+| YABILADI | Yabiladi, da K. Bennafla (L'Espace Politique, 2013) | triangolo Bou Craa–Smara–Boujdour | estratto | https://www.yabiladi.com/articles/details/82028 |
+| CIA-1987 | CIA, documento declassificato | oltre due terzi al Marocco dopo i muri | estratto | https://www.cia.gov/readingroom/print/1999957 |
+| WP-GUERG, YAHOO-MURO | Western Saharan clashes; AFP su Yahoo | 13/11/2020, muro fino alla Mauritania | estratto | https://sg.news.yahoo.com/morocco-pm-says-western-sahara-182530788.html |
+| TNH-2023 | The New Humanitarian, 17/5/2023 | est del muro: 20%, droni, nessun avanzamento | estratto | https://www.thenewhumanitarian.org/news-feature/2023/05/17/morocco-sahrawi-drone-attacks |
+| PAGINA | testi già verificati (spunta blu) nella mappa precedente | Tangeri, indipendenza, Capo Juby | sì | index.html |
+
+### Geometrie di Marocco e Sahara Occidentale
+Costruite con `strumenti/marocco.py` da `dati/strati_marocco.geojson` (ogni strato porta la sua fonte). Coste e confini con Algeria e Mauritania: quelli già nella mappa, uguali a OHM.
+- Sultanato 1800–1910: OHM, fino al basso Draa, 386.900 km² (prima 414.200). A sud, fino a Capo Bianco, «Sahrawi tribes»: sostituisce il confine moderno a 27°40′.
+- Zona spagnola del nord 1915–1955: OHM, 20.800 km² (la fonte FARO dà 22.790 km²; prima fino a 25.800, con la linea sbagliata anche di 40 km). Aggiunta la riva sud del Loukkos: OHM lasciava Larache ai francesi.
+- Capo Juby 1935–1955: dal Draa a 27°40′, 27.300 km² (prima un rettangolo di 24.900). Ifni 1.570 km² (dato ufficiale 1.502; prima un rettangolo).
+- **APPROX** 1910: Chaouia e fascia Oujda–Bou Denib. La fase OHM 1907–12 arriva già a Rabat, Meknès e Mogador: è la situazione del 1911–12.
+- **APPROX** 1915–1930, zona francese: fasi OHM corrette con i posti di TIR. Media Muluia e Ziz non francesi nel 1915; Ouezzane francese dal 15/10/1920; Tounfit e Todra non francesi fino al 1931; valle del Draa (Zagora) fino al 1932; aggiunte 1928–1930 ad Aghbala e Mzizel.
+- **APPROX** 1925: Rif da OHM nella zona spagnola; nella zona francese solo la riva nord dello Ouergha; testa di sbarco di Alhucemas.
+- **APPROX** 1885–1930, Sahara spagnolo: solo Villa Cisneros, più La Güera e Tarfaya (cerchio simbolico) dal 1920.
+- **APPROX** 1960–1965: Sidi Ifni, cerchio di circa 7 km (100 km²); le fonti non danno la misura del perimetro.
+- **APPROX** 1975: Marocco a nord-ovest, Mauritania a sud di 23° N, Villa Cisneros spagnola, il resto Fronte Polisario.
+- **APPROX** 1980: triangolo Bojador–Bou Craa–Smara e Dakhla. **APPROX** 1985: linea di oggi a nord di Bir Anzarane, poi verso la costa a sud di Dakhla.
+- 1990–2025: linea del muro di Natural Earth. Dal 2020 il Marocco arriva al confine mauritano a Guerguerat (330 km² con la penisola a ovest).
+
 ### Geometrie APPROX (blocco 1)
 Costruite con `strumenti/costruisci_I1.py`; i file applicati sono in `nuovi/`.
 - **APPROX** Benevento (circa 151 km²): comuni di oggi di Benevento, San Leucio del Sannio e Sant'Angelo a Cupolo.
@@ -347,6 +401,21 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 | 26/4 e 17/11/1860; giugno 1862 | Ceuta; Melilla | ampliamento | REMACHA | 1860, 1865 |
 | 23/6/1868 | Couto Misto | → Spagna | WP-COUTO | 1870 |
 | 1873–28/2/1876 | Paesi Baschi, Navarra | zona carlista | GACETA-1876, PARDO | 1875 |
+| 1882, 1886 | Sous, Oued Noun | spedizioni del sultano, posti a Tiznit, Assaka, Guelmim | WP-SOUSEXP | 1885 (testo) |
+| giugno 1885 | Villa Cisneros | tribù sahrawi → Spagna | WP-SPSAHARA | 1885 |
+| 29/3 e agosto 1907; 1908; giugno 1910 | Oujda; Casablanca; Chaouia e Bou Denib; Taourirt | Marocco → occupazione francese | WP-FRCONQ, TIR-0, TIR-1 | 1910 |
+| 30/3 e 27/11/1912 | Marocco | protettorati francese e spagnolo | WP-FRCONQ, FARO | 1915 |
+| 1916; 29/11/1920 | Tarfaya; La Güera | tribù sahrawi → Spagna | WP-SPSAHARA, WS-SAHARA | 1920 |
+| 15/10/1920 | Ouezzane | → controllo francese | TIR-0 | 1920 |
+| 18/9/1921–27/5/1926 | Rif | repubblica non riconosciuta | OHM, TIR-0 | 1925 |
+| 1931–31/3/1934 | Alto Atlante, Tafilalt, Draa, Anti-Atlante | → controllo francese | TIR-3 | 1935 |
+| 1934 | Ifni; interno del Sahara | → Spagna | WP-IFNI, WP-SPSAHARA | 1935 |
+| 14/6/1940; 11/10/1945 | Tangeri | occupazione spagnola; di nuovo internazionale | OHM, PAGINA | 1940, 1945 |
+| 2/3, 7/4 e 29/10/1956; 1/4/1958; 30/6/1969 | Marocco; zona nord; Tangeri; Tarfaya; Sidi Ifni | → Marocco | PAGINA, WP-IFNI | 1960, 1970 |
+| 27/11, 11/12 e 20/12/1975; 12/1/1976 | Smara; El Aaiún; La Güera; partenza degli spagnoli | Spagna → Marocco e Mauritania | WP-SMARA, WP-SAHARAWAR, UCA-SAHARA | 1975 |
+| agosto 1979 | sud del Sahara | la Mauritania si ritira | WP-POLISARIO | 1980 |
+| agosto 1980–16/4/1987 | Sahara Occidentale | sei muri marocchini | WP-MURO | 1980–1990 |
+| 13/11/2020 | Guerguerat | → Marocco | WP-GUERG | 2020 |
 
 ## 4. Errori corretti
 | anni | errore | correzione | fonte |
@@ -388,6 +457,13 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 - Trenta nomi dei blocchi Italia e Francia senza gruppo di colore: aggiunti `GROUP` e `KEYS` in `frammenti_iberia.py`, nessuna linea toccata.
 - `punti_francia.csv`: Llívia nel 1800–1845 era attesa «Not yet researched»; ora «Kingdom of Spain» (10 righe).
 - `mappa.py aggiorna` spostava di una maglia qualche vertice dei confini da non toccare: ora c'è l'opzione `fermo`.
+- Marocco 1850–1910: usava il confine di oggi (414.000 km²), compresa Tarfaya, a sud del Draa.
+- 1885–1890 e 1915: «Spanish Sahara» di 178.274 km² e «Sahrawi tribes» di 90.755 km² divisi con la linea del muro del 1987. Dal 1920 al 1930 era spagnolo tutto l'interno, occupato solo nel 1934.
+- 1895–1910: 40.600 km² di Sahara Occidentale dati ai Tuareg. 1915: Capo Juby dato ai Tuareg e Tangeri vuota.
+- 1910: Casablanca, la Chaouia e Oujda segnate indipendenti. 1915–1930: Atlante, Tafilalt e sud segnati francesi.
+- 1915–1955: confine tra le due zone con archi inventati (Ouezzane spagnola). Capo Juby e Ifni erano rettangoli.
+- 1960–1965: tutta Ifni segnata spagnola. 1980–1985: muro del 1987 già presente.
+- «Spanish Morocco» era due volte nei dati, una senza la Spagna: ora ha un solo gruppo.
 
 ## 5. Aperto
 - 1915: parti di Ampezzo e del Friuli austriaco occupate dall'Italia dal maggio 1915. Ora sono segnate austriache.
@@ -444,3 +520,20 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 - Ceuta 31,5 e Melilla 19,6 km² contro 19 e 12,3: la costa della mappa è semplificata. Fino al 1845 il Marocco è grigio. Isole Chafarinas spagnole solo dal 1850 (occupate nel 1848).
 - La pagina allarga i colori fino alla costa Natural Earth: a forte ingrandimento, vicino a Bilbao, Irún (1875) e Ceuta, può comparire una striscia del colore vicino. I dati sono giusti.
 - 1940–1975: il nome resta «Spain», com'era nella mappa, e non «Spanish State».
+- Marocco 1800–1880: Tazerwalt e Oued Noun quasi indipendenti, ma nessuna fonte letta dà i limiti: solo nel testo. Possibile fonte: P. Pascon, La maison d'Iligh.
+- 1905: governo rivale di Bou Hmara tra Melilla e Oujda non disegnato, manca la linea. Possibile fonte: R. Dunn, Middle Eastern Studies 1981.
+- 1904–1910: posti francesi a Berguent e nell'alto Guir prima del 1907, e presenza spagnola intorno a Melilla (Nador, Selouane, dal 1909), non disegnati: manca una linea nelle fonti lette. Nador e Selouane non sono controllati nel 1910.
+- 1895–1910: dopo l'accordo del 1895 Tarfaya era riconosciuta al sultano; il limite resta al Draa perché le fonti lette non dicono che la amministrasse.
+- 1915 e 1920: Rif e Jebala non ancora sottomessi agli spagnoli. Le fonti dicono che il controllo fu pieno solo dal 1927, ma nessuna dà la linea: la zona resta tutta spagnola.
+- 1925: le «macchie» di Taza e del Tichoukt, non sottomesse fino al 1926, non sono disegnate. Fronte del Rif nella zona francese molto approssimato.
+- 1915–1920: le due piccole aree non sottomesse a nord di Agadir vengono da OHM, senza conferma.
+- 1930: nessuna carta del fronte trovata; la linea viene dai nomi dei posti. Da confrontare con una carta della «pacificazione» (Service géographique du Maroc).
+- Confine con l'Algeria nell'Ottocento: usata la linea di oggi, uguale a OHM. Il trattato di Lalla Maghnia (1845) non è stato letto; a sud il confine non era definito. Tuat (annesso nel 1901), Béchar (1903) e Tindouf stanno nell'area Algeria.
+- 1905–1930: cerchio di «Tuareg and Saharan peoples» intorno a Tindouf, da rivedere con l'Algeria.
+- Ahfir risulta algerina di circa 1 km, anche in OHM: la città è sul confine.
+- 1912: il testo del trattato franco-spagnolo non è stato letto; il limite sul 35° parallelo presso Larache è da verificare.
+- 1980: guarnigioni marocchine isolate (Guelta Zemmour, Bir Anzarane) non disegnate.
+- 1990–2015: Guerguerat è a circa 700 m dalla linea del muro, sotto la precisione della griglia: non controllata.
+- Quota a est del muro: 33% nella mappa (Natural Earth), circa 20% per molte fonti. Da confrontare con una carta MINURSO.
+- La Güera 1980–2025: avamposto mauritano, 31 km² simbolici; nessuna fonte letta conferma la situazione anno per anno.
+- Controllo nel browser: fatto con costa, fiumi e laghi di Natural Earth, senza il rilievo Esri (non raggiungibile).

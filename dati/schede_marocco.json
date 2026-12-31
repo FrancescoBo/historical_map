@@ -1,0 +1,1087 @@
+{
+ "nota": "Testi in inglese. Blocco 6 = Marocco e Sahara Occidentale 1800-2025. Applicare DOPO le schede di Italia, Francia, Benelux e Iberia. PAGINA = testo gia' verificato (spunta blu) nella mappa precedente.",
+ "lineage": {
+  "Morocco (French occupation)": "Morocco",
+  "Morocco (not under French control)": "Morocco",
+  "Río de Oro (Spain)": "Spanish Sahara (Spanish-administered)",
+  "Western Sahara (Polisario Front)": "Western Sahara",
+  "Western Sahara (Mauritania)": "Western Sahara"
+ },
+ "schede": [
+  {
+   "id": "ma-1800",
+   "blocco": 6,
+   "nome": "Sultanate of Morocco",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840
+   ],
+   "wiki": "History of Morocco",
+   "periodo": "until 1912",
+   "prima": "Before: the Alawi sultans took Mazagan (El Jadida), a Portuguese fortress, in 1769.",
+   "cambio": "Change: one sultanate from the Mediterranean to the lower Draa; Tazerwalt, in the Sous, accepted the sultan but was almost independent. Southern limit approximate.",
+   "spunta": 2,
+   "fonti": [
+    "OHM",
+    "WP-TAZEROUALT"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "ma-1845",
+   "blocco": 6,
+   "nome": "Sultanate of Morocco",
+   "anni": [
+    1845,
+    1850,
+    1855
+   ],
+   "wiki": "History of Morocco",
+   "periodo": "until 1912",
+   "prima": "Before: Tazerwalt, in the Sous, accepted the sultan but was almost independent.",
+   "cambio": "Change: the 1845 agreement with Spain confirmed the limits of Ceuta. Future: war with Spain and the treaty of 26 April 1860.",
+   "spunta": 2,
+   "fonti": [
+    "REMACHA",
+    "WP-TAZEROUALT"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "ma-1860",
+   "blocco": 6,
+   "nome": "Sultanate of Morocco",
+   "anni": [
+    1860,
+    1865,
+    1870,
+    1875,
+    1880
+   ],
+   "wiki": "History of Morocco",
+   "periodo": "until 1912",
+   "prima": "Before: defeated in a war with Spain.",
+   "cambio": "Change: the treaty of 26 April 1860 enlarged Ceuta and Melilla and ceded Ifni, which Spain did not occupy until 1934. Future: the sultan led an army into the Sous in 1882.",
+   "spunta": 2,
+   "fonti": [
+    "REMACHA",
+    "WP-IFNI",
+    "WP-SOUSEXP"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "ma-1885",
+   "blocco": 6,
+   "nome": "Sultanate of Morocco",
+   "anni": [
+    1885,
+    1890,
+    1895,
+    1900
+   ],
+   "wiki": "Sous expedition",
+   "periodo": "until 1912",
+   "prima": "Before: the Sous and Oued Noun had long been outside direct control.",
+   "cambio": "Change: Sultan Hassan I marched there in 1882 and again in 1886 and set up posts at Tiznit, Assaka and Guelmim. Britain recognised his rule down to Cape Bojador in 1895; the map stops at the lower Draa (approximate).",
+   "spunta": 2,
+   "fonti": [
+    "WP-SOUSEXP"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "ma-1905",
+   "blocco": 6,
+   "nome": "Sultanate of Morocco",
+   "anni": [
+    1905
+   ],
+   "wiki": "Bou Hmara",
+   "periodo": "until 1912",
+   "prima": "Before: France annexed the Tuat oases in 1901 and set up a post at Béchar in 1903.",
+   "cambio": "Change: since 1902 the pretender Bou Hmara had run a rival government between Melilla and Oujda (not drawn: no reliable line). Future: France occupied Oujda in March 1907.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ABDELAZIZ",
+    "WP-BOUHMARA",
+    "WP-FRCONQ"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "ma-1910",
+   "blocco": 6,
+   "nome": "Sultanate of Morocco",
+   "anni": [
+    1910
+   ],
+   "wiki": "French conquest of Morocco",
+   "periodo": "until 1912",
+   "prima": "Before: French troops occupied Oujda (29 March 1907), then Casablanca and the Chaouia.",
+   "cambio": "Change: the sultan kept Fez and Marrakesh. Future: French troops entered Fez on 21 May 1911; the Treaty of Fez of 30 March 1912 made Morocco a French protectorate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-FRCONQ",
+    "TIR-0"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "ma-occ-1910",
+   "blocco": 6,
+   "nome": "Morocco (French occupation)",
+   "anni": [
+    1910
+   ],
+   "wiki": "French conquest of Morocco",
+   "periodo": "1907 – 1912",
+   "prima": "Before: part of the Sultanate of Morocco.",
+   "cambio": "Change: Oujda was occupied on 29 March 1907, Casablanca in August 1907, the Chaouia in 1908, Bou Denib on 14 May 1908 and Taourirt in June 1910. Limits approximate. Future: French protectorate from 30 March 1912.",
+   "spunta": 2,
+   "fonti": [
+    "TIR-0",
+    "TIR-1",
+    "WP-FRCONQ"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sr-1800",
+   "blocco": 6,
+   "nome": "Sahrawi tribes",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880
+   ],
+   "wiki": "Sahrawis",
+   "periodo": "until 1934",
+   "prima": "Before: nomadic tribes, without a state of their own.",
+   "cambio": "Change: they lived between the lower Draa and Cape Blanc; the outline is approximate. Future: Spain claimed the coast in December 1884.",
+   "spunta": 2,
+   "fonti": [
+    "WP-SPSAHARA",
+    "WP-SOUSEXP"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sr-1885",
+   "blocco": 6,
+   "nome": "Sahrawi tribes",
+   "anni": [
+    1885,
+    1890,
+    1895,
+    1900,
+    1905,
+    1910
+   ],
+   "wiki": "Spanish Sahara",
+   "periodo": "until 1934",
+   "prima": "Before: nomadic tribes, without a state of their own.",
+   "cambio": "Change: Spain claimed the coast in December 1884, but held only Villa Cisneros (Dakhla), attacked by the Oulad Delim until 1895. The borders agreed with France in 1900 and 1904 existed on paper only.",
+   "spunta": 2,
+   "fonti": [
+    "WP-SPSAHARA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sr-1915",
+   "blocco": 6,
+   "nome": "Sahrawi tribes",
+   "anni": [
+    1915
+   ],
+   "wiki": "Spanish Sahara",
+   "periodo": "until 1934",
+   "prima": "Before: nomadic tribes, without a state of their own.",
+   "cambio": "Change: the treaty of November 1912 gave the whole area to Spain on paper; Spain held only Villa Cisneros. Future: Spain occupied Tarfaya in 1916.",
+   "spunta": 2,
+   "fonti": [
+    "WP-SPSAHARA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sr-1920",
+   "blocco": 6,
+   "nome": "Sahrawi tribes",
+   "anni": [
+    1920,
+    1925,
+    1930
+   ],
+   "wiki": "Spanish Sahara",
+   "periodo": "until 1934",
+   "prima": "Before: nomadic tribes, without a state of their own.",
+   "cambio": "Change: Spain held only three coastal posts: Villa Cisneros, Tarfaya (1916) and La Güera (1920). Future: Spanish troops took Smara in May 1934 and occupied the interior by the end of that year.",
+   "spunta": 2,
+   "fonti": [
+    "WP-SPSAHARA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "ro-1885",
+   "blocco": 6,
+   "nome": "Río de Oro (Spain)",
+   "anni": [
+    1885,
+    1890,
+    1895,
+    1900,
+    1905,
+    1910,
+    1915
+   ],
+   "wiki": "Río de Oro",
+   "periodo": "1884 – 1934 (coastal posts)",
+   "prima": "Before: land of the Sahrawi tribes.",
+   "cambio": "Change: Spain declared a protectorate in December 1884 and reoccupied its fort at Villa Cisneros (Dakhla) in June 1885. It did not control the interior.",
+   "spunta": 2,
+   "fonti": [
+    "WP-SPSAHARA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "ro-1920",
+   "blocco": 6,
+   "nome": "Río de Oro (Spain)",
+   "anni": [
+    1920,
+    1925,
+    1930
+   ],
+   "wiki": "Río de Oro",
+   "periodo": "1884 – 1934 (coastal posts)",
+   "prima": "Before: a single post at Villa Cisneros (Dakhla).",
+   "cambio": "Change: Spain also occupied La Güera, on Cape Blanc, in late 1920. Future: the interior was occupied in 1934.",
+   "spunta": 2,
+   "fonti": [
+    "WP-SPSAHARA",
+    "WS-SAHARA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "fr-1915",
+   "blocco": 6,
+   "nome": "Morocco (French protectorate)",
+   "anni": [
+    1915
+   ],
+   "wiki": "French conquest of Morocco",
+   "periodo": "1912 – 1956",
+   "prima": "Before: the sultanate, a French protectorate since the Treaty of Fez (30 March 1912).",
+   "cambio": "Change: French troops took Marrakesh in September 1912 and Taza in May 1914, which joined the western and eastern zones. Much of the Atlas and the south was not under control; front line approximate.",
+   "spunta": 2,
+   "fonti": [
+    "TIR-0",
+    "TIR-1",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "fr-1920",
+   "blocco": 6,
+   "nome": "Morocco (French protectorate)",
+   "anni": [
+    1920
+   ],
+   "wiki": "French conquest of Morocco",
+   "periodo": "1912 – 1956",
+   "prima": "Before: the sultanate, a French protectorate since 1912.",
+   "cambio": "Change: troops reached the middle Moulouya in 1917 and Ouezzane in October 1920. Two areas of the Middle Atlas and most of the south still held out.",
+   "spunta": 2,
+   "fonti": [
+    "TIR-0",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "fr-1925",
+   "blocco": 6,
+   "nome": "Morocco (French protectorate)",
+   "anni": [
+    1925
+   ],
+   "wiki": "Rif War",
+   "periodo": "1912 – 1956",
+   "prima": "Before: French troops crossed the Middle Atlas in 1923.",
+   "cambio": "Change: in spring 1925 the Rif forces overran many French posts along the Ouergha; the autumn counter-attack pushed them back. Future: Abd el-Krim surrendered in May 1926.",
+   "spunta": 2,
+   "fonti": [
+    "TIR-0",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "fr-1930",
+   "blocco": 6,
+   "nome": "Morocco (French protectorate)",
+   "anni": [
+    1930
+   ],
+   "wiki": "French conquest of Morocco",
+   "periodo": "1912 – 1956",
+   "prima": "Before: the last fighting in the north ended in 1927.",
+   "cambio": "Change: one front was left, about 1,500 km long, from the Tafilalt to the Atlantic south of Tiznit; line approximate. Future: the conquest ended in March 1934.",
+   "spunta": 2,
+   "fonti": [
+    "TIR-0",
+    "TIR-3",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "fr-1935",
+   "blocco": 6,
+   "nome": "Morocco (French protectorate)",
+   "anni": [
+    1935,
+    1940,
+    1945,
+    1950,
+    1955
+   ],
+   "wiki": "French protectorate in Morocco",
+   "periodo": "1912 – 1956",
+   "prima": "Before: the last areas outside French control fell between 1931 and March 1934.",
+   "cambio": "Change: French administration covered the whole French zone. Future: independence on 2 March 1956.",
+   "spunta": 2,
+   "fonti": [
+    "TIR-0",
+    "TIR-3",
+    "PAGINA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "no-1915",
+   "blocco": 6,
+   "nome": "Morocco (not under French control)",
+   "anni": [
+    1915
+   ],
+   "wiki": "French conquest of Morocco",
+   "periodo": "until 1934",
+   "prima": "Before: part of the sultanate, a French protectorate on paper since 1912.",
+   "cambio": "Change: Middle Atlas and High Atlas tribes, the Tafilalt, the Anti-Atlas, Ouezzane and Ifni were outside French control. Limits approximate.",
+   "spunta": 2,
+   "fonti": [
+    "TIR-0",
+    "TIR-1",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "no-1920",
+   "blocco": 6,
+   "nome": "Morocco (not under French control)",
+   "anni": [
+    1920
+   ],
+   "wiki": "French conquest of Morocco",
+   "periodo": "until 1934",
+   "prima": "Before: part of the sultanate, a French protectorate on paper since 1912.",
+   "cambio": "Change: two areas of the Middle Atlas, the eastern High Atlas, the Tafilalt and the Anti-Atlas still held out. France garrisoned a line from Erfoud to Ksar es Souk after the Tafilalt rising of 1918.",
+   "spunta": 2,
+   "fonti": [
+    "TIR-0",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "no-1925",
+   "blocco": 6,
+   "nome": "Morocco (not under French control)",
+   "anni": [
+    1925,
+    1930
+   ],
+   "wiki": "French conquest of Morocco",
+   "periodo": "until 1934",
+   "prima": "Before: the Middle Atlas was partly conquered in 1921–1923.",
+   "cambio": "Change: the eastern High Atlas, the Todra, the Tafilalt and the Anti-Atlas still held out. Future: Tinghir fell in November 1931, the Tafilalt in January 1932, the Anti-Atlas in early 1934.",
+   "spunta": 2,
+   "fonti": [
+    "TIR-0",
+    "TIR-3",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1915",
+   "blocco": 6,
+   "nome": "Spanish Morocco",
+   "anni": [
+    1915,
+    1920
+   ],
+   "wiki": "Spanish protectorate in Morocco",
+   "periodo": "1912 – 1956",
+   "prima": "Before: part of the sultanate; Spain occupied Larache and Alcazarquivir in 1911.",
+   "cambio": "Change: a Spanish protectorate under the treaty of 27 November 1912, with its capital at Tetuán. Large parts of the Rif and Jebala were not yet under control; no reliable line was found.",
+   "spunta": 2,
+   "fonti": [
+    "UM-PROT",
+    "FARO",
+    "ESP-1911"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1925",
+   "blocco": 6,
+   "nome": "Spanish Morocco",
+   "anni": [
+    1925
+   ],
+   "wiki": "Rif War",
+   "periodo": "1912 – 1956",
+   "prima": "Before: Spain lost most of the interior after the defeat at Annual in 1921 and gave up Xauen.",
+   "cambio": "Change: it kept the north-west, the Melilla area and, from September 1925, a beachhead at Alhucemas. Future: the Rif Republic fell in May 1926.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ALHUCEMAS",
+    "OHM",
+    "TIR-0"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1930",
+   "blocco": 6,
+   "nome": "Spanish Morocco",
+   "anni": [
+    1930,
+    1935,
+    1940,
+    1945,
+    1950,
+    1955
+   ],
+   "wiki": "Spanish protectorate in Morocco",
+   "periodo": "1912 – 1956",
+   "prima": "Before: the Rif Republic, defeated in May 1926.",
+   "cambio": "Change: Spain controlled its whole zone from 1927. Future: it became part of independent Morocco on 7 April 1956.",
+   "spunta": 2,
+   "fonti": [
+    "UM-PROT",
+    "OHM",
+    "PAGINA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "rif-1925",
+   "blocco": 6,
+   "nome": "Republic of the Rif",
+   "anni": [
+    1925
+   ],
+   "wiki": "Republic of the Rif",
+   "periodo": "1921 – 1926 (not recognized)",
+   "prima": "Before: part of the Spanish protectorate.",
+   "cambio": "Change: Abd el-Krim proclaimed it in September 1921, after defeating Spain at Annual. By late 1925 it was losing ground to French and Spanish offensives. Future: he surrendered on 27 May 1926.",
+   "spunta": 2,
+   "fonti": [
+    "OHM",
+    "TIR-0",
+    "WIKIMONDE"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "ta-1915",
+   "blocco": 6,
+   "nome": "Tangier (special status)",
+   "anni": [
+    1915,
+    1920
+   ],
+   "wiki": "Tangier International Zone",
+   "periodo": "1912 – 1925",
+   "prima": "Before: part of the Sultanate of Morocco.",
+   "cambio": "Change: left out of both the French and the Spanish zones in 1912. Future: the international zone took effect on 1 June 1925.",
+   "spunta": 2,
+   "fonti": [
+    "PAGINA",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "ta-1925",
+   "blocco": 6,
+   "nome": "Tangier International Zone",
+   "anni": [
+    1925,
+    1930,
+    1935
+   ],
+   "wiki": "Tangier International Zone",
+   "periodo": "1925 – 1956",
+   "prima": "Before: a special status, outside the French and Spanish zones.",
+   "cambio": "Change: the Paris Convention of 18 December 1923 took effect on 1 June 1925. Future: Spain occupied the zone on 14 June 1940.",
+   "spunta": 2,
+   "fonti": [
+    "PAGINA",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "ta-1940",
+   "blocco": 6,
+   "nome": "Tangier (Spanish-occupied)",
+   "anni": [
+    1940
+   ],
+   "wiki": "Tangier International Zone",
+   "periodo": "1940 – 1945",
+   "prima": "Before: an international zone from 1925.",
+   "cambio": "Change: Spanish troops occupied it on 14 June 1940. Future: international rule returned on 11 October 1945.",
+   "spunta": 2,
+   "fonti": [
+    "PAGINA",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "ta-1945",
+   "blocco": 6,
+   "nome": "Tangier International Zone",
+   "anni": [
+    1945,
+    1950,
+    1955
+   ],
+   "wiki": "Tangier International Zone",
+   "periodo": "1925 – 1956",
+   "prima": "Before: occupied by Spain from 14 June 1940.",
+   "cambio": "Change: international rule returned on 11 October 1945. Future: Morocco took it back on 29 October 1956.",
+   "spunta": 2,
+   "fonti": [
+    "PAGINA",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "cj-1920",
+   "blocco": 6,
+   "nome": "Cape Juby (Spain)",
+   "anni": [
+    1920,
+    1925,
+    1930
+   ],
+   "wiki": "Cape Juby",
+   "periodo": "1916 – 1958",
+   "prima": "Before: the Sahrawi tribes; a British trading post stood here from 1879.",
+   "cambio": "Change: Spain occupied Tarfaya in 1916, but only the post itself. Future: the rest of the strip was occupied by 1934.",
+   "spunta": 2,
+   "fonti": [
+    "WP-SPSAHARA",
+    "WP-SOUSEXP"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "cj-1935",
+   "blocco": 6,
+   "nome": "Cape Juby (Spain)",
+   "anni": [
+    1935,
+    1940,
+    1945,
+    1950,
+    1955
+   ],
+   "wiki": "Cape Juby",
+   "periodo": "1916 – 1958",
+   "prima": "Before: a single Spanish post at Tarfaya.",
+   "cambio": "Change: Spain controlled the whole strip, from the Draa to 27°40′ N, by the end of 1934. Future: ceded to Morocco by the treaty of 1 April 1958.",
+   "spunta": 2,
+   "fonti": [
+    "WP-SPSAHARA",
+    "WP-BORDER",
+    "PAGINA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "if-1935",
+   "blocco": 6,
+   "nome": "Spanish Ifni",
+   "anni": [
+    1935,
+    1940,
+    1945,
+    1950,
+    1955
+   ],
+   "wiki": "Ifni",
+   "periodo": "1934 – 1969",
+   "prima": "Before: ceded to Spain in 1860, but not occupied.",
+   "cambio": "Change: Spain occupied it in 1934; about 1,500 km². Future: after the attack of November 1957 Spain kept only the area around Sidi Ifni.",
+   "spunta": 2,
+   "fonti": [
+    "WP-IFNI",
+    "WP-IFNIWAR"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "if-1960",
+   "blocco": 6,
+   "nome": "Spanish Ifni",
+   "anni": [
+    1960,
+    1965
+   ],
+   "wiki": "Ifni War",
+   "periodo": "1934 – 1969",
+   "prima": "Before: a territory of about 1,500 km².",
+   "cambio": "Change: Spain withdrew to a line around Sidi Ifni during the war of 1957–58 (extent approximate). Future: returned to Morocco on 30 June 1969.",
+   "spunta": 2,
+   "fonti": [
+    "WP-IFNIWAR",
+    "GEC-IFNI",
+    "LOPEZ-POZAS"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sa-1935",
+   "blocco": 6,
+   "nome": "Spanish Sahara (Spanish-administered)",
+   "anni": [
+    1935,
+    1940,
+    1945,
+    1950,
+    1955
+   ],
+   "wiki": "Spanish Sahara",
+   "periodo": "1884 – 1976",
+   "prima": "Before: a few Spanish posts on the coast.",
+   "cambio": "Change: Spanish troops occupied Smara in May 1934 and the rest of the interior by the end of that year. Future: El Aaiún, founded in 1940, became the capital.",
+   "spunta": 2,
+   "fonti": [
+    "WP-SPSAHARA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sa-1960",
+   "blocco": 6,
+   "nome": "Spanish Sahara (Spanish-administered)",
+   "anni": [
+    1960,
+    1965,
+    1970
+   ],
+   "wiki": "Spanish Sahara",
+   "periodo": "1884 – 1976",
+   "prima": "Before: attacked by Moroccan irregulars in 1957–58; a Spanish and French offensive drove them out.",
+   "cambio": "Change: a Spanish province from January 1958. Future: Spain agreed to leave in the Madrid Accords of 14 November 1975.",
+   "spunta": 2,
+   "fonti": [
+    "WP-SPSAHARA",
+    "WP-IFNIWAR",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "sa-1975",
+   "blocco": 6,
+   "nome": "Spanish Sahara (Spanish-administered)",
+   "anni": [
+    1975
+   ],
+   "wiki": "Annexation of Western Sahara",
+   "periodo": "until January 1976",
+   "prima": "Before: a Spanish province.",
+   "cambio": "Change: under the Madrid Accords of 14 November 1975 Spain was leaving; on 31 December it still held Villa Cisneros (Dakhla). Future: its last troops left on 12 January 1976.",
+   "spunta": 2,
+   "fonti": [
+    "PFP",
+    "UCA-SAHARA",
+    "WP-AMGALA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "mar-1960",
+   "blocco": 6,
+   "nome": "Morocco",
+   "anni": [
+    1960,
+    1965
+   ],
+   "wiki": "Morocco",
+   "periodo": "1956 – present",
+   "prima": "Before: French and Spanish protectorates until 1956.",
+   "cambio": "Change: independent on 2 March 1956; it recovered the Spanish north in April 1956, Tangier in October 1956, and Tarfaya and most of Ifni in 1958. Future: Sidi Ifni in 1969.",
+   "spunta": 2,
+   "fonti": [
+    "PAGINA",
+    "WP-IFNIWAR"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "mar-1970",
+   "blocco": 6,
+   "nome": "Morocco",
+   "anni": [
+    1970,
+    1975,
+    1980,
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "wiki": "Morocco",
+   "periodo": "1956 – present",
+   "prima": "Before: French and Spanish protectorates until 1956.",
+   "cambio": "Change: Spain handed back Sidi Ifni on 30 June 1969. Ceuta and Melilla remain Spanish. Western Sahara is shown separately.",
+   "spunta": 2,
+   "fonti": [
+    "PAGINA",
+    "WP-IFNI"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "wm-1975",
+   "blocco": 6,
+   "nome": "Western Sahara (Morocco)",
+   "anni": [
+    1975
+   ],
+   "wiki": "Western Sahara War",
+   "periodo": "1975 – present (disputed)",
+   "prima": "Before: Spanish Sahara.",
+   "cambio": "Change: Moroccan troops entered Smara on 27 November 1975 and El Aaiún on 11 December; extent approximate. The Polisario Front fought them.",
+   "spunta": 2,
+   "fonti": [
+    "WP-SMARA",
+    "WP-SAHARAWAR",
+    "LAROUSSE-76"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "wm-1980",
+   "blocco": 6,
+   "nome": "Western Sahara (Morocco)",
+   "anni": [
+    1980
+   ],
+   "wiki": "Moroccan Western Sahara Wall",
+   "periodo": "1975 – present (disputed)",
+   "prima": "Before: Mauritania left its southern part in August 1979 and Morocco claimed it too.",
+   "cambio": "Change: Morocco firmly held the El Aaiún–Smara–Boujdour area, where the first wall was begun in August 1980, and Dakhla. Extent approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MURO",
+    "WP-POLISARIO",
+    "YABILADI"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "wm-1985",
+   "blocco": 6,
+   "nome": "Western Sahara (Morocco)",
+   "anni": [
+    1985
+   ],
+   "wiki": "Moroccan Western Sahara Wall",
+   "periodo": "1975 – present (disputed)",
+   "prima": "Before: behind the first wall, the area around El Aaiún and Smara.",
+   "cambio": "Change: four more walls (1983–1985) took in Haouza, Mahbes, Guelta Zemmur, Bir Anzarane and Dakhla. Future: the last wall, finished on 16 April 1987, reached the far south.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MURO"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "wm-1990",
+   "blocco": 6,
+   "nome": "Western Sahara (Morocco)",
+   "anni": [
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015
+   ],
+   "wiki": "Moroccan Western Sahara Wall",
+   "periodo": "1975 – present (disputed)",
+   "prima": "Before: the sixth wall was finished on 16 April 1987.",
+   "cambio": "Change: Morocco controls the area west of the wall, about two thirds of the territory in this map; many sources say 80%. A ceasefire with the Polisario Front was agreed in 1991.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MURO",
+    "NE-DISP",
+    "WP-BORDER"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "wm-2020",
+   "blocco": 6,
+   "nome": "Western Sahara (Morocco)",
+   "anni": [
+    2020,
+    2025
+   ],
+   "wiki": "Western Saharan clashes (2020–present)",
+   "periodo": "1975 – present (disputed)",
+   "prima": "Before: the wall of 1987 and a ceasefire from 1991.",
+   "cambio": "Change: on 13 November 2020 Moroccan troops entered the buffer strip at Guerguerat and extended the wall to the Mauritanian border. The Polisario Front then ended its observance of the ceasefire.",
+   "spunta": 2,
+   "fonti": [
+    "WP-GUERG",
+    "YAHOO-MURO"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "wu-1975",
+   "blocco": 6,
+   "nome": "Western Sahara (Mauritania)",
+   "anni": [
+    1975
+   ],
+   "wiki": "Battles of La Güera and Tichla",
+   "periodo": "1975 – 1979 (disputed)",
+   "prima": "Before: Spanish Sahara.",
+   "cambio": "Change: Mauritanian troops took La Güera and Tichla in December 1975; extent approximate. Future: Mauritania made peace with the Polisario Front in August 1979 and withdrew.",
+   "spunta": 2,
+   "fonti": [
+    "WP-GUERA",
+    "WP-POLISARIO"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "wu-1980",
+   "blocco": 6,
+   "nome": "Western Sahara (Mauritania)",
+   "anni": [
+    1980,
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "wiki": "La Güera",
+   "periodo": "since 1975 (disputed)",
+   "prima": "Before: the southern part of the territory, held until 1979.",
+   "cambio": "Change: after withdrawing in 1979 Mauritania kept a small outpost at La Güera, next to its port of Nouadhibou.",
+   "spunta": 2,
+   "fonti": [
+    "WP-GREENMARCH",
+    "WP-GUERA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "wp-1975",
+   "blocco": 6,
+   "nome": "Western Sahara (Polisario Front)",
+   "anni": [
+    1975
+   ],
+   "wiki": "Western Sahara War",
+   "periodo": "1975 – present (disputed)",
+   "prima": "Before: Spanish Sahara.",
+   "cambio": "Change: Spain was leaving, and Moroccan and Mauritanian troops had not reached this area; the Polisario Front, which sought independence, was active here. Extent approximate. Future: it proclaimed the Sahrawi Arab Democratic Republic on 27 February 1976.",
+   "spunta": 2,
+   "fonti": [
+    "WP-SAHARAWAR",
+    "WP-SPSAHARA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "wp-1980",
+   "blocco": 6,
+   "nome": "Western Sahara (Polisario Front)",
+   "anni": [
+    1980
+   ],
+   "wiki": "Western Sahara War",
+   "periodo": "1975 – present (disputed)",
+   "prima": "Before: partly held by Mauritania until August 1979.",
+   "cambio": "Change: Moroccan garrisons were isolated outside the north-west and Dakhla, and the Polisario Front moved freely in most of the territory. Extent approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MURO",
+    "CIA-1987"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "wp-1985",
+   "blocco": 6,
+   "nome": "Western Sahara (Polisario Front)",
+   "anni": [
+    1985
+   ],
+   "wiki": "Moroccan Western Sahara Wall",
+   "periodo": "1975 – present (disputed)",
+   "prima": "Before: most of the territory outside the first wall.",
+   "cambio": "Change: five Moroccan walls, the last finished in September 1985, pushed the Polisario Front to the south and east. Line in the south approximate.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MURO"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "wp-1990",
+   "blocco": 6,
+   "nome": "Western Sahara (Polisario Front)",
+   "anni": [
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015
+   ],
+   "wiki": "Moroccan Western Sahara Wall",
+   "periodo": "1975 – present (disputed)",
+   "prima": "Before: cut off by the sixth Moroccan wall in 1987.",
+   "cambio": "Change: the Polisario Front, which runs the Sahrawi Arab Democratic Republic, controls the area east of the wall. It is almost empty. A ceasefire was agreed in 1991.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MURO",
+    "NE-DISP"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "wp-2020",
+   "blocco": 6,
+   "nome": "Western Sahara (Polisario Front)",
+   "anni": [
+    2020,
+    2025
+   ],
+   "wiki": "Western Saharan clashes (2020–present)",
+   "periodo": "1975 – present (disputed)",
+   "prima": "Before: a ceasefire from 1991.",
+   "cambio": "Change: fighting resumed in November 2020. The Polisario Front still holds the area east of the wall, but Moroccan drones strike there and many people have left.",
+   "spunta": 2,
+   "fonti": [
+    "WP-GUERG",
+    "TNH-2023"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  }
+ ]
+}

@@ -1,4 +1,4 @@
 Mappa storica 1800-2025 (passo 5 anni) - versione statica per GitHub Pages.
-Aggiornamento del 31/12/2026: Italia, Francia, Svizzera, Monaco, Belgio, Paesi Bassi, Lussemburgo, Spagna, Portogallo, Andorra e Gibilterra 1800-2025. Spunta verde = territorio e testo rivisti con il nuovo metodo.
+Aggiornamento del 31/12/2026: Italia, Francia, Svizzera, Monaco, Belgio, Paesi Bassi, Lussemburgo, Spagna, Portogallo, Andorra, Gibilterra, Marocco e Sahara Occidentale 1800-2025. Spunta verde = territorio e testo rivisti con il nuovo metodo.
 index.html contiene la mappa e i dati. documenti/METODO.md: come lavoriamo. documenti/FONTI_CONFINI.md: fonti e passaggi di stato.
 Fonti cartografiche per l'Italia: ISTAT (confini storici), OpenHistoricalMap e altre elencate in FONTI_CONFINI.md.

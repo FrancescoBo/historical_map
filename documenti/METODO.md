@@ -54,6 +54,8 @@ In inglese, come il sito. Tre righe: periodo · `Before:` · `Change:` (con `Fut
 | `strumenti/benelux.py`, `frammenti_benelux.py`, `buchi_benelux.py` | costruzione e controlli del blocco Benelux |
 | `dati/*_iberia.*` | strati, maschera, area, punti e schede di Spagna, Portogallo, Andorra e Gibilterra |
 | `strumenti/iberia.py`, `frammenti_iberia.py`, `buchi_iberia.py` | costruzione e controlli del blocco Iberia |
+| `dati/*_marocco.*` | strati, maschera, area, punti e schede di Marocco e Sahara Occidentale |
+| `strumenti/marocco.py`, `frammenti_marocco.py`, `buchi_marocco.py` | costruzione e controlli del blocco Marocco |
 | `strumenti/mappa.py` | legge e riscrive i dati dentro `index.html` |
 | `strumenti/schede.py` | inserisce schede e spunte |
 
@@ -77,6 +79,8 @@ Dal 31/12/2026 conviene aggiungere `fermo` in fondo ad `aggiorna`: `python3 stru
 
 Nei territori occupati `KEYS` contiene chi controlla e non lo Stato occupato: altrimenti la pagina può colorarli con il colore sbagliato.
 
+Se due aree chiuse si toccano, le linee interne nuove devono finire su un vertice già esistente del confine: altrimenti l'arrotondamento sposta il vicino di una maglia, e `confronta` non lo vede perché è dentro la maschera. Vedi `aggancia` e `pulisci` in `marocco.py`.
+
 I nomi nuovi devono avere anche `GROUP` e `KEYS` nei dati (e `SUBJECTO`, `CONTESTED` se occupati o dipendenti), altrimenti la pagina non li colora con il loro Stato: vedi la fine di `frammenti_benelux.py`.
 
 ## 8. Un blocco è chiuso quando
@@ -92,7 +96,7 @@ Un criterio che fallisce ha **un solo** tentativo di correzione. Poi si scrive i
 ## 9. Pubblicazione
 Il caricamento su GitHub lo fa Francesco. Nessun modello fa push.
 
-## 9. Passaggi leggeri fra le chat (dal 31/12/2026)
+## 10. Passaggi leggeri fra le chat (dal 31/12/2026)
 Il punto di partenza è **sempre GitHub**, non uno zip: `git clone --depth 1 https://github.com/FrancescoBo/historical_map.git`.
 - **Chi prepara (Opus)** consegna solo il pacchetto della zona: i file nuovi o cambiati in `dati/`, `strumenti/`, `documenti/` e il prompt. Mai `index.html` non modificato, mai i file delle altre zone.
 - **Chi applica (Sonnet)** clona GitHub, ci copia sopra il pacchetto, costruisce, controlla. Consegna solo i file da caricare: `index.html` finale e i file della zona.
