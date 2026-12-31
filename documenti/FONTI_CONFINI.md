@@ -92,7 +92,7 @@ Area di lavoro Italia: Italia di oggi più Savoia, Nizza, Briga, Tenda, Moncenis
 | COMUNI-IT | Comuni italiani di oggi (openpolis) | Benevento, Pontecorvo | sì | https://github.com/openpolis/geojson-italy |
 | LUNI-IT | it.wikipedia «Trattato di Firenze» e «Provincia di Lunigiana»; Atlante storico della Toscana | comuni passati a Parma e a Modena | estratto | https://ast.sns.it/view/md/5 |
 | SM-1862 | Convenzione Italia–San Marino, 22/3/1862 | scheda San Marino | estratto | https://en.wikipedia.org/wiki/Italy%E2%80%93San_Marino_relations |
-| NE | Natural Earth (costa, fiumi, laghi) | solo disegno della pagina | sì | https://github.com/nvkelso/natural-earth-vector |
+| NE | Natural Earth: costa e isole 1:10m nei dati; fiumi e laghi scaricati dalla pagina | costa, isole, disegno | sì | https://github.com/nvkelso/natural-earth-vector |
 
 ### Fonti di Francia, Svizzera e Monaco
 | ID | fonte | serve per | letta | link |
@@ -479,7 +479,7 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 - Il confine Italia–Francia della mappa è spostato di 1–5 km verso ovest rispetto a ISTAT e ai comuni, anche negli anni recenti. Corrette solo le zone cedute nel 1947.
 - 1945 e 1950: Gorizia città risulta jugoslava (la linea è circa 1 km a ovest). Era così già nella pagina di partenza. La scheda zonaA-1945 resta senza spunta.
 - 1920–1925: piccole chiazze del Regno dei Serbi, Croati e Sloveni dentro il Carso e l'Istria italiani, un'enclave triangolare vicino a 14,16 E 45,45 N, e un tratto di confine rettilineo a 14,43 E. Erano già nella pagina di partenza.
-- Fiume si vede poco: la costa semplificata (Natural Earth 1:50m) copre quasi tutto lo Stato libero.
+- Fiume coperta dalla costa 1:50m: **risolto il 31/12/2026** con la costa unica.
 - 1950, Zona B di Trieste: contorno grossolano, con un bordo rettilineo a sud. Spunta verde tolta nel controllo del 30/12/2026.
 - 1945, Zona A: disegnata solo fino a circa 46,0 N. Da confrontare con il tracciato della Linea Morgan lungo l'alto Isonzo.
 - Controllo del 30/12/2026 con ISTAT 1951: lungo il confine francese 376 km² in più e 105 in meno, lungo quello orientale 20 in più e 223 in meno. Differenza media intorno a 1 km.
@@ -518,7 +518,7 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 - Le linee OHM del confine Spagna–Portogallo non dichiarano la fonte: controllate solo con le località.
 - Andorra: 449 km² contro 468, per il lato francese. Su History of Andorra la restaurazione napoleonica è del 1809, altrove del 1806: la scheda non dà l'anno.
 - Ceuta 31,5 e Melilla 19,6 km² contro 19 e 12,3: la costa della mappa è semplificata. Fino al 1845 il Marocco è grigio. Isole Chafarinas spagnole solo dal 1850 (occupate nel 1848).
-- La pagina allarga i colori fino alla costa Natural Earth: a forte ingrandimento, vicino a Bilbao, Irún (1875) e Ceuta, può comparire una striscia del colore vicino. I dati sono giusti.
+- Strisce del colore vicino lungo la costa (Bilbao, Irún, Ceuta, Liguria): **risolto il 31/12/2026** con la costa unica (METODO, «Costa»).
 - 1940–1975: il nome resta «Spain», com'era nella mappa, e non «Spanish State».
 - Marocco 1800–1880: Tazerwalt e Oued Noun quasi indipendenti, ma nessuna fonte letta dà i limiti: solo nel testo. Possibile fonte: P. Pascon, La maison d'Iligh.
 - 1905: governo rivale di Bou Hmara tra Melilla e Oujda non disegnato, manca la linea. Possibile fonte: R. Dunn, Middle Eastern Studies 1981.
@@ -537,3 +537,6 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 - Quota a est del muro: 33% nella mappa (Natural Earth), circa 20% per molte fonti. Da confrontare con una carta MINURSO.
 - La Güera 1980–2025: avamposto mauritano, 31 km² simbolici; nessuna fonte letta conferma la situazione anno per anno.
 - Controllo nel browser: fatto con costa, fiumi e laghi di Natural Earth, senza il rilievo Esri (non raggiungibile).
+- **Costa unica (31/12/2026).** Aggiunte 48 isole (`dati/isole.geojson`); il Caspio, che nei dati era terra senza padrone, è diventato mare; macchioline vuote sotto 5 km² date al vicino in tutto il mondo (circa 2.000 km² per anno in totale); macchie grigie e schegge costiere tolte nelle zone chiuse. Nessuna linea esistente è cambiata.
+- Isole aggiunte: lo Stato viene dal punto di riferimento, non da una fonte per ogni isola. Da verificare: Giannutri 1800 (Stato dei Presidi), Ponza e Capri 1810, Plavnik e Cazza 1920–1940.
+- **Errore da correggere (blocco Italia, 1920–1940):** tre enclavi jugoslave dentro la Venezia Giulia italiana, a 14,02 E 45,69 N (151 km²), 14,17 E 45,45 N (38 km²) e 14,20 E 45,28 N (1,5 km²). Il confine di Rapallo passava più a est: vanno date all'Italia. Non c'entra la costa; c'erano già prima.

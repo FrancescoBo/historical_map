@@ -57,6 +57,7 @@ In inglese, come il sito. Tre righe: periodo · `Before:` · `Change:` (con `Fut
 | `dati/*_marocco.*` | strati, maschera, area, punti e schede di Marocco e Sahara Occidentale |
 | `strumenti/marocco.py`, `frammenti_marocco.py`, `buchi_marocco.py` | costruzione e controlli del blocco Marocco |
 | `strumenti/mappa.py` | legge e riscrive i dati dentro `index.html` |
+| `strumenti/coste.py`, `dati/isole.geojson` | costa unica, isole aggiunte, macchioline (vedi «Costa») |
 | `strumenti/schede.py` | inserisce schede e spunte |
 
 Serve Python con `shapely`, `numpy` (e `pyshp`, `pyproj` solo per gli shapefile).
@@ -105,3 +106,22 @@ Il punto di partenza è **sempre GitHub**, non uno zip: `git clone --depth 1 htt
 - Prima di iniziare, controllare che GitHub contenga l'ultimo blocco chiuso (sezione 1 di `FONTI_CONFINI.md`). Se non c'è, fermarsi e dirlo.
 - Il nome di ciò che si consegna dice chi l'ha fatto: `<zona>_preparato.zip` (Opus) e `<zona>_pubblica.zip` (Sonnet).
 - Se la zona è semplice, chi prepara può anche applicare e chiudere, senza secondo passaggio.
+
+## Costa: una sola linea (dal 31/12/2026)
+**Regola.** La linea di costa è una sola in tutto il mondo e in tutti gli anni: gli archi dei dati che hanno il mare da un lato (`L` o `R` = -1). La pagina disegna quella (`buildLand`), non una costa esterna. Il colore di uno Stato finisce dove finisce la terra nei dati.
+
+**Perché.** Fino al 31/12/2026 la pagina usava la costa di Natural Earth 1:50m, diversa da quella dei dati (ricavata dalla 1:10m), e allargava ogni colore di 20 km per coprire lo scarto. Vicino al mare la stessa fascia finiva sotto più Stati (es. Liguria 1815). Quell'allargamento è stato tolto: **non va rimesso**, e non va caricata una seconda costa.
+
+**Per ogni zona nuova**
+1. Le linee degli strati (OHM, ISTAT, disegni a mano) devono **uscire in mare** di qualche km oltre la costa, non fermarsi vicino alla riva: `aggiorna` colora solo la terra («il mare resta mare»), quindi il taglio lo fa la costa dei dati. Mai copiare la costa della fonte.
+2. Cercare le isole assenti: `python3 strumenti/coste.py mancanti index.html dati/maschera_<area>.geojson`. Aggiungere quelle utili a `dati/isole.geojson` con nome e punto di riferimento (`rif_lon`, `rif_lat`): l'isola prende, anno per anno, lo Stato di quel punto. Il riferimento **non è sempre la terra più vicina**: Ponza segue Ischia (Napoli), non il Lazio; Capraia era genovese, non toscana. Se nessun punto va bene per tutti gli anni, si corregge poi con `aggiorna`.
+3. Dopo `aggiorna` e lo script `frammenti_<area>.py`:
+```
+python3 strumenti/coste.py isole    p2.html p3.html dati/isole.geojson
+python3 strumenti/coste.py macchie  p3.html p4.html dati/maschera_*.geojson
+python3 strumenti/coste.py verifica p4.html dati/maschera_*.geojson     # isole mancanti 0, macchie 0
+```
+4. Mettere fra i punti di controllo almeno un punto a meno di 2 km dal mare per ogni Stato costiero e uno per ogni isola o arcipelago importante.
+5. Guardare la costa nel browser a zoom 8–9 con «Color all states», in un anno con molti Stati piccoli.
+
+Un blocco è chiuso solo se anche `coste.py verifica` dà 0 e 0. Le isole fuori dalle zone chiuse che mancano nei dati (circa 1.800 sopra 1 km², quasi tutte in arcipelaghi lontani) si aggiungono quando si lavora la loro zona.
