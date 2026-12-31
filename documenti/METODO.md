@@ -57,6 +57,7 @@ In inglese, come il sito. Tre righe: periodo · `Before:` · `Change:` (con `Fut
 | `dati/*_marocco.*` | strati, maschera, area, punti e schede di Marocco e Sahara Occidentale |
 | `strumenti/marocco.py`, `frammenti_marocco.py`, `buchi_marocco.py` | costruzione e controlli del blocco Marocco |
 | `strumenti/mappa.py` | legge e riscrive i dati dentro `index.html` |
+| `strumenti/ritocchi_italia.py`, `ritocchi_tabella.py`, `dati/punti_ritocchi.csv` | correzioni a zone chiuse e loro punti di controllo |
 | `strumenti/coste.py`, `dati/isole.geojson` | costa unica, isole aggiunte, macchioline (vedi «Costa») |
 | `strumenti/schede.py` | inserisce schede e spunte |
 
@@ -125,3 +126,6 @@ python3 strumenti/coste.py verifica p4.html dati/maschera_*.geojson     # isole 
 5. Guardare la costa nel browser a zoom 8–9 con «Color all states», in un anno con molti Stati piccoli.
 
 Un blocco è chiuso solo se anche `coste.py verifica` dà 0 e 0. Le isole fuori dalle zone chiuse che mancano nei dati (circa 1.800 sopra 1 km², quasi tutte in arcipelaghi lontani) si aggiungono quando si lavora la loro zona.
+
+## Zone chiuse: gli errori si correggono
+«Chiuso» vuol dire controllato, non intoccabile. Se emerge un errore certo, si corregge con uno script piccolo e una maschera propria, si aggiungono punti in `dati/punti_ritocchi.csv` e si scrive in FONTI_CONFINI (sezioni 3 e 4). `punti_ritocchi.csv` va passato a ogni blocco come gli altri. Controllo utile: cercare le **enclavi**, cioè pezzi di uno Stato circondati da un solo altro Stato, e verificare che siano vere.

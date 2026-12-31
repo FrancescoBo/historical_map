@@ -187,6 +187,21 @@ Costruite con `strumenti/francia.py` da `dati/strati_francia.geojson`. Contorni 
 | WP-ADOLPHE | en.wikipedia, Adolphe, Grand Duke of Luxembourg | granduca dal 23/11/1890 | sì | https://en.wikipedia.org/wiki/Adolphe,_Grand_Duke_of_Luxembourg |
 | USHMM-LUX | Holocaust Encyclopedia, Luxembourg | annessione formale nell'agosto 1942 | estratto | https://encyclopedia.ushmm.org/content/en/article/luxembourg |
 
+### Fonti delle correzioni al blocco Italia (31/12/2026)
+| ID | fonte | serve per | letta | link |
+|---|---|---|---|---|
+| OHM (relazioni) | 2805374, 2805375 (Venezia Giulia); 2885838, 2747831 (Jugoslavia); 2696321 (Fiume) | confine di Rapallo, Fiume, Zara | sì | https://overpass-api.openhistoricalmap.org/api/interpreter |
+| T-1920-SDN | Rapallo, testo della Società delle Nazioni, n. 477 | Cherso e Lussino con gli isolotti dei distretti giudiziari; Lagosta e Pelagosa | estratto | https://www.fomoso.org/wp-content/uploads/2018/07/Rapallo-Grenzvertrag-1920.pdf |
+| WP-ZARA | en.wikipedia, Province of Zara | Lagosta, Cazza e Pelagosa italiane | estratto | https://en.wikipedia.org/wiki/Province_of_Zara |
+| WPIT-PLAUNO | it.wikipedia, Plauno | Plavnik jugoslava | estratto | https://it.wikipedia.org/wiki/Plauno |
+| ILARI | V. Ilari e P. Crociani, La Marina napoletana di Murat | Ponza e Ventotene a Murat dal 4/1/1810, inglesi dal 26/2/1813 | estratto | https://www.centotredicesimo.org/wp-content/uploads/2015/11/Ilari-Crociani-Marina-napoletana-di-Murat-libre.pdf |
+| WP-CAPRI | en.wikipedia, Invasion of Capri | Capri a Murat da ottobre 1808 | estratto | https://en.wikipedia.org/wiki/Invasion_of_Capri |
+| WP-TREMITI | en.wikipedia, Tremiti Islands | Tremiti murattiane nel 1809 | estratto | https://en.wikipedia.org/wiki/Tremiti_Islands |
+| WP-PRESIDI | en.wikipedia, State of the Presidi | Orbetello, Argentario, Talamone, Giannutri; circa 287 km²; ceduti il 28/3/1801 | sì | https://en.wikipedia.org/wiki/State_of_the_Presidi |
+
+- **APPROX** Stato dei Presidi nel 1800 (275 km² a terra): poligono a mano, circa i comuni di Orbetello e Monte Argentario.
+- Trient e Champex (31 km²) nel 1805–1810 dati al Vallese; frammento di 7,5 km² a ovest di Pavia nel 1850–1855 dato alla Sardegna (`strumenti/ritocchi_tabella.py`).
+
 ### Geometrie di Belgio, Paesi Bassi e Lussemburgo
 Costruite con `strumenti/benelux.py` da `dati/strati_benelux.geojson`. Costa e confine con la Francia: quelli già nella mappa. Tutti gli altri confini terrestri: OHM.
 - Controllo delle superfici: Eupen-Malmedy 1.037 km² (circa 1.036 ufficiali, compresa Moresnet); Elten 19,4 e Selfkant 41,6 (WP-ANNESSI: 19,54 e 41,34).
@@ -464,6 +479,10 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 - 1915–1955: confine tra le due zone con archi inventati (Ouezzane spagnola). Capo Juby e Ifni erano rettangoli.
 - 1960–1965: tutta Ifni segnata spagnola. 1980–1985: muro del 1987 già presente.
 - «Spanish Morocco» era due volte nei dati, una senza la Spagna: ora ha un solo gruppo.
+| 1800 | Stato dei Presidi e Giannutri toscani | Regno di Napoli | WP-PRESIDI |
+| 1805–1810 | Trient e Champex svizzeri | Vallese, poi Francia | OHM |
+| 1850–1855 | enclave austriaca a ovest di Pavia | Regno di Sardegna | — |
+| 1920–1940 | confine Italia–Jugoslavia, Zara | linea di Rapallo | OHM, T-1920 |
 
 ## 5. Aperto
 - 1915: parti di Ampezzo e del Friuli austriaco occupate dall'Italia dal maggio 1915. Ora sono segnate austriache.
@@ -538,5 +557,5 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 - La Güera 1980–2025: avamposto mauritano, 31 km² simbolici; nessuna fonte letta conferma la situazione anno per anno.
 - Controllo nel browser: fatto con costa, fiumi e laghi di Natural Earth, senza il rilievo Esri (non raggiungibile).
 - **Costa unica (31/12/2026).** Aggiunte 48 isole (`dati/isole.geojson`); il Caspio, che nei dati era terra senza padrone, è diventato mare; macchioline vuote sotto 5 km² date al vicino in tutto il mondo (circa 2.000 km² per anno in totale); macchie grigie e schegge costiere tolte nelle zone chiuse. Nessuna linea esistente è cambiata.
-- Isole aggiunte: lo Stato viene dal punto di riferimento, non da una fonte per ogni isola. Da verificare: Giannutri 1800 (Stato dei Presidi), Ponza e Capri 1810, Plavnik e Cazza 1920–1940.
-- **Errore da correggere (blocco Italia, 1920–1940):** tre enclavi jugoslave dentro la Venezia Giulia italiana, a 14,02 E 45,69 N (151 km²), 14,17 E 45,45 N (38 km²) e 14,20 E 45,28 N (1,5 km²). Il confine di Rapallo passava più a est: vanno date all'Italia. Non c'entra la costa; c'erano già prima.
+- Isole aggiunte: verificate Ponza, Capri, Tremiti, Giannutri, Plavnik, Cazza, Sansego (fonti sotto). Le altre seguono il punto di riferimento.
+- **Confine di Rapallo 1920–1940: risolto il 31/12/2026.** La linea era sbagliata in più punti, non solo nelle tre enclavi: Circhina, Monte Nevoso e la zona a est di Idria risultavano jugoslave, Castua italiana, Zara grande il doppio. Ora è quella di OHM (`strumenti/ritocchi_italia.py`).

@@ -1,0 +1,494 @@
+anno,lon,lat,atteso,etichetta
+1800,9.906,43.439,Grand Duchy of Tuscany,Gorgona
+1800,10.9,42.36,Grand Duchy of Tuscany,Giglio
+1800,11.098,42.249,Kingdom of Naples,Giannutri
+1800,12.955,40.911,Kingdom of Naples,Ponza
+1800,13.9,40.73,Kingdom of Naples,Ischia
+1800,14.014,40.754,Kingdom of Naples,Procida
+1800,14.228,40.55,Kingdom of Naples,Capri
+1800,15.486,42.11,Kingdom of Naples,Tremiti
+1805,7.01,45.98,Republic of Valais,Champex
+1805,9.906,43.439,Kingdom of Etruria,Gorgona
+1805,10.9,42.36,Kingdom of Etruria,Giglio
+1805,11.098,42.249,Kingdom of Etruria,Giannutri
+1805,12.955,40.911,Kingdom of Naples,Ponza
+1805,13.9,40.73,Kingdom of Naples,Ischia
+1805,14.014,40.754,Kingdom of Naples,Procida
+1805,14.228,40.55,Kingdom of Naples,Capri
+1805,15.486,42.11,Kingdom of Naples,Tremiti
+1810,7.01,45.98,French Empire,Champex
+1810,9.906,43.439,French Empire,Gorgona
+1810,10.9,42.36,French Empire,Giglio
+1810,11.098,42.249,French Empire,Giannutri
+1810,12.955,40.911,Kingdom of Naples (Napoleonic),Ponza
+1810,13.9,40.73,Kingdom of Naples (Napoleonic),Ischia
+1810,14.014,40.754,Kingdom of Naples (Napoleonic),Procida
+1810,14.228,40.55,Kingdom of Naples (Napoleonic),Capri
+1810,15.486,42.11,Kingdom of Naples (Napoleonic),Tremiti
+1815,8.89,45.17,Kingdom of Sardinia,Ovest di Pavia
+1815,9.906,43.439,Grand Duchy of Tuscany,Gorgona
+1815,10.9,42.36,Grand Duchy of Tuscany,Giglio
+1815,11.098,42.249,Grand Duchy of Tuscany,Giannutri
+1815,12.955,40.911,Kingdom of Naples,Ponza
+1815,13.9,40.73,Kingdom of Naples,Ischia
+1815,14.014,40.754,Kingdom of Naples,Procida
+1815,14.228,40.55,Kingdom of Naples,Capri
+1815,15.486,42.11,Kingdom of Naples,Tremiti
+1820,9.906,43.439,Grand Duchy of Tuscany,Gorgona
+1820,10.9,42.36,Grand Duchy of Tuscany,Giglio
+1820,11.098,42.249,Grand Duchy of Tuscany,Giannutri
+1820,12.955,40.911,Kingdom of the Two Sicilies,Ponza
+1820,13.9,40.73,Kingdom of the Two Sicilies,Ischia
+1820,14.014,40.754,Kingdom of the Two Sicilies,Procida
+1820,14.228,40.55,Kingdom of the Two Sicilies,Capri
+1820,15.486,42.11,Kingdom of the Two Sicilies,Tremiti
+1825,9.906,43.439,Grand Duchy of Tuscany,Gorgona
+1825,10.9,42.36,Grand Duchy of Tuscany,Giglio
+1825,11.098,42.249,Grand Duchy of Tuscany,Giannutri
+1825,12.955,40.911,Kingdom of the Two Sicilies,Ponza
+1825,13.9,40.73,Kingdom of the Two Sicilies,Ischia
+1825,14.014,40.754,Kingdom of the Two Sicilies,Procida
+1825,14.228,40.55,Kingdom of the Two Sicilies,Capri
+1825,15.486,42.11,Kingdom of the Two Sicilies,Tremiti
+1830,9.906,43.439,Grand Duchy of Tuscany,Gorgona
+1830,10.9,42.36,Grand Duchy of Tuscany,Giglio
+1830,11.098,42.249,Grand Duchy of Tuscany,Giannutri
+1830,12.955,40.911,Kingdom of the Two Sicilies,Ponza
+1830,13.9,40.73,Kingdom of the Two Sicilies,Ischia
+1830,14.014,40.754,Kingdom of the Two Sicilies,Procida
+1830,14.228,40.55,Kingdom of the Two Sicilies,Capri
+1830,15.486,42.11,Kingdom of the Two Sicilies,Tremiti
+1835,9.906,43.439,Grand Duchy of Tuscany,Gorgona
+1835,10.9,42.36,Grand Duchy of Tuscany,Giglio
+1835,11.098,42.249,Grand Duchy of Tuscany,Giannutri
+1835,12.955,40.911,Kingdom of the Two Sicilies,Ponza
+1835,13.9,40.73,Kingdom of the Two Sicilies,Ischia
+1835,14.014,40.754,Kingdom of the Two Sicilies,Procida
+1835,14.228,40.55,Kingdom of the Two Sicilies,Capri
+1835,15.486,42.11,Kingdom of the Two Sicilies,Tremiti
+1840,9.906,43.439,Grand Duchy of Tuscany,Gorgona
+1840,10.9,42.36,Grand Duchy of Tuscany,Giglio
+1840,11.098,42.249,Grand Duchy of Tuscany,Giannutri
+1840,12.955,40.911,Kingdom of the Two Sicilies,Ponza
+1840,13.9,40.73,Kingdom of the Two Sicilies,Ischia
+1840,14.014,40.754,Kingdom of the Two Sicilies,Procida
+1840,14.228,40.55,Kingdom of the Two Sicilies,Capri
+1840,15.486,42.11,Kingdom of the Two Sicilies,Tremiti
+1845,9.906,43.439,Grand Duchy of Tuscany,Gorgona
+1845,10.9,42.36,Grand Duchy of Tuscany,Giglio
+1845,11.098,42.249,Grand Duchy of Tuscany,Giannutri
+1845,12.955,40.911,Kingdom of the Two Sicilies,Ponza
+1845,13.9,40.73,Kingdom of the Two Sicilies,Ischia
+1845,14.014,40.754,Kingdom of the Two Sicilies,Procida
+1845,14.228,40.55,Kingdom of the Two Sicilies,Capri
+1845,15.486,42.11,Kingdom of the Two Sicilies,Tremiti
+1850,8.89,45.17,Kingdom of Sardinia,Ovest di Pavia
+1850,9.906,43.439,Grand Duchy of Tuscany,Gorgona
+1850,10.9,42.36,Grand Duchy of Tuscany,Giglio
+1850,11.098,42.249,Grand Duchy of Tuscany,Giannutri
+1850,12.955,40.911,Kingdom of the Two Sicilies,Ponza
+1850,13.9,40.73,Kingdom of the Two Sicilies,Ischia
+1850,14.014,40.754,Kingdom of the Two Sicilies,Procida
+1850,14.228,40.55,Kingdom of the Two Sicilies,Capri
+1850,15.486,42.11,Kingdom of the Two Sicilies,Tremiti
+1855,8.89,45.17,Kingdom of Sardinia,Ovest di Pavia
+1855,9.906,43.439,Grand Duchy of Tuscany,Gorgona
+1855,10.9,42.36,Grand Duchy of Tuscany,Giglio
+1855,11.098,42.249,Grand Duchy of Tuscany,Giannutri
+1855,12.955,40.911,Kingdom of the Two Sicilies,Ponza
+1855,13.9,40.73,Kingdom of the Two Sicilies,Ischia
+1855,14.014,40.754,Kingdom of the Two Sicilies,Procida
+1855,14.228,40.55,Kingdom of the Two Sicilies,Capri
+1855,15.486,42.11,Kingdom of the Two Sicilies,Tremiti
+1860,8.89,45.17,Kingdom of Sardinia,Ovest di Pavia
+1860,9.906,43.439,Kingdom of Sardinia,Gorgona
+1860,10.9,42.36,Kingdom of Sardinia,Giglio
+1860,11.098,42.249,Kingdom of Sardinia,Giannutri
+1860,12.955,40.911,Kingdom of Sardinia,Ponza
+1860,13.9,40.73,Kingdom of Sardinia,Ischia
+1860,14.014,40.754,Kingdom of Sardinia,Procida
+1860,14.228,40.55,Kingdom of Sardinia,Capri
+1860,15.486,42.11,Kingdom of Sardinia,Tremiti
+1865,9.906,43.439,Kingdom of Italy,Gorgona
+1865,10.9,42.36,Kingdom of Italy,Giglio
+1865,11.098,42.249,Kingdom of Italy,Giannutri
+1865,12.955,40.911,Kingdom of Italy,Ponza
+1865,13.9,40.73,Kingdom of Italy,Ischia
+1865,14.014,40.754,Kingdom of Italy,Procida
+1865,14.228,40.55,Kingdom of Italy,Capri
+1865,15.486,42.11,Kingdom of Italy,Tremiti
+1870,9.906,43.439,Kingdom of Italy,Gorgona
+1870,10.9,42.36,Kingdom of Italy,Giglio
+1870,11.098,42.249,Kingdom of Italy,Giannutri
+1870,12.955,40.911,Kingdom of Italy,Ponza
+1870,13.9,40.73,Kingdom of Italy,Ischia
+1870,14.014,40.754,Kingdom of Italy,Procida
+1870,14.228,40.55,Kingdom of Italy,Capri
+1870,15.486,42.11,Kingdom of Italy,Tremiti
+1875,9.906,43.439,Kingdom of Italy,Gorgona
+1875,10.9,42.36,Kingdom of Italy,Giglio
+1875,11.098,42.249,Kingdom of Italy,Giannutri
+1875,12.955,40.911,Kingdom of Italy,Ponza
+1875,13.9,40.73,Kingdom of Italy,Ischia
+1875,14.014,40.754,Kingdom of Italy,Procida
+1875,14.228,40.55,Kingdom of Italy,Capri
+1875,15.486,42.11,Kingdom of Italy,Tremiti
+1880,9.906,43.439,Kingdom of Italy,Gorgona
+1880,10.9,42.36,Kingdom of Italy,Giglio
+1880,11.098,42.249,Kingdom of Italy,Giannutri
+1880,12.955,40.911,Kingdom of Italy,Ponza
+1880,13.9,40.73,Kingdom of Italy,Ischia
+1880,14.014,40.754,Kingdom of Italy,Procida
+1880,14.228,40.55,Kingdom of Italy,Capri
+1880,15.486,42.11,Kingdom of Italy,Tremiti
+1885,9.906,43.439,Kingdom of Italy,Gorgona
+1885,10.9,42.36,Kingdom of Italy,Giglio
+1885,11.098,42.249,Kingdom of Italy,Giannutri
+1885,12.955,40.911,Kingdom of Italy,Ponza
+1885,13.9,40.73,Kingdom of Italy,Ischia
+1885,14.014,40.754,Kingdom of Italy,Procida
+1885,14.228,40.55,Kingdom of Italy,Capri
+1885,15.486,42.11,Kingdom of Italy,Tremiti
+1890,9.906,43.439,Kingdom of Italy,Gorgona
+1890,10.9,42.36,Kingdom of Italy,Giglio
+1890,11.098,42.249,Kingdom of Italy,Giannutri
+1890,12.955,40.911,Kingdom of Italy,Ponza
+1890,13.9,40.73,Kingdom of Italy,Ischia
+1890,14.014,40.754,Kingdom of Italy,Procida
+1890,14.228,40.55,Kingdom of Italy,Capri
+1890,15.486,42.11,Kingdom of Italy,Tremiti
+1895,9.906,43.439,Kingdom of Italy,Gorgona
+1895,10.9,42.36,Kingdom of Italy,Giglio
+1895,11.098,42.249,Kingdom of Italy,Giannutri
+1895,12.955,40.911,Kingdom of Italy,Ponza
+1895,13.9,40.73,Kingdom of Italy,Ischia
+1895,14.014,40.754,Kingdom of Italy,Procida
+1895,14.228,40.55,Kingdom of Italy,Capri
+1895,15.486,42.11,Kingdom of Italy,Tremiti
+1900,9.906,43.439,Kingdom of Italy,Gorgona
+1900,10.9,42.36,Kingdom of Italy,Giglio
+1900,11.098,42.249,Kingdom of Italy,Giannutri
+1900,12.955,40.911,Kingdom of Italy,Ponza
+1900,13.9,40.73,Kingdom of Italy,Ischia
+1900,14.014,40.754,Kingdom of Italy,Procida
+1900,14.228,40.55,Kingdom of Italy,Capri
+1900,15.486,42.11,Kingdom of Italy,Tremiti
+1905,9.906,43.439,Kingdom of Italy,Gorgona
+1905,10.9,42.36,Kingdom of Italy,Giglio
+1905,11.098,42.249,Kingdom of Italy,Giannutri
+1905,12.955,40.911,Kingdom of Italy,Ponza
+1905,13.9,40.73,Kingdom of Italy,Ischia
+1905,14.014,40.754,Kingdom of Italy,Procida
+1905,14.228,40.55,Kingdom of Italy,Capri
+1905,15.486,42.11,Kingdom of Italy,Tremiti
+1910,9.906,43.439,Kingdom of Italy,Gorgona
+1910,10.9,42.36,Kingdom of Italy,Giglio
+1910,11.098,42.249,Kingdom of Italy,Giannutri
+1910,12.955,40.911,Kingdom of Italy,Ponza
+1910,13.9,40.73,Kingdom of Italy,Ischia
+1910,14.014,40.754,Kingdom of Italy,Procida
+1910,14.228,40.55,Kingdom of Italy,Capri
+1910,15.486,42.11,Kingdom of Italy,Tremiti
+1915,9.906,43.439,Kingdom of Italy,Gorgona
+1915,10.9,42.36,Kingdom of Italy,Giglio
+1915,11.098,42.249,Kingdom of Italy,Giannutri
+1915,12.955,40.911,Kingdom of Italy,Ponza
+1915,13.9,40.73,Kingdom of Italy,Ischia
+1915,14.014,40.754,Kingdom of Italy,Procida
+1915,14.228,40.55,Kingdom of Italy,Capri
+1915,15.486,42.11,Kingdom of Italy,Tremiti
+1920,9.906,43.439,Kingdom of Italy,Gorgona
+1920,10.9,42.36,Kingdom of Italy,Giglio
+1920,11.098,42.249,Kingdom of Italy,Giannutri
+1920,12.955,40.911,Kingdom of Italy,Ponza
+1920,13.73,46.18,Kingdom of Italy,Tolmino
+1920,13.9,40.73,Kingdom of Italy,Ischia
+1920,13.99,46.13,Kingdom of Italy,Circhina
+1920,14.01,45.69,Kingdom of Italy,Vipacco e Nanos
+1920,14.014,40.754,Kingdom of Italy,Procida
+1920,14.03,46.0,Kingdom of Italy,Idria
+1920,14.16,45.45,Kingdom of Italy,Monti della Vena
+1920,14.215,45.775,Kingdom of Italy,Postumia
+1920,14.228,40.55,Kingdom of Italy,Capri
+1920,14.235,45.915,"Kingdom of Serbs, Croats and Slovenes",Longatico
+1920,14.245,45.567,Kingdom of Italy,Villa del Nevoso
+1920,14.3,44.509,Kingdom of Italy,Sansego
+1920,14.3,45.335,Kingdom of Italy,Abbazia
+1920,14.31,45.813,"Kingdom of Serbs, Croats and Slovenes",Rakek
+1920,14.36,45.38,"Kingdom of Serbs, Croats and Slovenes",Castua
+1920,14.36,45.795,"Kingdom of Serbs, Croats and Slovenes",Circonio
+1920,14.375,45.45,Kingdom of Italy,Clana
+1920,14.44,45.335,Free State of Fiume,Fiume
+1920,14.44,45.585,Kingdom of Italy,Monte Nevoso
+1920,14.47,45.325,"Kingdom of Serbs, Croats and Slovenes",Susak
+1920,14.52,44.973,"Kingdom of Serbs, Croats and Slovenes",Plavnik
+1920,14.6,45.05,"Kingdom of Serbs, Croats and Slovenes",Veglia
+1920,15.24,44.115,Kingdom of Italy,Zara
+1920,15.486,42.11,Kingdom of Italy,Tremiti
+1920,16.514,42.761,Kingdom of Italy,Cazza
+1920,16.86,42.755,Kingdom of Italy,Lagosta
+1925,9.906,43.439,Kingdom of Italy,Gorgona
+1925,10.9,42.36,Kingdom of Italy,Giglio
+1925,11.098,42.249,Kingdom of Italy,Giannutri
+1925,12.955,40.911,Kingdom of Italy,Ponza
+1925,13.73,46.18,Kingdom of Italy,Tolmino
+1925,13.9,40.73,Kingdom of Italy,Ischia
+1925,13.99,46.13,Kingdom of Italy,Circhina
+1925,14.01,45.69,Kingdom of Italy,Vipacco e Nanos
+1925,14.014,40.754,Kingdom of Italy,Procida
+1925,14.03,46.0,Kingdom of Italy,Idria
+1925,14.16,45.45,Kingdom of Italy,Monti della Vena
+1925,14.215,45.775,Kingdom of Italy,Postumia
+1925,14.228,40.55,Kingdom of Italy,Capri
+1925,14.235,45.915,"Kingdom of Serbs, Croats and Slovenes",Longatico
+1925,14.245,45.567,Kingdom of Italy,Villa del Nevoso
+1925,14.3,44.509,Kingdom of Italy,Sansego
+1925,14.3,45.335,Kingdom of Italy,Abbazia
+1925,14.31,45.813,"Kingdom of Serbs, Croats and Slovenes",Rakek
+1925,14.36,45.38,"Kingdom of Serbs, Croats and Slovenes",Castua
+1925,14.36,45.795,"Kingdom of Serbs, Croats and Slovenes",Circonio
+1925,14.375,45.45,Kingdom of Italy,Clana
+1925,14.44,45.335,Kingdom of Italy,Fiume
+1925,14.44,45.585,Kingdom of Italy,Monte Nevoso
+1925,14.47,45.325,"Kingdom of Serbs, Croats and Slovenes",Susak
+1925,14.52,44.973,"Kingdom of Serbs, Croats and Slovenes",Plavnik
+1925,14.6,45.05,"Kingdom of Serbs, Croats and Slovenes",Veglia
+1925,15.24,44.115,Kingdom of Italy,Zara
+1925,15.486,42.11,Kingdom of Italy,Tremiti
+1925,16.514,42.761,Kingdom of Italy,Cazza
+1925,16.86,42.755,Kingdom of Italy,Lagosta
+1930,9.906,43.439,Kingdom of Italy,Gorgona
+1930,10.9,42.36,Kingdom of Italy,Giglio
+1930,11.098,42.249,Kingdom of Italy,Giannutri
+1930,12.955,40.911,Kingdom of Italy,Ponza
+1930,13.73,46.18,Kingdom of Italy,Tolmino
+1930,13.9,40.73,Kingdom of Italy,Ischia
+1930,13.99,46.13,Kingdom of Italy,Circhina
+1930,14.01,45.69,Kingdom of Italy,Vipacco e Nanos
+1930,14.014,40.754,Kingdom of Italy,Procida
+1930,14.03,46.0,Kingdom of Italy,Idria
+1930,14.16,45.45,Kingdom of Italy,Monti della Vena
+1930,14.215,45.775,Kingdom of Italy,Postumia
+1930,14.228,40.55,Kingdom of Italy,Capri
+1930,14.235,45.915,Kingdom of Yugoslavia,Longatico
+1930,14.245,45.567,Kingdom of Italy,Villa del Nevoso
+1930,14.3,44.509,Kingdom of Italy,Sansego
+1930,14.3,45.335,Kingdom of Italy,Abbazia
+1930,14.31,45.813,Kingdom of Yugoslavia,Rakek
+1930,14.36,45.38,Kingdom of Yugoslavia,Castua
+1930,14.36,45.795,Kingdom of Yugoslavia,Circonio
+1930,14.375,45.45,Kingdom of Italy,Clana
+1930,14.44,45.335,Kingdom of Italy,Fiume
+1930,14.44,45.585,Kingdom of Italy,Monte Nevoso
+1930,14.47,45.325,Kingdom of Yugoslavia,Susak
+1930,14.52,44.973,Kingdom of Yugoslavia,Plavnik
+1930,14.6,45.05,Kingdom of Yugoslavia,Veglia
+1930,15.24,44.115,Kingdom of Italy,Zara
+1930,15.486,42.11,Kingdom of Italy,Tremiti
+1930,16.514,42.761,Kingdom of Italy,Cazza
+1930,16.86,42.755,Kingdom of Italy,Lagosta
+1935,9.906,43.439,Kingdom of Italy,Gorgona
+1935,10.9,42.36,Kingdom of Italy,Giglio
+1935,11.098,42.249,Kingdom of Italy,Giannutri
+1935,12.955,40.911,Kingdom of Italy,Ponza
+1935,13.73,46.18,Kingdom of Italy,Tolmino
+1935,13.9,40.73,Kingdom of Italy,Ischia
+1935,13.99,46.13,Kingdom of Italy,Circhina
+1935,14.01,45.69,Kingdom of Italy,Vipacco e Nanos
+1935,14.014,40.754,Kingdom of Italy,Procida
+1935,14.03,46.0,Kingdom of Italy,Idria
+1935,14.16,45.45,Kingdom of Italy,Monti della Vena
+1935,14.215,45.775,Kingdom of Italy,Postumia
+1935,14.228,40.55,Kingdom of Italy,Capri
+1935,14.235,45.915,Kingdom of Yugoslavia,Longatico
+1935,14.245,45.567,Kingdom of Italy,Villa del Nevoso
+1935,14.3,44.509,Kingdom of Italy,Sansego
+1935,14.3,45.335,Kingdom of Italy,Abbazia
+1935,14.31,45.813,Kingdom of Yugoslavia,Rakek
+1935,14.36,45.38,Kingdom of Yugoslavia,Castua
+1935,14.36,45.795,Kingdom of Yugoslavia,Circonio
+1935,14.375,45.45,Kingdom of Italy,Clana
+1935,14.44,45.335,Kingdom of Italy,Fiume
+1935,14.44,45.585,Kingdom of Italy,Monte Nevoso
+1935,14.47,45.325,Kingdom of Yugoslavia,Susak
+1935,14.52,44.973,Kingdom of Yugoslavia,Plavnik
+1935,14.6,45.05,Kingdom of Yugoslavia,Veglia
+1935,15.24,44.115,Kingdom of Italy,Zara
+1935,15.486,42.11,Kingdom of Italy,Tremiti
+1935,16.514,42.761,Kingdom of Italy,Cazza
+1935,16.86,42.755,Kingdom of Italy,Lagosta
+1940,9.906,43.439,Kingdom of Italy,Gorgona
+1940,10.9,42.36,Kingdom of Italy,Giglio
+1940,11.098,42.249,Kingdom of Italy,Giannutri
+1940,12.955,40.911,Kingdom of Italy,Ponza
+1940,13.73,46.18,Kingdom of Italy,Tolmino
+1940,13.9,40.73,Kingdom of Italy,Ischia
+1940,13.99,46.13,Kingdom of Italy,Circhina
+1940,14.01,45.69,Kingdom of Italy,Vipacco e Nanos
+1940,14.014,40.754,Kingdom of Italy,Procida
+1940,14.03,46.0,Kingdom of Italy,Idria
+1940,14.16,45.45,Kingdom of Italy,Monti della Vena
+1940,14.215,45.775,Kingdom of Italy,Postumia
+1940,14.228,40.55,Kingdom of Italy,Capri
+1940,14.235,45.915,Kingdom of Yugoslavia,Longatico
+1940,14.245,45.567,Kingdom of Italy,Villa del Nevoso
+1940,14.3,44.509,Kingdom of Italy,Sansego
+1940,14.3,45.335,Kingdom of Italy,Abbazia
+1940,14.31,45.813,Kingdom of Yugoslavia,Rakek
+1940,14.36,45.38,Kingdom of Yugoslavia,Castua
+1940,14.36,45.795,Kingdom of Yugoslavia,Circonio
+1940,14.375,45.45,Kingdom of Italy,Clana
+1940,14.44,45.335,Kingdom of Italy,Fiume
+1940,14.44,45.585,Kingdom of Italy,Monte Nevoso
+1940,14.47,45.325,Kingdom of Yugoslavia,Susak
+1940,14.52,44.973,Kingdom of Yugoslavia,Plavnik
+1940,14.6,45.05,Kingdom of Yugoslavia,Veglia
+1940,15.24,44.115,Kingdom of Italy,Zara
+1940,15.486,42.11,Kingdom of Italy,Tremiti
+1940,16.514,42.761,Kingdom of Italy,Cazza
+1940,16.86,42.755,Kingdom of Italy,Lagosta
+1945,9.906,43.439,Kingdom of Italy,Gorgona
+1945,10.9,42.36,Kingdom of Italy,Giglio
+1945,11.098,42.249,Kingdom of Italy,Giannutri
+1945,12.955,40.911,Kingdom of Italy,Ponza
+1945,13.9,40.73,Kingdom of Italy,Ischia
+1945,14.014,40.754,Kingdom of Italy,Procida
+1945,14.228,40.55,Kingdom of Italy,Capri
+1945,15.486,42.11,Kingdom of Italy,Tremiti
+1950,9.906,43.439,Italy,Gorgona
+1950,10.9,42.36,Italy,Giglio
+1950,11.098,42.249,Italy,Giannutri
+1950,12.955,40.911,Italy,Ponza
+1950,13.9,40.73,Italy,Ischia
+1950,14.014,40.754,Italy,Procida
+1950,14.228,40.55,Italy,Capri
+1950,15.486,42.11,Italy,Tremiti
+1955,9.906,43.439,Italy,Gorgona
+1955,10.9,42.36,Italy,Giglio
+1955,11.098,42.249,Italy,Giannutri
+1955,12.955,40.911,Italy,Ponza
+1955,13.9,40.73,Italy,Ischia
+1955,14.014,40.754,Italy,Procida
+1955,14.228,40.55,Italy,Capri
+1955,15.486,42.11,Italy,Tremiti
+1960,9.906,43.439,Italy,Gorgona
+1960,10.9,42.36,Italy,Giglio
+1960,11.098,42.249,Italy,Giannutri
+1960,12.955,40.911,Italy,Ponza
+1960,13.9,40.73,Italy,Ischia
+1960,14.014,40.754,Italy,Procida
+1960,14.228,40.55,Italy,Capri
+1960,15.486,42.11,Italy,Tremiti
+1965,9.906,43.439,Italy,Gorgona
+1965,10.9,42.36,Italy,Giglio
+1965,11.098,42.249,Italy,Giannutri
+1965,12.955,40.911,Italy,Ponza
+1965,13.9,40.73,Italy,Ischia
+1965,14.014,40.754,Italy,Procida
+1965,14.228,40.55,Italy,Capri
+1965,15.486,42.11,Italy,Tremiti
+1970,9.906,43.439,Italy,Gorgona
+1970,10.9,42.36,Italy,Giglio
+1970,11.098,42.249,Italy,Giannutri
+1970,12.955,40.911,Italy,Ponza
+1970,13.9,40.73,Italy,Ischia
+1970,14.014,40.754,Italy,Procida
+1970,14.228,40.55,Italy,Capri
+1970,15.486,42.11,Italy,Tremiti
+1975,9.906,43.439,Italy,Gorgona
+1975,10.9,42.36,Italy,Giglio
+1975,11.098,42.249,Italy,Giannutri
+1975,12.955,40.911,Italy,Ponza
+1975,13.9,40.73,Italy,Ischia
+1975,14.014,40.754,Italy,Procida
+1975,14.228,40.55,Italy,Capri
+1975,15.486,42.11,Italy,Tremiti
+1980,9.906,43.439,Italy,Gorgona
+1980,10.9,42.36,Italy,Giglio
+1980,11.098,42.249,Italy,Giannutri
+1980,12.955,40.911,Italy,Ponza
+1980,13.9,40.73,Italy,Ischia
+1980,14.014,40.754,Italy,Procida
+1980,14.228,40.55,Italy,Capri
+1980,15.486,42.11,Italy,Tremiti
+1985,9.906,43.439,Italy,Gorgona
+1985,10.9,42.36,Italy,Giglio
+1985,11.098,42.249,Italy,Giannutri
+1985,12.955,40.911,Italy,Ponza
+1985,13.9,40.73,Italy,Ischia
+1985,14.014,40.754,Italy,Procida
+1985,14.228,40.55,Italy,Capri
+1985,15.486,42.11,Italy,Tremiti
+1990,9.906,43.439,Italy,Gorgona
+1990,10.9,42.36,Italy,Giglio
+1990,11.098,42.249,Italy,Giannutri
+1990,12.955,40.911,Italy,Ponza
+1990,13.9,40.73,Italy,Ischia
+1990,14.014,40.754,Italy,Procida
+1990,14.228,40.55,Italy,Capri
+1990,15.486,42.11,Italy,Tremiti
+1995,9.906,43.439,Italy,Gorgona
+1995,10.9,42.36,Italy,Giglio
+1995,11.098,42.249,Italy,Giannutri
+1995,12.955,40.911,Italy,Ponza
+1995,13.9,40.73,Italy,Ischia
+1995,14.014,40.754,Italy,Procida
+1995,14.228,40.55,Italy,Capri
+1995,15.486,42.11,Italy,Tremiti
+2000,9.906,43.439,Italy,Gorgona
+2000,10.9,42.36,Italy,Giglio
+2000,11.098,42.249,Italy,Giannutri
+2000,12.955,40.911,Italy,Ponza
+2000,13.9,40.73,Italy,Ischia
+2000,14.014,40.754,Italy,Procida
+2000,14.228,40.55,Italy,Capri
+2000,15.486,42.11,Italy,Tremiti
+2005,9.906,43.439,Italy,Gorgona
+2005,10.9,42.36,Italy,Giglio
+2005,11.098,42.249,Italy,Giannutri
+2005,12.955,40.911,Italy,Ponza
+2005,13.9,40.73,Italy,Ischia
+2005,14.014,40.754,Italy,Procida
+2005,14.228,40.55,Italy,Capri
+2005,15.486,42.11,Italy,Tremiti
+2010,9.906,43.439,Italy,Gorgona
+2010,10.9,42.36,Italy,Giglio
+2010,11.098,42.249,Italy,Giannutri
+2010,12.955,40.911,Italy,Ponza
+2010,13.9,40.73,Italy,Ischia
+2010,14.014,40.754,Italy,Procida
+2010,14.228,40.55,Italy,Capri
+2010,15.486,42.11,Italy,Tremiti
+2015,9.906,43.439,Italy,Gorgona
+2015,10.9,42.36,Italy,Giglio
+2015,11.098,42.249,Italy,Giannutri
+2015,12.955,40.911,Italy,Ponza
+2015,13.9,40.73,Italy,Ischia
+2015,14.014,40.754,Italy,Procida
+2015,14.228,40.55,Italy,Capri
+2015,15.486,42.11,Italy,Tremiti
+2020,9.906,43.439,Italy,Gorgona
+2020,10.9,42.36,Italy,Giglio
+2020,11.098,42.249,Italy,Giannutri
+2020,12.955,40.911,Italy,Ponza
+2020,13.9,40.73,Italy,Ischia
+2020,14.014,40.754,Italy,Procida
+2020,14.228,40.55,Italy,Capri
+2020,15.486,42.11,Italy,Tremiti
+2025,9.906,43.439,Italy,Gorgona
+2025,10.9,42.36,Italy,Giglio
+2025,11.098,42.249,Italy,Giannutri
+2025,12.955,40.911,Italy,Ponza
+2025,13.9,40.73,Italy,Ischia
+2025,14.014,40.754,Italy,Procida
+2025,14.228,40.55,Italy,Capri
+2025,15.486,42.11,Italy,Tremiti
+1800,11.215,42.44,Kingdom of Naples,Orbetello
+1800,11.195,42.395,Kingdom of Naples,Porto Ercole
+1800,11.145,42.565,Kingdom of Naples,Talamone
+1800,11.42,42.455,Grand Duchy of Tuscany,Capalbio
+1800,11.29,42.60,Grand Duchy of Tuscany,Magliano
+1805,11.215,42.44,Kingdom of Etruria,Orbetello
+1815,11.215,42.44,Grand Duchy of Tuscany,Orbetello
+1920,15.17,44.08,"Kingdom of Serbs, Croats and Slovenes",Ugliano
+1940,15.17,44.08,Kingdom of Yugoslavia,Ugliano
