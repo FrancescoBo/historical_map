@@ -93,6 +93,7 @@ def _areali(g):
     g = make_valid(g)
     if g.geom_type in ('Polygon', 'MultiPolygon'): return g
     return unary_union([x for x in getattr(g, 'geoms', []) if x.geom_type in ('Polygon', 'MultiPolygon')])
+def _coperta(g, x): return x.area > (.5*g.area if g.area > 60 else 0) or not x.buffer(-.75).is_empty
 def aggiorna(D, nuovi):
     """nuovi: {anno: [(NAME, geom in gradi)]}. Spezza le celle toccate e riassegna la tabella; il mare resta mare."""
     k = 1/D['g']
@@ -103,10 +104,11 @@ def aggiorna(D, nuovi):
         o = punti(a)
         if max(p[0] for p in o) >= x0 and min(p[0] for p in o) <= x1 and max(p[1] for p in o) >= y0 and min(p[1] for p in o) <= y1: qui |= {l, r}
     qui.discard(-1)
-    C = {c: g for c, g in celle(D, qui).items() if g.intersects(tutte)}; qui = set(C)
+    # solo le celle davvero coperte: quelle che toccano appena il bordo (es. la Francia gia' chiusa) non vengono ridisegnate
+    C = {c: g for c, g in celle(D, qui).items() if g.intersects(tutte) and _coperta(g, g.intersection(tutte))}; qui = set(C)
     vecchie, tieni = [], []
     for i, (l, r) in enumerate(zip(D['L'], D['R'])): (vecchie if (l in qui or r in qui) else tieni).append(i)
-    dom = unary_union(list(C.values()))
+    dom = unary_union(list(C.values())); shapely.prepare(dom)
     linee = [LineString(punti(D['arcs'][i])) for i in vecchie]
     for v in N.values():
         for _, g in v:
@@ -153,6 +155,10 @@ def aggiorna(D, nuovi):
         for j in T2.query(pt, predicate='within'): return n0+int(j)
         if To is not None:
             for j in To.query(pt, predicate='within'): return ide[j]
+            # l'arrotondamento puo' spostare di una frazione di maglia il bordo con una cella non toccata: il lato resta suo, non e' mare
+            if dom.contains(pt):
+                j = int(To.nearest(pt))
+                if To.geometries[j].distance(pt) < 1.5: return ide[j]
         return -1
     for a in archi:
         o = [(int(round(x)), int(round(y))) for x, y in a.coords]

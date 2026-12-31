@@ -1,0 +1,695 @@
+{
+ "nota": "Testi in inglese. Blocco 4 = Belgio, Paesi Bassi, Lussemburgo 1800-2025. Controlli superati e testi verificati il 31/12/2026. Applicare DOPO schede_italia.json e schede_francia.json: sostituisce fr-1800, fr-1805 e fr-1810.",
+ "lineage": {
+  "Batavian Republic": "Netherlands",
+  "Batavian Commonwealth": "Netherlands",
+  "Kingdom of the Netherlands": "Netherlands",
+  "Grand Duchy of Luxembourg (Netherlands)": "Luxembourg",
+  "Luxembourg (German-occupied)": "Luxembourg"
+ },
+ "schede": [
+  {
+   "id": "bx-fr-1800",
+   "blocco": 4,
+   "nome": "French Republic",
+   "anni": [
+    1800
+   ],
+   "wiki": "French First Republic",
+   "periodo": "1792 – 1804",
+   "prima": "Before: the Kingdom of France, without Belgium, the Rhineland, Savoy, Nice, Geneva and the Basel Jura.",
+   "cambio": "Change: annexed Savoy (1792), Nice and the Bishopric of Basel (1793), the Austrian Netherlands and Liège (1 October 1795), Geneva (1798). Future: French Empire in May 1804.",
+   "spunta": 2,
+   "fonti": [
+    "OHM",
+    "WP-MONTBLANC",
+    "WP-NIZZA",
+    "DSS-MONTTERRIBLE"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "bx-fr-1805",
+   "blocco": 4,
+   "nome": "French Empire",
+   "anni": [
+    1805
+   ],
+   "wiki": "First French Empire",
+   "periodo": "1804 – 1814 (restored for the Hundred Days, 1815)",
+   "prima": "Before: the French Republic, which already held Belgium, Luxembourg and the south-east of today’s Netherlands. Piedmont was annexed in September 1802.",
+   "cambio": "Change: annexed Genoa in June 1805 and obtained the small Dappes valley from Switzerland. Future: Tuscany in 1808, Rome in 1809, Holland and Valais in 1810.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "WP-LIGURE",
+    "DSS-DAPPES",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "bx-fr-1810",
+   "blocco": 4,
+   "nome": "French Empire",
+   "anni": [
+    1810
+   ],
+   "wiki": "First French Empire",
+   "periodo": "1804 – 1814 (restored for the Hundred Days, 1815)",
+   "prima": "Before: Tuscany and Parma were annexed in 1808, Rome in 1809.",
+   "cambio": "Change: took the south of Holland in March 1810, the rest of the kingdom on 9 July and Valais in November. Future: these gains were lost in 1813–1815.",
+   "spunta": 2,
+   "fonti": [
+    "WS-ITA",
+    "DSS-SIMPLON",
+    "WP-HOLLAND"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "bat-1800",
+   "blocco": 4,
+   "nome": "Batavian Republic",
+   "anni": [
+    1800
+   ],
+   "wiki": "Batavian Republic",
+   "periodo": "1795 – 1801",
+   "prima": "Before: the Dutch Republic, which lost Maastricht, Venlo and Zeelandic Flanders to France in 1795.",
+   "cambio": "Change: proclaimed on 19 January 1795 under French protection; bought Ravenstein and nearby lands from France in January 1800. Future: renamed Batavian Commonwealth in October 1801.",
+   "spunta": 2,
+   "fonti": [
+    "WP-BATAVA",
+    "WP-RAVENSTEIN",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "bat-1805",
+   "blocco": 4,
+   "nome": "Batavian Commonwealth",
+   "anni": [
+    1805
+   ],
+   "wiki": "Batavian Republic",
+   "periodo": "1801 – 1806",
+   "prima": "Before: the Batavian Republic.",
+   "cambio": "Change: new name and constitution in October 1801; Huissen, Zevenaar, Wehl and Lobith were still Prussian. Future: Kingdom of Holland under Louis Bonaparte on 5 June 1806, annexed to France on 9 July 1810.",
+   "spunta": 2,
+   "fonti": [
+    "WP-BATAVA",
+    "DBNL-LIEMERS",
+    "WP-HOLLAND"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "nl-1815",
+   "blocco": 4,
+   "nome": "Kingdom of the Netherlands",
+   "anni": [
+    1815
+   ],
+   "wiki": "United Kingdom of the Netherlands",
+   "periodo": "1815 – 1839 (with Belgium until 1830)",
+   "prima": "Before: French departments until 1813–1814.",
+   "cambio": "Change: William I became king on 16 March 1815 and joined the Dutch and Belgian provinces; Philippeville came from France in November. Future: Prussia handed over Huissen, Zevenaar and Lobith in 1816.",
+   "spunta": 2,
+   "fonti": [
+    "WP-UKN",
+    "DBNL-LIEMERS",
+    "T-1814-15",
+    "T-1816-NL"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "nl-1820",
+   "blocco": 4,
+   "nome": "Kingdom of the Netherlands",
+   "anni": [
+    1820,
+    1825
+   ],
+   "wiki": "United Kingdom of the Netherlands",
+   "periodo": "1815 – 1839 (with Belgium until 1830)",
+   "prima": "Before: created in 1815 from the Dutch and Belgian provinces.",
+   "cambio": "Change: treaties with Prussia in June and October 1816 settled the eastern border; most Prussian enclaves were handed over on 1 June 1816. Future: revolt in Brussels on 25 August 1830.",
+   "spunta": 2,
+   "fonti": [
+    "WP-UKN",
+    "T-1816-NL",
+    "WP-HULHUIZEN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "nl-1830",
+   "blocco": 4,
+   "nome": "Netherlands",
+   "anni": [
+    1830,
+    1835
+   ],
+   "wiki": "Belgian Revolution",
+   "periodo": "1815 – present (kingdom)",
+   "prima": "Before: one kingdom with Belgium since 1815.",
+   "cambio": "Change: Belgium broke away on 4 October 1830. The king kept Maastricht and Luxembourg City, while Belgians ran the rest of Limburg and Luxembourg. Future: eastern Limburg returned in 1839.",
+   "spunta": 2,
+   "fonti": [
+    "WP-UKN",
+    "WP-LIMBURG",
+    "MILSPEC-1905",
+    "WP-LUXREV"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "nl-1840",
+   "blocco": 4,
+   "nome": "Netherlands",
+   "anni": [
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865
+   ],
+   "wiki": "Duchy of Limburg (1839–1867)",
+   "periodo": "1815 – present (kingdom)",
+   "prima": "Before: at odds with Belgium from 1830 to 1839.",
+   "cambio": "Change: the Treaty of London (19 April 1839) gave back eastern Limburg, a duchy that also belonged to the German Confederation, without Maastricht and Venlo. Future: Limburg’s German ties ended in 1867.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LONDRA",
+    "WP-LIMB-DUC"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "nl-1870",
+   "blocco": 4,
+   "nome": "Netherlands",
+   "anni": [
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900,
+    1905,
+    1910,
+    1915,
+    1920,
+    1925,
+    1930,
+    1935
+   ],
+   "wiki": "Netherlands",
+   "periodo": "1815 – present (kingdom)",
+   "prima": "Before: Limburg belonged to the German Confederation until its end in 1866.",
+   "cambio": "Change: European borders stable since 1839; neutral in the First World War. The Zuiderzee is drawn as land, although it was closed only in 1932. Future: German invasion in May 1940.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LIMB-DUC",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "nl-1940",
+   "blocco": 4,
+   "nome": "Netherlands (German-occupied)",
+   "anni": [
+    1940
+   ],
+   "wiki": "Reichskommissariat Niederlande",
+   "periodo": "1940 – 1945 (German occupation)",
+   "prima": "Before: an independent kingdom.",
+   "cambio": "Change: invaded on 10 May 1940 and run by a German civil commissioner, Arthur Seyss-Inquart, from the end of May. Future: freed between September 1944 and May 1945.",
+   "spunta": 2,
+   "fonti": [
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "nl-1945",
+   "blocco": 4,
+   "nome": "Netherlands",
+   "anni": [
+    1945
+   ],
+   "wiki": "Netherlands",
+   "periodo": "1815 – present (kingdom)",
+   "prima": "Before: under German occupation from May 1940.",
+   "cambio": "Change: the borders of 1940 were restored in May 1945. Future: small German areas annexed on 23 April 1949.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ANNESSI"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "nl-1950",
+   "blocco": 4,
+   "nome": "Netherlands",
+   "anni": [
+    1950,
+    1955,
+    1960
+   ],
+   "wiki": "Dutch annexation of German territory after the Second World War",
+   "periodo": "1815 – present (kingdom)",
+   "prima": "Before: the borders of 1839.",
+   "cambio": "Change: on 23 April 1949 it took about 69 km² from Germany, mainly Elten and the Selfkant. Future: returned on 1 August 1963 for 280 million German marks.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ANNESSI"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "nl-1965",
+   "blocco": 4,
+   "nome": "Netherlands",
+   "anni": [
+    1965,
+    1970,
+    1975,
+    1980,
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "wiki": "Netherlands",
+   "periodo": "1815 – present (kingdom)",
+   "prima": "Before: Elten and the Selfkant were Dutch from 1949 to 1963.",
+   "cambio": "Change: both returned to West Germany on 1 August 1963; only the Duivelsberg, about 3 km², stayed Dutch.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ANNESSI"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "be-1830",
+   "blocco": 4,
+   "nome": "Belgium",
+   "anni": [
+    1830
+   ],
+   "wiki": "Belgian Revolution",
+   "periodo": "1830 – present",
+   "prima": "Before: the southern provinces of the Kingdom of the Netherlands.",
+   "cambio": "Change: independence declared on 4 October 1830. It also ran Limburg and Luxembourg, except the fortresses of Maastricht and Luxembourg. Future: Leopold I became king on 21 July 1831.",
+   "spunta": 2,
+   "fonti": [
+    "WP-UKN",
+    "WP-LIMBURG",
+    "WP-LUXREV"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "be-1835",
+   "blocco": 4,
+   "nome": "Belgium",
+   "anni": [
+    1835
+   ],
+   "wiki": "Belgium",
+   "periodo": "1830 – present",
+   "prima": "Before: the southern provinces of the Kingdom of the Netherlands.",
+   "cambio": "Change: the convention of 21 May 1833 left it in charge of all Limburg and Luxembourg outside the two fortresses. Future: the eastern parts of both were given up in 1839.",
+   "spunta": 2,
+   "fonti": [
+    "DERIDDER",
+    "WP-LUXREV"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "be-1840",
+   "blocco": 4,
+   "nome": "Belgium",
+   "anni": [
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900,
+    1905,
+    1910
+   ],
+   "wiki": "Treaty of London (1839)",
+   "periodo": "1830 – present",
+   "prima": "Before: it held all Limburg and Luxembourg except two fortresses.",
+   "cambio": "Change: the Treaty of London (19 April 1839) recognised its independence and split both provinces. Tiny Neutral Moresnet, 3.5 km², is not drawn. Future: German invasion in August 1914.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LONDRA",
+    "WP-PARTLUX",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "be-lib-1915",
+   "blocco": 4,
+   "nome": "Belgium",
+   "anni": [
+    1915
+   ],
+   "wiki": "Yser Front",
+   "periodo": "1914 – 1918 (unoccupied part)",
+   "prima": "Before: the whole country, until the German invasion of August 1914.",
+   "cambio": "Change: the Belgian army held a strip behind the Yser, with Veurne; the Allies held Ypres. The line, still since May 1915, is approximate. Future: the country was freed in autumn 1918.",
+   "spunta": 2,
+   "fonti": [
+    "WWI-YSER",
+    "BRETON",
+    "WP-OCCBE"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "be-occ-1915",
+   "blocco": 4,
+   "nome": "Belgium (German military administration)",
+   "anni": [
+    1915
+   ],
+   "wiki": "German occupation of Belgium during World War I",
+   "periodo": "1914 – 1918 (German occupation)",
+   "prima": "Before: part of Belgium.",
+   "cambio": "Change: 2,598 of 2,636 communes were occupied: most under a General Government in Brussels, Flanders and other areas under the army. Future: evacuated by 23 November 1918.",
+   "spunta": 2,
+   "fonti": [
+    "WP-OCCBE"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "be-1920",
+   "blocco": 4,
+   "nome": "Belgium",
+   "anni": [
+    1920,
+    1925,
+    1930,
+    1935
+   ],
+   "wiki": "Eupen-Malmedy",
+   "periodo": "1830 – present",
+   "prima": "Before: the borders of 1839.",
+   "cambio": "Change: Eupen, Malmedy and Neutral Moresnet, about 1,040 km², came from Germany on 10 January 1920; the League of Nations confirmed it in September. Future: German invasion in May 1940.",
+   "spunta": 2,
+   "fonti": [
+    "BRULL-1418",
+    "WP-VENNBAHN",
+    "WP-EUPEN",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "be-occ-1940",
+   "blocco": 4,
+   "nome": "Belgium (German military administration)",
+   "anni": [
+    1940
+   ],
+   "wiki": "Military Administration in Belgium and Northern France",
+   "periodo": "1940 – 1944 (German occupation)",
+   "prima": "Before: Belgium and the French departments of Nord and Pas-de-Calais.",
+   "cambio": "Change: occupied in May 1940 under one military commander in Brussels. Germany annexed Eupen-Malmedy and about ten nearby communes on 18–23 May. Future: freed from September 1944.",
+   "spunta": 2,
+   "fonti": [
+    "CAMERA-BE",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "be-1945",
+   "blocco": 4,
+   "nome": "Belgium",
+   "anni": [
+    1945,
+    1950,
+    1955,
+    1960,
+    1965,
+    1970,
+    1975,
+    1980,
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "wiki": "Belgium",
+   "periodo": "1830 – present",
+   "prima": "Before: under German occupation; Eupen-Malmedy was annexed to Germany in 1940.",
+   "cambio": "Change: the borders of 1920 were restored. Small German areas held from April 1949 mostly went back in August 1958; they are not drawn.",
+   "spunta": 2,
+   "fonti": [
+    "WP-EUPEN",
+    "WP-BEPLAN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "lu-1815",
+   "blocco": 4,
+   "nome": "Grand Duchy of Luxembourg (Netherlands)",
+   "anni": [
+    1815,
+    1820,
+    1825
+   ],
+   "wiki": "Luxembourg",
+   "periodo": "1815 – 1839 (undivided grand duchy)",
+   "prima": "Before: the French department of Forêts.",
+   "cambio": "Change: a grand duchy in 1815 for the Dutch king, who ran it with the Netherlands, and a member of the German Confederation. Lands east of the Moselle, Sauer and Our went to Prussia. Future: revolt in 1830.",
+   "spunta": 2,
+   "fonti": [
+    "WP-UKN",
+    "CRISP-LUX",
+    "WP-PARTLUX"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "lu-1830",
+   "blocco": 4,
+   "nome": "Grand Duchy of Luxembourg (Netherlands)",
+   "anni": [
+    1830,
+    1835
+   ],
+   "wiki": "Luxembourg and the Belgian Revolution",
+   "periodo": "1830 – 1839 (Luxembourg City only)",
+   "prima": "Before: the whole grand duchy.",
+   "cambio": "Change: the countryside joined the Belgian Revolution. Only the capital, with its Dutch and Prussian garrison, stayed with William I. The area is approximate. Future: partition in 1839.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LUXREV",
+    "DERIDDER"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "lu-1840",
+   "blocco": 4,
+   "nome": "Luxembourg",
+   "anni": [
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865
+   ],
+   "wiki": "Partitions of Luxembourg",
+   "periodo": "1839 – present (current borders)",
+   "prima": "Before: a grand duchy more than twice as large, mostly run by Belgium from 1830.",
+   "cambio": "Change: the Treaty of London (19 April 1839) gave the west to Belgium. The rest had the Dutch king as grand duke and stayed in the German Confederation. Future: neutral by treaty in 1867.",
+   "spunta": 2,
+   "fonti": [
+    "WP-PARTLUX",
+    "WP-LONDRA",
+    "WP-UKN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "lu-1870",
+   "blocco": 4,
+   "nome": "Luxembourg",
+   "anni": [
+    1870,
+    1875,
+    1880,
+    1885
+   ],
+   "wiki": "Treaty of London (1867)",
+   "periodo": "1839 – present (current borders)",
+   "prima": "Before: a member of the German Confederation until 1866, with a Prussian garrison.",
+   "cambio": "Change: the treaty of 11 May 1867 made it neutral and removed the garrison; the Dutch king was still grand duke. Future: end of the union in November 1890.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LIMB-DUC"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "lu-1890",
+   "blocco": 4,
+   "nome": "Luxembourg",
+   "anni": [
+    1890,
+    1895,
+    1900,
+    1905,
+    1910,
+    1920,
+    1925,
+    1930,
+    1935
+   ],
+   "wiki": "Luxembourg",
+   "periodo": "1839 – present (current borders)",
+   "prima": "Before: the Dutch king was also grand duke.",
+   "cambio": "Change: the union ended when William III died on 23 November 1890 and Adolphe of Nassau succeeded him. The borders did not change. German troops occupied the country in 1914–1918 and again in May 1940.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LUXWW1",
+    "WP-LUXWW2"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "lu-1915",
+   "blocco": 4,
+   "nome": "Luxembourg (German-occupied)",
+   "anni": [
+    1915
+   ],
+   "wiki": "German occupation of Luxembourg during World War I",
+   "periodo": "1914 – 1918 (German occupation)",
+   "prima": "Before: a neutral country.",
+   "cambio": "Change: German troops entered on 2 August 1914, but the grand duchess and the government stayed in office. Future: the troops left in November 1918.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LUXWW1"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "lu-1940",
+   "blocco": 4,
+   "nome": "Luxembourg (German-administered)",
+   "anni": [
+    1940
+   ],
+   "wiki": "German occupation of Luxembourg during World War II",
+   "periodo": "1940 – 1944 (German civil administration)",
+   "prima": "Before: an independent grand duchy.",
+   "cambio": "Change: invaded on 10 May 1940; the Gauleiter Gustav Simon ruled it from the summer, German became the only official language and parliament was dissolved. Future: annexed in 1942, freed from September 1944.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LUXWW2"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "lu-1945",
+   "blocco": 4,
+   "nome": "Luxembourg",
+   "anni": [
+    1945,
+    1950,
+    1955,
+    1960,
+    1965,
+    1970,
+    1975,
+    1980,
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "wiki": "Luxembourg",
+   "periodo": "1839 – present (current borders)",
+   "prima": "Before: under German civil administration from 1940.",
+   "cambio": "Change: the borders of 1839 were restored. The Kammerwald forest, about 5 km², was held from April 1949 to 1959 and is not drawn.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LUXWW2",
+    "WP-KAMMER"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  }
+ ]
+}

@@ -10,7 +10,7 @@ Si lavora su **un'area piccola, per molti anni insieme**, così una buona fonte 
 2. Conta **chi amministra davvero** il territorio quel giorno. Un trattato firmato ma non ancora applicato non sposta il confine. I casi dubbi vanno nel nome tra parentesi, es. `Venetia (French occupation)`.
 3. Il **valore atteso viene dalle fonti, mai dalla mappa**. Prima si scrivono i punti di controllo, poi si costruisce.
 4. Mai usare un confine di oggi (regione, provincia) al posto di quello dell'epoca senza averlo confrontato con una fonte: è l'errore più frequente trovato finora.
-5. Coste e confini esterni che non cambiano restano **quelli già presenti nella mappa**. Le nuove fonti danno solo le linee che mancano.
+5. Coste e confini esterni che non cambiano restano **quelli già presenti nella mappa**. Le nuove fonti danno solo le linee che mancano. Eccezione: un confine terrestre che mette una città nello Stato sbagliato si sostituisce con la fonte (fatto per Benelux–Germania).
 6. Fuori dalla maschera dell'area di lavoro non cambia **niente**.
 7. Se una fonte manca, si scrive «APPROX» in FONTI_CONFINI.md. Non si inventa.
 8. La griglia è di 0,004° (circa 400 m). Sotto i 5 km² circa un territorio non si disegna: va in «Aperto».
@@ -50,6 +50,8 @@ In inglese, come il sito. Tre righe: periodo · `Before:` · `Change:` (con `Fut
 | `dati/istat_*.geojson`, `circondari_stati.csv` | livelli ricavati dall'ISTAT |
 | `dati/*_francia.*` | strati, maschera, punti e schede di Francia, Svizzera e Monaco |
 | `strumenti/francia.py`, `frammenti_francia.py`, `buchi_francia.py` | costruzione e controlli del blocco Francia |
+| `dati/*_benelux.*` | strati, maschera, area, punti e schede di Belgio, Paesi Bassi e Lussemburgo |
+| `strumenti/benelux.py`, `frammenti_benelux.py`, `buchi_benelux.py` | costruzione e controlli del blocco Benelux |
 | `strumenti/mappa.py` | legge e riscrive i dati dentro `index.html` |
 | `strumenti/schede.py` | inserisce schede e spunte |
 
@@ -67,7 +69,9 @@ python3 strumenti/mappa.py anelli nuovo.html                                    
 # 3. mettere confine_verificato: true alle schede controllate
 python3 strumenti/schede.py nuovo.html finale.html dati/schede_italia.json 1
 ```
-In `aggiorna`, dentro un file le zone successive sovrascrivono le precedenti. Il mare resta mare.
+In `aggiorna`, dentro un file le zone successive sovrascrivono le precedenti. Il mare resta mare. Dal 30/12/2026 `aggiorna` non ridisegna più le celle che la zona nuova tocca soltanto sul bordo: così un blocco già chiuso confinante resta identico.
+
+I nomi nuovi devono avere anche `GROUP` e `KEYS` nei dati (e `SUBJECTO`, `CONTESTED` se occupati o dipendenti), altrimenti la pagina non li colora con il loro Stato: vedi la fine di `frammenti_benelux.py`.
 
 ## 8. Un blocco è chiuso quando
 - `punti`: errori 0
@@ -81,3 +85,13 @@ Un criterio che fallisce ha **un solo** tentativo di correzione. Poi si scrive i
 
 ## 9. Pubblicazione
 Il caricamento su GitHub lo fa Francesco. Nessun modello fa push.
+
+## 9. Passaggi leggeri fra le chat (dal 31/12/2026)
+Il punto di partenza è **sempre GitHub**, non uno zip: `git clone --depth 1 https://github.com/FrancescoBo/historical_map.git`.
+- **Chi prepara (Opus)** consegna solo il pacchetto della zona: i file nuovi o cambiati in `dati/`, `strumenti/`, `documenti/` e il prompt. Mai `index.html` non modificato, mai i file delle altre zone.
+- **Chi applica (Sonnet)** clona GitHub, ci copia sopra il pacchetto, costruisce, controlla. Consegna solo i file da caricare: `index.html` finale e i file della zona.
+- Le cartelle `nuovi_<area>/` si rigenerano in un minuto con lo script della zona: non si consegnano e non si caricano.
+- In `dati/` coordinate a 4 decimali al massimo. Pacchetto di zona sotto 2 MB compressi; `index.html` pesa a parte circa 3,3 MB.
+- Prima di iniziare, controllare che GitHub contenga l'ultimo blocco chiuso (sezione 1 di `FONTI_CONFINI.md`). Se non c'è, fermarsi e dirlo.
+- Il nome di ciò che si consegna dice chi l'ha fatto: `<zona>_preparato.zip` (Opus) e `<zona>_pubblica.zip` (Sonnet).
+- Se la zona è semplice, chi prepara può anche applicare e chiudere, senza secondo passaggio.

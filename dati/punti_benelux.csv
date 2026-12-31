@@ -1,0 +1,5023 @@
+anno,lon,lat,atteso,etichetta
+1800,2.66,51.07,French Republic,Furnes
+1800,2.73,50.855,French Republic,Poperinge
+1800,2.75,51.125,French Republic,Nieuport
+1800,2.825,50.784,French Republic,Kemmel
+1800,2.88,51.03,French Republic,Diksmuide est
+1800,2.885,50.85,French Republic,Ypres
+1800,2.905,50.765,French Republic,Messines
+1800,2.92,50.915,French Republic,Langemark
+1800,2.95,51.2,French Republic,Ostenda
+1800,3.22,51.21,French Republic,Bruges
+1800,3.26,50.83,French Republic,Courtrai
+1800,3.39,50.6,French Republic,Tournai
+1800,3.49,51.325,French Republic,Oostburg
+1800,3.62,51.5,Batavian Republic,Middelburg
+1800,3.72,51.05,French Republic,Gand
+1800,3.84,51.31,French Republic,Terneuzen
+1800,3.95,50.45,French Republic,Mons
+1800,4.055,51.285,French Republic,Hulst
+1800,4.32,50.05,French Republic,Chimay
+1800,4.33,52.07,Batavian Republic,L'Aia
+1800,4.35,50.85,French Republic,Bruxelles
+1800,4.43,51.21,French Republic,Anversa
+1800,4.44,50.41,French Republic,Charleroi
+1800,4.48,51.93,Batavian Republic,Rotterdam
+1800,4.54,50.19,French Republic,Philippeville
+1800,4.65,52.38,Batavian Republic,Haarlem
+1800,4.7,50.88,French Republic,Lovanio
+1800,4.78,51.59,Batavian Republic,Breda
+1800,4.82,53.08,Batavian Republic,Texel
+1800,4.87,50.46,French Republic,Namur
+1800,4.9,52.37,Batavian Republic,Amsterdam
+1800,4.93,50.26,French Republic,Dinant
+1800,4.94,51.32,French Republic,Turnhout
+1800,5.07,49.8,French Republic,Bouillon
+1800,5.09,51.56,Batavian Republic,Tilburg
+1800,5.12,52.09,Batavian Republic,Utrecht
+1800,5.3,51.69,Batavian Republic,'s-Hertogenbosch
+1800,5.31,51.23,Batavian Republic,Lommel
+1800,5.32,51.285,French Republic,Luyksgestel
+1800,5.34,50.93,French Republic,Hasselt
+1800,5.435,49.84,French Republic,Neufchateau
+1800,5.48,51.44,Batavian Republic,Eindhoven
+1800,5.53,49.57,French Republic,Virton
+1800,5.57,50.64,French Republic,Liegi
+1800,5.575,50.18,French Republic,La Roche
+1800,5.65,51.79,Batavian Republic,Ravenstein
+1800,5.69,50.85,French Republic,Maastricht
+1800,5.71,51.25,French Republic,Weert
+1800,5.715,50.0,French Republic,Bastogne
+1800,5.75,50.885,French Republic,Meerssen
+1800,5.8,53.2,Batavian Republic,Leeuwarden
+1800,5.81,49.685,French Republic,Arlon
+1800,5.85,51.835,Batavian Republic,Nimega
+1800,5.855,51.0,French Republic,Sittard
+1800,5.86,50.49,French Republic,Spa
+1800,5.86,50.59,French Republic,Verviers
+1800,5.91,51.99,Batavian Republic,Arnhem
+1800,5.92,50.725,French Republic,Homburg
+1800,5.93,50.395,French Republic,Stavelot
+1800,5.94,51.935,Kingdom of Prussia,Huissen
+1800,5.96,50.71,French Republic,Montzen
+1800,5.965,50.66,French Republic,Welkenraedt
+1800,5.975,50.885,French Republic,Heerlen
+1800,5.975,51.525,French Republic,Venray
+1800,5.975,51.695,French Republic,Gennep
+1800,5.985,49.51,French Republic,Esch
+1800,5.99,50.215,French Republic,Beho
+1800,5.99,51.19,French Republic,Roermond
+1800,6.01,50.773,French Republic,Vaals
+1800,6.03,50.055,French Republic,Clervaux
+1800,6.035,50.63,French Republic,Eupen
+1800,6.04,50.425,French Republic,Malmedy
+1800,6.055,50.866,French Republic,Kerkrade
+1800,6.072,49.622,French Republic,Strassen
+1800,6.075,51.93,Kingdom of Prussia,Zevenaar
+1800,6.09,52.51,Batavian Republic,Zwolle
+1800,6.1,51.868,Kingdom of Prussia,Lobith
+1800,6.115,50.675,French Republic,Raeren
+1800,6.127,50.28,French Republic,Sankt Vith
+1800,6.132,49.611,French Republic,Lussemburgo citta
+1800,6.16,49.87,French Republic,Diekirch
+1800,6.16,51.37,French Republic,Venlo
+1800,6.2,49.935,French Republic,Vianden
+1800,6.205,50.425,French Republic,Butgenbach
+1800,6.21,51.96,Kingdom of Prussia,Wehl
+1800,6.26,50.405,French Republic,Bullingen
+1800,6.27,50.46,French Republic,Elsenborn
+1800,6.34,49.555,French Republic,Remich
+1800,6.415,49.812,French Republic,Echternach
+1800,6.485,51.87,Batavian Republic,Dinxperlo
+1800,6.56,52.99,Batavian Republic,Assen
+1800,6.57,53.22,Batavian Republic,Groninga
+1800,6.72,51.97,Batavian Republic,Winterswijk
+1800,6.735,52.662,Batavian Republic,Coevorden
+1800,6.88,52.22,Batavian Republic,Enschede
+1800,6.9,52.78,Batavian Republic,Emmen
+1800,6.995,52.262,Batavian Republic,Losser
+1800,6.995,52.378,Batavian Republic,Denekamp
+1800,7.2,53.18,Batavian Republic,Bad Nieuweschans
+1805,2.66,51.07,French Empire,Furnes
+1805,2.73,50.855,French Empire,Poperinge
+1805,2.75,51.125,French Empire,Nieuport
+1805,2.825,50.784,French Empire,Kemmel
+1805,2.88,51.03,French Empire,Diksmuide est
+1805,2.885,50.85,French Empire,Ypres
+1805,2.905,50.765,French Empire,Messines
+1805,2.92,50.915,French Empire,Langemark
+1805,2.95,51.2,French Empire,Ostenda
+1805,3.22,51.21,French Empire,Bruges
+1805,3.26,50.83,French Empire,Courtrai
+1805,3.39,50.6,French Empire,Tournai
+1805,3.49,51.325,French Empire,Oostburg
+1805,3.62,51.5,Batavian Commonwealth,Middelburg
+1805,3.72,51.05,French Empire,Gand
+1805,3.84,51.31,French Empire,Terneuzen
+1805,3.95,50.45,French Empire,Mons
+1805,4.055,51.285,French Empire,Hulst
+1805,4.32,50.05,French Empire,Chimay
+1805,4.33,52.07,Batavian Commonwealth,L'Aia
+1805,4.35,50.85,French Empire,Bruxelles
+1805,4.43,51.21,French Empire,Anversa
+1805,4.44,50.41,French Empire,Charleroi
+1805,4.48,51.93,Batavian Commonwealth,Rotterdam
+1805,4.54,50.19,French Empire,Philippeville
+1805,4.65,52.38,Batavian Commonwealth,Haarlem
+1805,4.7,50.88,French Empire,Lovanio
+1805,4.78,51.59,Batavian Commonwealth,Breda
+1805,4.82,53.08,Batavian Commonwealth,Texel
+1805,4.87,50.46,French Empire,Namur
+1805,4.9,52.37,Batavian Commonwealth,Amsterdam
+1805,4.93,50.26,French Empire,Dinant
+1805,4.94,51.32,French Empire,Turnhout
+1805,5.07,49.8,French Empire,Bouillon
+1805,5.09,51.56,Batavian Commonwealth,Tilburg
+1805,5.12,52.09,Batavian Commonwealth,Utrecht
+1805,5.3,51.69,Batavian Commonwealth,'s-Hertogenbosch
+1805,5.31,51.23,Batavian Commonwealth,Lommel
+1805,5.32,51.285,French Empire,Luyksgestel
+1805,5.34,50.93,French Empire,Hasselt
+1805,5.435,49.84,French Empire,Neufchateau
+1805,5.48,51.44,Batavian Commonwealth,Eindhoven
+1805,5.53,49.57,French Empire,Virton
+1805,5.57,50.64,French Empire,Liegi
+1805,5.575,50.18,French Empire,La Roche
+1805,5.65,51.79,Batavian Commonwealth,Ravenstein
+1805,5.69,50.85,French Empire,Maastricht
+1805,5.71,51.25,French Empire,Weert
+1805,5.715,50.0,French Empire,Bastogne
+1805,5.75,50.885,French Empire,Meerssen
+1805,5.8,53.2,Batavian Commonwealth,Leeuwarden
+1805,5.81,49.685,French Empire,Arlon
+1805,5.85,51.835,Batavian Commonwealth,Nimega
+1805,5.855,51.0,French Empire,Sittard
+1805,5.86,50.49,French Empire,Spa
+1805,5.86,50.59,French Empire,Verviers
+1805,5.91,51.99,Batavian Commonwealth,Arnhem
+1805,5.92,50.725,French Empire,Homburg
+1805,5.93,50.395,French Empire,Stavelot
+1805,5.94,51.935,Kingdom of Prussia,Huissen
+1805,5.96,50.71,French Empire,Montzen
+1805,5.965,50.66,French Empire,Welkenraedt
+1805,5.975,50.885,French Empire,Heerlen
+1805,5.975,51.525,French Empire,Venray
+1805,5.975,51.695,French Empire,Gennep
+1805,5.985,49.51,French Empire,Esch
+1805,5.99,50.215,French Empire,Beho
+1805,5.99,51.19,French Empire,Roermond
+1805,6.01,50.773,French Empire,Vaals
+1805,6.03,50.055,French Empire,Clervaux
+1805,6.035,50.63,French Empire,Eupen
+1805,6.04,50.425,French Empire,Malmedy
+1805,6.055,50.866,French Empire,Kerkrade
+1805,6.072,49.622,French Empire,Strassen
+1805,6.075,51.93,Kingdom of Prussia,Zevenaar
+1805,6.09,52.51,Batavian Commonwealth,Zwolle
+1805,6.1,51.868,Kingdom of Prussia,Lobith
+1805,6.115,50.675,French Empire,Raeren
+1805,6.127,50.28,French Empire,Sankt Vith
+1805,6.132,49.611,French Empire,Lussemburgo citta
+1805,6.16,49.87,French Empire,Diekirch
+1805,6.16,51.37,French Empire,Venlo
+1805,6.2,49.935,French Empire,Vianden
+1805,6.205,50.425,French Empire,Butgenbach
+1805,6.21,51.96,Kingdom of Prussia,Wehl
+1805,6.26,50.405,French Empire,Bullingen
+1805,6.27,50.46,French Empire,Elsenborn
+1805,6.34,49.555,French Empire,Remich
+1805,6.415,49.812,French Empire,Echternach
+1805,6.485,51.87,Batavian Commonwealth,Dinxperlo
+1805,6.56,52.99,Batavian Commonwealth,Assen
+1805,6.57,53.22,Batavian Commonwealth,Groninga
+1805,6.72,51.97,Batavian Commonwealth,Winterswijk
+1805,6.735,52.662,Batavian Commonwealth,Coevorden
+1805,6.88,52.22,Batavian Commonwealth,Enschede
+1805,6.9,52.78,Batavian Commonwealth,Emmen
+1805,6.995,52.262,Batavian Commonwealth,Losser
+1805,6.995,52.378,Batavian Commonwealth,Denekamp
+1805,7.2,53.18,Batavian Commonwealth,Bad Nieuweschans
+1810,2.66,51.07,French Empire,Furnes
+1810,2.73,50.855,French Empire,Poperinge
+1810,2.75,51.125,French Empire,Nieuport
+1810,2.825,50.784,French Empire,Kemmel
+1810,2.88,51.03,French Empire,Diksmuide est
+1810,2.885,50.85,French Empire,Ypres
+1810,2.905,50.765,French Empire,Messines
+1810,2.92,50.915,French Empire,Langemark
+1810,2.95,51.2,French Empire,Ostenda
+1810,3.22,51.21,French Empire,Bruges
+1810,3.26,50.83,French Empire,Courtrai
+1810,3.39,50.6,French Empire,Tournai
+1810,3.49,51.325,French Empire,Oostburg
+1810,3.62,51.5,French Empire,Middelburg
+1810,3.72,51.05,French Empire,Gand
+1810,3.84,51.31,French Empire,Terneuzen
+1810,3.95,50.45,French Empire,Mons
+1810,4.055,51.285,French Empire,Hulst
+1810,4.32,50.05,French Empire,Chimay
+1810,4.33,52.07,French Empire,L'Aia
+1810,4.35,50.85,French Empire,Bruxelles
+1810,4.43,51.21,French Empire,Anversa
+1810,4.44,50.41,French Empire,Charleroi
+1810,4.48,51.93,French Empire,Rotterdam
+1810,4.54,50.19,French Empire,Philippeville
+1810,4.65,52.38,French Empire,Haarlem
+1810,4.7,50.88,French Empire,Lovanio
+1810,4.78,51.59,French Empire,Breda
+1810,4.82,53.08,French Empire,Texel
+1810,4.87,50.46,French Empire,Namur
+1810,4.9,52.37,French Empire,Amsterdam
+1810,4.93,50.26,French Empire,Dinant
+1810,4.94,51.32,French Empire,Turnhout
+1810,5.07,49.8,French Empire,Bouillon
+1810,5.09,51.56,French Empire,Tilburg
+1810,5.12,52.09,French Empire,Utrecht
+1810,5.3,51.69,French Empire,'s-Hertogenbosch
+1810,5.31,51.23,French Empire,Lommel
+1810,5.32,51.285,French Empire,Luyksgestel
+1810,5.34,50.93,French Empire,Hasselt
+1810,5.435,49.84,French Empire,Neufchateau
+1810,5.48,51.44,French Empire,Eindhoven
+1810,5.53,49.57,French Empire,Virton
+1810,5.57,50.64,French Empire,Liegi
+1810,5.575,50.18,French Empire,La Roche
+1810,5.65,51.79,French Empire,Ravenstein
+1810,5.69,50.85,French Empire,Maastricht
+1810,5.71,51.25,French Empire,Weert
+1810,5.715,50.0,French Empire,Bastogne
+1810,5.75,50.885,French Empire,Meerssen
+1810,5.8,53.2,French Empire,Leeuwarden
+1810,5.81,49.685,French Empire,Arlon
+1810,5.85,51.835,French Empire,Nimega
+1810,5.855,51.0,French Empire,Sittard
+1810,5.86,50.49,French Empire,Spa
+1810,5.86,50.59,French Empire,Verviers
+1810,5.91,51.99,French Empire,Arnhem
+1810,5.92,50.725,French Empire,Homburg
+1810,5.93,50.395,French Empire,Stavelot
+1810,5.94,51.935,French Empire,Huissen
+1810,5.96,50.71,French Empire,Montzen
+1810,5.965,50.66,French Empire,Welkenraedt
+1810,5.975,50.885,French Empire,Heerlen
+1810,5.975,51.525,French Empire,Venray
+1810,5.975,51.695,French Empire,Gennep
+1810,5.985,49.51,French Empire,Esch
+1810,5.99,50.215,French Empire,Beho
+1810,5.99,51.19,French Empire,Roermond
+1810,6.01,50.773,French Empire,Vaals
+1810,6.03,50.055,French Empire,Clervaux
+1810,6.035,50.63,French Empire,Eupen
+1810,6.04,50.425,French Empire,Malmedy
+1810,6.055,50.866,French Empire,Kerkrade
+1810,6.072,49.622,French Empire,Strassen
+1810,6.075,51.93,French Empire,Zevenaar
+1810,6.09,52.51,French Empire,Zwolle
+1810,6.1,51.868,French Empire,Lobith
+1810,6.115,50.675,French Empire,Raeren
+1810,6.127,50.28,French Empire,Sankt Vith
+1810,6.132,49.611,French Empire,Lussemburgo citta
+1810,6.16,49.87,French Empire,Diekirch
+1810,6.16,51.37,French Empire,Venlo
+1810,6.2,49.935,French Empire,Vianden
+1810,6.205,50.425,French Empire,Butgenbach
+1810,6.21,51.96,French Empire,Wehl
+1810,6.26,50.405,French Empire,Bullingen
+1810,6.27,50.46,French Empire,Elsenborn
+1810,6.34,49.555,French Empire,Remich
+1810,6.415,49.812,French Empire,Echternach
+1810,6.485,51.87,French Empire,Dinxperlo
+1810,6.56,52.99,French Empire,Assen
+1810,6.57,53.22,French Empire,Groninga
+1810,6.72,51.97,French Empire,Winterswijk
+1810,6.735,52.662,French Empire,Coevorden
+1810,6.88,52.22,French Empire,Enschede
+1810,6.9,52.78,French Empire,Emmen
+1810,6.995,52.262,French Empire,Losser
+1810,6.995,52.378,French Empire,Denekamp
+1810,7.2,53.18,French Empire,Bad Nieuweschans
+1815,2.66,51.07,Kingdom of the Netherlands,Furnes
+1815,2.73,50.855,Kingdom of the Netherlands,Poperinge
+1815,2.75,51.125,Kingdom of the Netherlands,Nieuport
+1815,2.825,50.784,Kingdom of the Netherlands,Kemmel
+1815,2.88,51.03,Kingdom of the Netherlands,Diksmuide est
+1815,2.885,50.85,Kingdom of the Netherlands,Ypres
+1815,2.905,50.765,Kingdom of the Netherlands,Messines
+1815,2.92,50.915,Kingdom of the Netherlands,Langemark
+1815,2.95,51.2,Kingdom of the Netherlands,Ostenda
+1815,3.22,51.21,Kingdom of the Netherlands,Bruges
+1815,3.26,50.83,Kingdom of the Netherlands,Courtrai
+1815,3.39,50.6,Kingdom of the Netherlands,Tournai
+1815,3.49,51.325,Kingdom of the Netherlands,Oostburg
+1815,3.62,51.5,Kingdom of the Netherlands,Middelburg
+1815,3.72,51.05,Kingdom of the Netherlands,Gand
+1815,3.84,51.31,Kingdom of the Netherlands,Terneuzen
+1815,3.95,50.45,Kingdom of the Netherlands,Mons
+1815,4.055,51.285,Kingdom of the Netherlands,Hulst
+1815,4.32,50.05,Kingdom of the Netherlands,Chimay
+1815,4.33,52.07,Kingdom of the Netherlands,L'Aia
+1815,4.35,50.85,Kingdom of the Netherlands,Bruxelles
+1815,4.43,51.21,Kingdom of the Netherlands,Anversa
+1815,4.44,50.41,Kingdom of the Netherlands,Charleroi
+1815,4.48,51.93,Kingdom of the Netherlands,Rotterdam
+1815,4.54,50.19,Kingdom of the Netherlands,Philippeville
+1815,4.65,52.38,Kingdom of the Netherlands,Haarlem
+1815,4.7,50.88,Kingdom of the Netherlands,Lovanio
+1815,4.78,51.59,Kingdom of the Netherlands,Breda
+1815,4.82,53.08,Kingdom of the Netherlands,Texel
+1815,4.87,50.46,Kingdom of the Netherlands,Namur
+1815,4.9,52.37,Kingdom of the Netherlands,Amsterdam
+1815,4.93,50.26,Kingdom of the Netherlands,Dinant
+1815,4.94,51.32,Kingdom of the Netherlands,Turnhout
+1815,5.07,49.8,Grand Duchy of Luxembourg (Netherlands),Bouillon
+1815,5.09,51.56,Kingdom of the Netherlands,Tilburg
+1815,5.12,52.09,Kingdom of the Netherlands,Utrecht
+1815,5.3,51.69,Kingdom of the Netherlands,'s-Hertogenbosch
+1815,5.31,51.23,Kingdom of the Netherlands,Lommel
+1815,5.32,51.285,Kingdom of the Netherlands,Luyksgestel
+1815,5.34,50.93,Kingdom of the Netherlands,Hasselt
+1815,5.435,49.84,Grand Duchy of Luxembourg (Netherlands),Neufchateau
+1815,5.48,51.44,Kingdom of the Netherlands,Eindhoven
+1815,5.53,49.57,Grand Duchy of Luxembourg (Netherlands),Virton
+1815,5.57,50.64,Kingdom of the Netherlands,Liegi
+1815,5.575,50.18,Grand Duchy of Luxembourg (Netherlands),La Roche
+1815,5.65,51.79,Kingdom of the Netherlands,Ravenstein
+1815,5.69,50.85,Kingdom of the Netherlands,Maastricht
+1815,5.71,51.25,Kingdom of the Netherlands,Weert
+1815,5.715,50.0,Grand Duchy of Luxembourg (Netherlands),Bastogne
+1815,5.75,50.885,Kingdom of the Netherlands,Meerssen
+1815,5.8,53.2,Kingdom of the Netherlands,Leeuwarden
+1815,5.81,49.685,Grand Duchy of Luxembourg (Netherlands),Arlon
+1815,5.85,51.835,Kingdom of the Netherlands,Nimega
+1815,5.855,51.0,Kingdom of the Netherlands,Sittard
+1815,5.86,50.49,Kingdom of the Netherlands,Spa
+1815,5.86,50.59,Kingdom of the Netherlands,Verviers
+1815,5.91,51.99,Kingdom of the Netherlands,Arnhem
+1815,5.92,50.725,Kingdom of the Netherlands,Homburg
+1815,5.93,50.395,Kingdom of the Netherlands,Stavelot
+1815,5.94,51.935,Kingdom of Prussia,Huissen
+1815,5.96,50.71,Kingdom of the Netherlands,Montzen
+1815,5.965,50.66,Kingdom of the Netherlands,Welkenraedt
+1815,5.975,50.885,Kingdom of the Netherlands,Heerlen
+1815,5.975,51.525,Kingdom of the Netherlands,Venray
+1815,5.975,51.695,Kingdom of the Netherlands,Gennep
+1815,5.985,49.51,Grand Duchy of Luxembourg (Netherlands),Esch
+1815,5.99,50.215,Grand Duchy of Luxembourg (Netherlands),Beho
+1815,5.99,51.19,Kingdom of the Netherlands,Roermond
+1815,6.01,50.773,Kingdom of the Netherlands,Vaals
+1815,6.03,50.055,Grand Duchy of Luxembourg (Netherlands),Clervaux
+1815,6.035,50.63,Kingdom of Prussia,Eupen
+1815,6.04,50.425,Kingdom of Prussia,Malmedy
+1815,6.055,50.866,Kingdom of the Netherlands,Kerkrade
+1815,6.072,49.622,Grand Duchy of Luxembourg (Netherlands),Strassen
+1815,6.075,51.93,Kingdom of Prussia,Zevenaar
+1815,6.09,52.51,Kingdom of the Netherlands,Zwolle
+1815,6.1,51.868,Kingdom of Prussia,Lobith
+1815,6.115,50.675,Kingdom of Prussia,Raeren
+1815,6.127,50.28,Kingdom of Prussia,Sankt Vith
+1815,6.132,49.611,Grand Duchy of Luxembourg (Netherlands),Lussemburgo citta
+1815,6.16,49.87,Grand Duchy of Luxembourg (Netherlands),Diekirch
+1815,6.16,51.37,Kingdom of the Netherlands,Venlo
+1815,6.2,49.935,Grand Duchy of Luxembourg (Netherlands),Vianden
+1815,6.205,50.425,Kingdom of Prussia,Butgenbach
+1815,6.21,51.96,Kingdom of Prussia,Wehl
+1815,6.26,50.405,Kingdom of Prussia,Bullingen
+1815,6.27,50.46,Kingdom of Prussia,Elsenborn
+1815,6.34,49.555,Grand Duchy of Luxembourg (Netherlands),Remich
+1815,6.415,49.812,Grand Duchy of Luxembourg (Netherlands),Echternach
+1815,6.485,51.87,Kingdom of the Netherlands,Dinxperlo
+1815,6.56,52.99,Kingdom of the Netherlands,Assen
+1815,6.57,53.22,Kingdom of the Netherlands,Groninga
+1815,6.72,51.97,Kingdom of the Netherlands,Winterswijk
+1815,6.735,52.662,Kingdom of the Netherlands,Coevorden
+1815,6.88,52.22,Kingdom of the Netherlands,Enschede
+1815,6.9,52.78,Kingdom of the Netherlands,Emmen
+1815,6.995,52.262,Kingdom of the Netherlands,Losser
+1815,6.995,52.378,Kingdom of the Netherlands,Denekamp
+1815,7.2,53.18,Kingdom of the Netherlands,Bad Nieuweschans
+1820,2.66,51.07,Kingdom of the Netherlands,Furnes
+1820,2.73,50.855,Kingdom of the Netherlands,Poperinge
+1820,2.75,51.125,Kingdom of the Netherlands,Nieuport
+1820,2.825,50.784,Kingdom of the Netherlands,Kemmel
+1820,2.88,51.03,Kingdom of the Netherlands,Diksmuide est
+1820,2.885,50.85,Kingdom of the Netherlands,Ypres
+1820,2.905,50.765,Kingdom of the Netherlands,Messines
+1820,2.92,50.915,Kingdom of the Netherlands,Langemark
+1820,2.95,51.2,Kingdom of the Netherlands,Ostenda
+1820,3.22,51.21,Kingdom of the Netherlands,Bruges
+1820,3.26,50.83,Kingdom of the Netherlands,Courtrai
+1820,3.39,50.6,Kingdom of the Netherlands,Tournai
+1820,3.49,51.325,Kingdom of the Netherlands,Oostburg
+1820,3.62,51.5,Kingdom of the Netherlands,Middelburg
+1820,3.72,51.05,Kingdom of the Netherlands,Gand
+1820,3.84,51.31,Kingdom of the Netherlands,Terneuzen
+1820,3.95,50.45,Kingdom of the Netherlands,Mons
+1820,4.055,51.285,Kingdom of the Netherlands,Hulst
+1820,4.32,50.05,Kingdom of the Netherlands,Chimay
+1820,4.33,52.07,Kingdom of the Netherlands,L'Aia
+1820,4.35,50.85,Kingdom of the Netherlands,Bruxelles
+1820,4.43,51.21,Kingdom of the Netherlands,Anversa
+1820,4.44,50.41,Kingdom of the Netherlands,Charleroi
+1820,4.48,51.93,Kingdom of the Netherlands,Rotterdam
+1820,4.54,50.19,Kingdom of the Netherlands,Philippeville
+1820,4.65,52.38,Kingdom of the Netherlands,Haarlem
+1820,4.7,50.88,Kingdom of the Netherlands,Lovanio
+1820,4.78,51.59,Kingdom of the Netherlands,Breda
+1820,4.82,53.08,Kingdom of the Netherlands,Texel
+1820,4.87,50.46,Kingdom of the Netherlands,Namur
+1820,4.9,52.37,Kingdom of the Netherlands,Amsterdam
+1820,4.93,50.26,Kingdom of the Netherlands,Dinant
+1820,4.94,51.32,Kingdom of the Netherlands,Turnhout
+1820,5.07,49.8,Grand Duchy of Luxembourg (Netherlands),Bouillon
+1820,5.09,51.56,Kingdom of the Netherlands,Tilburg
+1820,5.12,52.09,Kingdom of the Netherlands,Utrecht
+1820,5.3,51.69,Kingdom of the Netherlands,'s-Hertogenbosch
+1820,5.31,51.23,Kingdom of the Netherlands,Lommel
+1820,5.32,51.285,Kingdom of the Netherlands,Luyksgestel
+1820,5.34,50.93,Kingdom of the Netherlands,Hasselt
+1820,5.435,49.84,Grand Duchy of Luxembourg (Netherlands),Neufchateau
+1820,5.48,51.44,Kingdom of the Netherlands,Eindhoven
+1820,5.53,49.57,Grand Duchy of Luxembourg (Netherlands),Virton
+1820,5.57,50.64,Kingdom of the Netherlands,Liegi
+1820,5.575,50.18,Grand Duchy of Luxembourg (Netherlands),La Roche
+1820,5.65,51.79,Kingdom of the Netherlands,Ravenstein
+1820,5.69,50.85,Kingdom of the Netherlands,Maastricht
+1820,5.71,51.25,Kingdom of the Netherlands,Weert
+1820,5.715,50.0,Grand Duchy of Luxembourg (Netherlands),Bastogne
+1820,5.75,50.885,Kingdom of the Netherlands,Meerssen
+1820,5.8,53.2,Kingdom of the Netherlands,Leeuwarden
+1820,5.81,49.685,Grand Duchy of Luxembourg (Netherlands),Arlon
+1820,5.85,51.835,Kingdom of the Netherlands,Nimega
+1820,5.855,51.0,Kingdom of the Netherlands,Sittard
+1820,5.86,50.49,Kingdom of the Netherlands,Spa
+1820,5.86,50.59,Kingdom of the Netherlands,Verviers
+1820,5.91,51.99,Kingdom of the Netherlands,Arnhem
+1820,5.92,50.725,Kingdom of the Netherlands,Homburg
+1820,5.93,50.395,Kingdom of the Netherlands,Stavelot
+1820,5.94,51.935,Kingdom of the Netherlands,Huissen
+1820,5.96,50.71,Kingdom of the Netherlands,Montzen
+1820,5.965,50.66,Kingdom of the Netherlands,Welkenraedt
+1820,5.975,50.885,Kingdom of the Netherlands,Heerlen
+1820,5.975,51.525,Kingdom of the Netherlands,Venray
+1820,5.975,51.695,Kingdom of the Netherlands,Gennep
+1820,5.985,49.51,Grand Duchy of Luxembourg (Netherlands),Esch
+1820,5.99,50.215,Grand Duchy of Luxembourg (Netherlands),Beho
+1820,5.99,51.19,Kingdom of the Netherlands,Roermond
+1820,6.01,50.773,Kingdom of the Netherlands,Vaals
+1820,6.03,50.055,Grand Duchy of Luxembourg (Netherlands),Clervaux
+1820,6.035,50.63,Kingdom of Prussia,Eupen
+1820,6.04,50.425,Kingdom of Prussia,Malmedy
+1820,6.055,50.866,Kingdom of the Netherlands,Kerkrade
+1820,6.072,49.622,Grand Duchy of Luxembourg (Netherlands),Strassen
+1820,6.075,51.93,Kingdom of the Netherlands,Zevenaar
+1820,6.09,52.51,Kingdom of the Netherlands,Zwolle
+1820,6.1,51.868,Kingdom of the Netherlands,Lobith
+1820,6.115,50.675,Kingdom of Prussia,Raeren
+1820,6.127,50.28,Kingdom of Prussia,Sankt Vith
+1820,6.132,49.611,Grand Duchy of Luxembourg (Netherlands),Lussemburgo citta
+1820,6.16,49.87,Grand Duchy of Luxembourg (Netherlands),Diekirch
+1820,6.16,51.37,Kingdom of the Netherlands,Venlo
+1820,6.2,49.935,Grand Duchy of Luxembourg (Netherlands),Vianden
+1820,6.205,50.425,Kingdom of Prussia,Butgenbach
+1820,6.21,51.96,Kingdom of the Netherlands,Wehl
+1820,6.26,50.405,Kingdom of Prussia,Bullingen
+1820,6.27,50.46,Kingdom of Prussia,Elsenborn
+1820,6.34,49.555,Grand Duchy of Luxembourg (Netherlands),Remich
+1820,6.415,49.812,Grand Duchy of Luxembourg (Netherlands),Echternach
+1820,6.485,51.87,Kingdom of the Netherlands,Dinxperlo
+1820,6.56,52.99,Kingdom of the Netherlands,Assen
+1820,6.57,53.22,Kingdom of the Netherlands,Groninga
+1820,6.72,51.97,Kingdom of the Netherlands,Winterswijk
+1820,6.735,52.662,Kingdom of the Netherlands,Coevorden
+1820,6.88,52.22,Kingdom of the Netherlands,Enschede
+1820,6.9,52.78,Kingdom of the Netherlands,Emmen
+1820,6.995,52.262,Kingdom of the Netherlands,Losser
+1820,6.995,52.378,Kingdom of the Netherlands,Denekamp
+1820,7.2,53.18,Kingdom of the Netherlands,Bad Nieuweschans
+1825,2.66,51.07,Kingdom of the Netherlands,Furnes
+1825,2.73,50.855,Kingdom of the Netherlands,Poperinge
+1825,2.75,51.125,Kingdom of the Netherlands,Nieuport
+1825,2.825,50.784,Kingdom of the Netherlands,Kemmel
+1825,2.88,51.03,Kingdom of the Netherlands,Diksmuide est
+1825,2.885,50.85,Kingdom of the Netherlands,Ypres
+1825,2.905,50.765,Kingdom of the Netherlands,Messines
+1825,2.92,50.915,Kingdom of the Netherlands,Langemark
+1825,2.95,51.2,Kingdom of the Netherlands,Ostenda
+1825,3.22,51.21,Kingdom of the Netherlands,Bruges
+1825,3.26,50.83,Kingdom of the Netherlands,Courtrai
+1825,3.39,50.6,Kingdom of the Netherlands,Tournai
+1825,3.49,51.325,Kingdom of the Netherlands,Oostburg
+1825,3.62,51.5,Kingdom of the Netherlands,Middelburg
+1825,3.72,51.05,Kingdom of the Netherlands,Gand
+1825,3.84,51.31,Kingdom of the Netherlands,Terneuzen
+1825,3.95,50.45,Kingdom of the Netherlands,Mons
+1825,4.055,51.285,Kingdom of the Netherlands,Hulst
+1825,4.32,50.05,Kingdom of the Netherlands,Chimay
+1825,4.33,52.07,Kingdom of the Netherlands,L'Aia
+1825,4.35,50.85,Kingdom of the Netherlands,Bruxelles
+1825,4.43,51.21,Kingdom of the Netherlands,Anversa
+1825,4.44,50.41,Kingdom of the Netherlands,Charleroi
+1825,4.48,51.93,Kingdom of the Netherlands,Rotterdam
+1825,4.54,50.19,Kingdom of the Netherlands,Philippeville
+1825,4.65,52.38,Kingdom of the Netherlands,Haarlem
+1825,4.7,50.88,Kingdom of the Netherlands,Lovanio
+1825,4.78,51.59,Kingdom of the Netherlands,Breda
+1825,4.82,53.08,Kingdom of the Netherlands,Texel
+1825,4.87,50.46,Kingdom of the Netherlands,Namur
+1825,4.9,52.37,Kingdom of the Netherlands,Amsterdam
+1825,4.93,50.26,Kingdom of the Netherlands,Dinant
+1825,4.94,51.32,Kingdom of the Netherlands,Turnhout
+1825,5.07,49.8,Grand Duchy of Luxembourg (Netherlands),Bouillon
+1825,5.09,51.56,Kingdom of the Netherlands,Tilburg
+1825,5.12,52.09,Kingdom of the Netherlands,Utrecht
+1825,5.3,51.69,Kingdom of the Netherlands,'s-Hertogenbosch
+1825,5.31,51.23,Kingdom of the Netherlands,Lommel
+1825,5.32,51.285,Kingdom of the Netherlands,Luyksgestel
+1825,5.34,50.93,Kingdom of the Netherlands,Hasselt
+1825,5.435,49.84,Grand Duchy of Luxembourg (Netherlands),Neufchateau
+1825,5.48,51.44,Kingdom of the Netherlands,Eindhoven
+1825,5.53,49.57,Grand Duchy of Luxembourg (Netherlands),Virton
+1825,5.57,50.64,Kingdom of the Netherlands,Liegi
+1825,5.575,50.18,Grand Duchy of Luxembourg (Netherlands),La Roche
+1825,5.65,51.79,Kingdom of the Netherlands,Ravenstein
+1825,5.69,50.85,Kingdom of the Netherlands,Maastricht
+1825,5.71,51.25,Kingdom of the Netherlands,Weert
+1825,5.715,50.0,Grand Duchy of Luxembourg (Netherlands),Bastogne
+1825,5.75,50.885,Kingdom of the Netherlands,Meerssen
+1825,5.8,53.2,Kingdom of the Netherlands,Leeuwarden
+1825,5.81,49.685,Grand Duchy of Luxembourg (Netherlands),Arlon
+1825,5.85,51.835,Kingdom of the Netherlands,Nimega
+1825,5.855,51.0,Kingdom of the Netherlands,Sittard
+1825,5.86,50.49,Kingdom of the Netherlands,Spa
+1825,5.86,50.59,Kingdom of the Netherlands,Verviers
+1825,5.91,51.99,Kingdom of the Netherlands,Arnhem
+1825,5.92,50.725,Kingdom of the Netherlands,Homburg
+1825,5.93,50.395,Kingdom of the Netherlands,Stavelot
+1825,5.94,51.935,Kingdom of the Netherlands,Huissen
+1825,5.96,50.71,Kingdom of the Netherlands,Montzen
+1825,5.965,50.66,Kingdom of the Netherlands,Welkenraedt
+1825,5.975,50.885,Kingdom of the Netherlands,Heerlen
+1825,5.975,51.525,Kingdom of the Netherlands,Venray
+1825,5.975,51.695,Kingdom of the Netherlands,Gennep
+1825,5.985,49.51,Grand Duchy of Luxembourg (Netherlands),Esch
+1825,5.99,50.215,Grand Duchy of Luxembourg (Netherlands),Beho
+1825,5.99,51.19,Kingdom of the Netherlands,Roermond
+1825,6.01,50.773,Kingdom of the Netherlands,Vaals
+1825,6.03,50.055,Grand Duchy of Luxembourg (Netherlands),Clervaux
+1825,6.035,50.63,Kingdom of Prussia,Eupen
+1825,6.04,50.425,Kingdom of Prussia,Malmedy
+1825,6.055,50.866,Kingdom of the Netherlands,Kerkrade
+1825,6.072,49.622,Grand Duchy of Luxembourg (Netherlands),Strassen
+1825,6.075,51.93,Kingdom of the Netherlands,Zevenaar
+1825,6.09,52.51,Kingdom of the Netherlands,Zwolle
+1825,6.1,51.868,Kingdom of the Netherlands,Lobith
+1825,6.115,50.675,Kingdom of Prussia,Raeren
+1825,6.127,50.28,Kingdom of Prussia,Sankt Vith
+1825,6.132,49.611,Grand Duchy of Luxembourg (Netherlands),Lussemburgo citta
+1825,6.16,49.87,Grand Duchy of Luxembourg (Netherlands),Diekirch
+1825,6.16,51.37,Kingdom of the Netherlands,Venlo
+1825,6.2,49.935,Grand Duchy of Luxembourg (Netherlands),Vianden
+1825,6.205,50.425,Kingdom of Prussia,Butgenbach
+1825,6.21,51.96,Kingdom of the Netherlands,Wehl
+1825,6.26,50.405,Kingdom of Prussia,Bullingen
+1825,6.27,50.46,Kingdom of Prussia,Elsenborn
+1825,6.34,49.555,Grand Duchy of Luxembourg (Netherlands),Remich
+1825,6.415,49.812,Grand Duchy of Luxembourg (Netherlands),Echternach
+1825,6.485,51.87,Kingdom of the Netherlands,Dinxperlo
+1825,6.56,52.99,Kingdom of the Netherlands,Assen
+1825,6.57,53.22,Kingdom of the Netherlands,Groninga
+1825,6.72,51.97,Kingdom of the Netherlands,Winterswijk
+1825,6.735,52.662,Kingdom of the Netherlands,Coevorden
+1825,6.88,52.22,Kingdom of the Netherlands,Enschede
+1825,6.9,52.78,Kingdom of the Netherlands,Emmen
+1825,6.995,52.262,Kingdom of the Netherlands,Losser
+1825,6.995,52.378,Kingdom of the Netherlands,Denekamp
+1825,7.2,53.18,Kingdom of the Netherlands,Bad Nieuweschans
+1830,2.66,51.07,Belgium,Furnes
+1830,2.73,50.855,Belgium,Poperinge
+1830,2.75,51.125,Belgium,Nieuport
+1830,2.825,50.784,Belgium,Kemmel
+1830,2.88,51.03,Belgium,Diksmuide est
+1830,2.885,50.85,Belgium,Ypres
+1830,2.905,50.765,Belgium,Messines
+1830,2.92,50.915,Belgium,Langemark
+1830,2.95,51.2,Belgium,Ostenda
+1830,3.22,51.21,Belgium,Bruges
+1830,3.26,50.83,Belgium,Courtrai
+1830,3.39,50.6,Belgium,Tournai
+1830,3.49,51.325,Netherlands,Oostburg
+1830,3.62,51.5,Netherlands,Middelburg
+1830,3.72,51.05,Belgium,Gand
+1830,3.84,51.31,Netherlands,Terneuzen
+1830,3.95,50.45,Belgium,Mons
+1830,4.055,51.285,Netherlands,Hulst
+1830,4.32,50.05,Belgium,Chimay
+1830,4.33,52.07,Netherlands,L'Aia
+1830,4.35,50.85,Belgium,Bruxelles
+1830,4.43,51.21,Belgium,Anversa
+1830,4.44,50.41,Belgium,Charleroi
+1830,4.48,51.93,Netherlands,Rotterdam
+1830,4.54,50.19,Belgium,Philippeville
+1830,4.65,52.38,Netherlands,Haarlem
+1830,4.7,50.88,Belgium,Lovanio
+1830,4.78,51.59,Netherlands,Breda
+1830,4.82,53.08,Netherlands,Texel
+1830,4.87,50.46,Belgium,Namur
+1830,4.9,52.37,Netherlands,Amsterdam
+1830,4.93,50.26,Belgium,Dinant
+1830,4.94,51.32,Belgium,Turnhout
+1830,5.07,49.8,Belgium,Bouillon
+1830,5.09,51.56,Netherlands,Tilburg
+1830,5.12,52.09,Netherlands,Utrecht
+1830,5.3,51.69,Netherlands,'s-Hertogenbosch
+1830,5.31,51.23,Belgium,Lommel
+1830,5.32,51.285,Netherlands,Luyksgestel
+1830,5.34,50.93,Belgium,Hasselt
+1830,5.435,49.84,Belgium,Neufchateau
+1830,5.48,51.44,Netherlands,Eindhoven
+1830,5.53,49.57,Belgium,Virton
+1830,5.57,50.64,Belgium,Liegi
+1830,5.575,50.18,Belgium,La Roche
+1830,5.65,51.79,Netherlands,Ravenstein
+1830,5.69,50.85,Netherlands,Maastricht
+1830,5.71,51.25,Belgium,Weert
+1830,5.715,50.0,Belgium,Bastogne
+1830,5.75,50.885,Belgium,Meerssen
+1830,5.8,53.2,Netherlands,Leeuwarden
+1830,5.81,49.685,Belgium,Arlon
+1830,5.85,51.835,Netherlands,Nimega
+1830,5.855,51.0,Belgium,Sittard
+1830,5.86,50.49,Belgium,Spa
+1830,5.86,50.59,Belgium,Verviers
+1830,5.91,51.99,Netherlands,Arnhem
+1830,5.92,50.725,Belgium,Homburg
+1830,5.93,50.395,Belgium,Stavelot
+1830,5.94,51.935,Netherlands,Huissen
+1830,5.96,50.71,Belgium,Montzen
+1830,5.965,50.66,Belgium,Welkenraedt
+1830,5.975,50.885,Belgium,Heerlen
+1830,5.975,51.525,Belgium,Venray
+1830,5.975,51.695,Belgium,Gennep
+1830,5.985,49.51,Belgium,Esch
+1830,5.99,50.215,Belgium,Beho
+1830,5.99,51.19,Belgium,Roermond
+1830,6.01,50.773,Belgium,Vaals
+1830,6.03,50.055,Belgium,Clervaux
+1830,6.035,50.63,Kingdom of Prussia,Eupen
+1830,6.04,50.425,Kingdom of Prussia,Malmedy
+1830,6.055,50.866,Belgium,Kerkrade
+1830,6.072,49.622,Belgium,Strassen
+1830,6.075,51.93,Netherlands,Zevenaar
+1830,6.09,52.51,Netherlands,Zwolle
+1830,6.1,51.868,Netherlands,Lobith
+1830,6.115,50.675,Kingdom of Prussia,Raeren
+1830,6.127,50.28,Kingdom of Prussia,Sankt Vith
+1830,6.132,49.611,Grand Duchy of Luxembourg (Netherlands),Lussemburgo citta
+1830,6.16,49.87,Belgium,Diekirch
+1830,6.16,51.37,Belgium,Venlo
+1830,6.2,49.935,Belgium,Vianden
+1830,6.205,50.425,Kingdom of Prussia,Butgenbach
+1830,6.21,51.96,Netherlands,Wehl
+1830,6.26,50.405,Kingdom of Prussia,Bullingen
+1830,6.27,50.46,Kingdom of Prussia,Elsenborn
+1830,6.34,49.555,Belgium,Remich
+1830,6.415,49.812,Belgium,Echternach
+1830,6.485,51.87,Netherlands,Dinxperlo
+1830,6.56,52.99,Netherlands,Assen
+1830,6.57,53.22,Netherlands,Groninga
+1830,6.72,51.97,Netherlands,Winterswijk
+1830,6.735,52.662,Netherlands,Coevorden
+1830,6.88,52.22,Netherlands,Enschede
+1830,6.9,52.78,Netherlands,Emmen
+1830,6.995,52.262,Netherlands,Losser
+1830,6.995,52.378,Netherlands,Denekamp
+1830,7.2,53.18,Netherlands,Bad Nieuweschans
+1835,2.66,51.07,Belgium,Furnes
+1835,2.73,50.855,Belgium,Poperinge
+1835,2.75,51.125,Belgium,Nieuport
+1835,2.825,50.784,Belgium,Kemmel
+1835,2.88,51.03,Belgium,Diksmuide est
+1835,2.885,50.85,Belgium,Ypres
+1835,2.905,50.765,Belgium,Messines
+1835,2.92,50.915,Belgium,Langemark
+1835,2.95,51.2,Belgium,Ostenda
+1835,3.22,51.21,Belgium,Bruges
+1835,3.26,50.83,Belgium,Courtrai
+1835,3.39,50.6,Belgium,Tournai
+1835,3.49,51.325,Netherlands,Oostburg
+1835,3.62,51.5,Netherlands,Middelburg
+1835,3.72,51.05,Belgium,Gand
+1835,3.84,51.31,Netherlands,Terneuzen
+1835,3.95,50.45,Belgium,Mons
+1835,4.055,51.285,Netherlands,Hulst
+1835,4.32,50.05,Belgium,Chimay
+1835,4.33,52.07,Netherlands,L'Aia
+1835,4.35,50.85,Belgium,Bruxelles
+1835,4.43,51.21,Belgium,Anversa
+1835,4.44,50.41,Belgium,Charleroi
+1835,4.48,51.93,Netherlands,Rotterdam
+1835,4.54,50.19,Belgium,Philippeville
+1835,4.65,52.38,Netherlands,Haarlem
+1835,4.7,50.88,Belgium,Lovanio
+1835,4.78,51.59,Netherlands,Breda
+1835,4.82,53.08,Netherlands,Texel
+1835,4.87,50.46,Belgium,Namur
+1835,4.9,52.37,Netherlands,Amsterdam
+1835,4.93,50.26,Belgium,Dinant
+1835,4.94,51.32,Belgium,Turnhout
+1835,5.07,49.8,Belgium,Bouillon
+1835,5.09,51.56,Netherlands,Tilburg
+1835,5.12,52.09,Netherlands,Utrecht
+1835,5.3,51.69,Netherlands,'s-Hertogenbosch
+1835,5.31,51.23,Belgium,Lommel
+1835,5.32,51.285,Netherlands,Luyksgestel
+1835,5.34,50.93,Belgium,Hasselt
+1835,5.435,49.84,Belgium,Neufchateau
+1835,5.48,51.44,Netherlands,Eindhoven
+1835,5.53,49.57,Belgium,Virton
+1835,5.57,50.64,Belgium,Liegi
+1835,5.575,50.18,Belgium,La Roche
+1835,5.65,51.79,Netherlands,Ravenstein
+1835,5.69,50.85,Netherlands,Maastricht
+1835,5.71,51.25,Belgium,Weert
+1835,5.715,50.0,Belgium,Bastogne
+1835,5.75,50.885,Belgium,Meerssen
+1835,5.8,53.2,Netherlands,Leeuwarden
+1835,5.81,49.685,Belgium,Arlon
+1835,5.85,51.835,Netherlands,Nimega
+1835,5.855,51.0,Belgium,Sittard
+1835,5.86,50.49,Belgium,Spa
+1835,5.86,50.59,Belgium,Verviers
+1835,5.91,51.99,Netherlands,Arnhem
+1835,5.92,50.725,Belgium,Homburg
+1835,5.93,50.395,Belgium,Stavelot
+1835,5.94,51.935,Netherlands,Huissen
+1835,5.96,50.71,Belgium,Montzen
+1835,5.965,50.66,Belgium,Welkenraedt
+1835,5.975,50.885,Belgium,Heerlen
+1835,5.975,51.525,Belgium,Venray
+1835,5.975,51.695,Belgium,Gennep
+1835,5.985,49.51,Belgium,Esch
+1835,5.99,50.215,Belgium,Beho
+1835,5.99,51.19,Belgium,Roermond
+1835,6.01,50.773,Belgium,Vaals
+1835,6.03,50.055,Belgium,Clervaux
+1835,6.035,50.63,Kingdom of Prussia,Eupen
+1835,6.04,50.425,Kingdom of Prussia,Malmedy
+1835,6.055,50.866,Belgium,Kerkrade
+1835,6.072,49.622,Belgium,Strassen
+1835,6.075,51.93,Netherlands,Zevenaar
+1835,6.09,52.51,Netherlands,Zwolle
+1835,6.1,51.868,Netherlands,Lobith
+1835,6.115,50.675,Kingdom of Prussia,Raeren
+1835,6.127,50.28,Kingdom of Prussia,Sankt Vith
+1835,6.132,49.611,Grand Duchy of Luxembourg (Netherlands),Lussemburgo citta
+1835,6.16,49.87,Belgium,Diekirch
+1835,6.16,51.37,Belgium,Venlo
+1835,6.2,49.935,Belgium,Vianden
+1835,6.205,50.425,Kingdom of Prussia,Butgenbach
+1835,6.21,51.96,Netherlands,Wehl
+1835,6.26,50.405,Kingdom of Prussia,Bullingen
+1835,6.27,50.46,Kingdom of Prussia,Elsenborn
+1835,6.34,49.555,Belgium,Remich
+1835,6.415,49.812,Belgium,Echternach
+1835,6.485,51.87,Netherlands,Dinxperlo
+1835,6.56,52.99,Netherlands,Assen
+1835,6.57,53.22,Netherlands,Groninga
+1835,6.72,51.97,Netherlands,Winterswijk
+1835,6.735,52.662,Netherlands,Coevorden
+1835,6.88,52.22,Netherlands,Enschede
+1835,6.9,52.78,Netherlands,Emmen
+1835,6.995,52.262,Netherlands,Losser
+1835,6.995,52.378,Netherlands,Denekamp
+1835,7.2,53.18,Netherlands,Bad Nieuweschans
+1840,2.66,51.07,Belgium,Furnes
+1840,2.73,50.855,Belgium,Poperinge
+1840,2.75,51.125,Belgium,Nieuport
+1840,2.825,50.784,Belgium,Kemmel
+1840,2.88,51.03,Belgium,Diksmuide est
+1840,2.885,50.85,Belgium,Ypres
+1840,2.905,50.765,Belgium,Messines
+1840,2.92,50.915,Belgium,Langemark
+1840,2.95,51.2,Belgium,Ostenda
+1840,3.22,51.21,Belgium,Bruges
+1840,3.26,50.83,Belgium,Courtrai
+1840,3.39,50.6,Belgium,Tournai
+1840,3.49,51.325,Netherlands,Oostburg
+1840,3.62,51.5,Netherlands,Middelburg
+1840,3.72,51.05,Belgium,Gand
+1840,3.84,51.31,Netherlands,Terneuzen
+1840,3.95,50.45,Belgium,Mons
+1840,4.055,51.285,Netherlands,Hulst
+1840,4.32,50.05,Belgium,Chimay
+1840,4.33,52.07,Netherlands,L'Aia
+1840,4.35,50.85,Belgium,Bruxelles
+1840,4.43,51.21,Belgium,Anversa
+1840,4.44,50.41,Belgium,Charleroi
+1840,4.48,51.93,Netherlands,Rotterdam
+1840,4.54,50.19,Belgium,Philippeville
+1840,4.65,52.38,Netherlands,Haarlem
+1840,4.7,50.88,Belgium,Lovanio
+1840,4.78,51.59,Netherlands,Breda
+1840,4.82,53.08,Netherlands,Texel
+1840,4.87,50.46,Belgium,Namur
+1840,4.9,52.37,Netherlands,Amsterdam
+1840,4.93,50.26,Belgium,Dinant
+1840,4.94,51.32,Belgium,Turnhout
+1840,5.07,49.8,Belgium,Bouillon
+1840,5.09,51.56,Netherlands,Tilburg
+1840,5.12,52.09,Netherlands,Utrecht
+1840,5.3,51.69,Netherlands,'s-Hertogenbosch
+1840,5.31,51.23,Belgium,Lommel
+1840,5.32,51.285,Netherlands,Luyksgestel
+1840,5.34,50.93,Belgium,Hasselt
+1840,5.435,49.84,Belgium,Neufchateau
+1840,5.48,51.44,Netherlands,Eindhoven
+1840,5.53,49.57,Belgium,Virton
+1840,5.57,50.64,Belgium,Liegi
+1840,5.575,50.18,Belgium,La Roche
+1840,5.65,51.79,Netherlands,Ravenstein
+1840,5.69,50.85,Netherlands,Maastricht
+1840,5.71,51.25,Netherlands,Weert
+1840,5.715,50.0,Belgium,Bastogne
+1840,5.75,50.885,Netherlands,Meerssen
+1840,5.8,53.2,Netherlands,Leeuwarden
+1840,5.81,49.685,Belgium,Arlon
+1840,5.85,51.835,Netherlands,Nimega
+1840,5.855,51.0,Netherlands,Sittard
+1840,5.86,50.49,Belgium,Spa
+1840,5.86,50.59,Belgium,Verviers
+1840,5.91,51.99,Netherlands,Arnhem
+1840,5.92,50.725,Belgium,Homburg
+1840,5.93,50.395,Belgium,Stavelot
+1840,5.94,51.935,Netherlands,Huissen
+1840,5.96,50.71,Belgium,Montzen
+1840,5.965,50.66,Belgium,Welkenraedt
+1840,5.975,50.885,Netherlands,Heerlen
+1840,5.975,51.525,Netherlands,Venray
+1840,5.975,51.695,Netherlands,Gennep
+1840,5.985,49.51,Luxembourg,Esch
+1840,5.99,50.215,Belgium,Beho
+1840,5.99,51.19,Netherlands,Roermond
+1840,6.01,50.773,Netherlands,Vaals
+1840,6.03,50.055,Luxembourg,Clervaux
+1840,6.035,50.63,Kingdom of Prussia,Eupen
+1840,6.04,50.425,Kingdom of Prussia,Malmedy
+1840,6.055,50.866,Netherlands,Kerkrade
+1840,6.072,49.622,Luxembourg,Strassen
+1840,6.075,51.93,Netherlands,Zevenaar
+1840,6.09,52.51,Netherlands,Zwolle
+1840,6.1,51.868,Netherlands,Lobith
+1840,6.115,50.675,Kingdom of Prussia,Raeren
+1840,6.127,50.28,Kingdom of Prussia,Sankt Vith
+1840,6.132,49.611,Luxembourg,Lussemburgo citta
+1840,6.16,49.87,Luxembourg,Diekirch
+1840,6.16,51.37,Netherlands,Venlo
+1840,6.2,49.935,Luxembourg,Vianden
+1840,6.205,50.425,Kingdom of Prussia,Butgenbach
+1840,6.21,51.96,Netherlands,Wehl
+1840,6.26,50.405,Kingdom of Prussia,Bullingen
+1840,6.27,50.46,Kingdom of Prussia,Elsenborn
+1840,6.34,49.555,Luxembourg,Remich
+1840,6.415,49.812,Luxembourg,Echternach
+1840,6.485,51.87,Netherlands,Dinxperlo
+1840,6.56,52.99,Netherlands,Assen
+1840,6.57,53.22,Netherlands,Groninga
+1840,6.72,51.97,Netherlands,Winterswijk
+1840,6.735,52.662,Netherlands,Coevorden
+1840,6.88,52.22,Netherlands,Enschede
+1840,6.9,52.78,Netherlands,Emmen
+1840,6.995,52.262,Netherlands,Losser
+1840,6.995,52.378,Netherlands,Denekamp
+1840,7.2,53.18,Netherlands,Bad Nieuweschans
+1845,2.66,51.07,Belgium,Furnes
+1845,2.73,50.855,Belgium,Poperinge
+1845,2.75,51.125,Belgium,Nieuport
+1845,2.825,50.784,Belgium,Kemmel
+1845,2.88,51.03,Belgium,Diksmuide est
+1845,2.885,50.85,Belgium,Ypres
+1845,2.905,50.765,Belgium,Messines
+1845,2.92,50.915,Belgium,Langemark
+1845,2.95,51.2,Belgium,Ostenda
+1845,3.22,51.21,Belgium,Bruges
+1845,3.26,50.83,Belgium,Courtrai
+1845,3.39,50.6,Belgium,Tournai
+1845,3.49,51.325,Netherlands,Oostburg
+1845,3.62,51.5,Netherlands,Middelburg
+1845,3.72,51.05,Belgium,Gand
+1845,3.84,51.31,Netherlands,Terneuzen
+1845,3.95,50.45,Belgium,Mons
+1845,4.055,51.285,Netherlands,Hulst
+1845,4.32,50.05,Belgium,Chimay
+1845,4.33,52.07,Netherlands,L'Aia
+1845,4.35,50.85,Belgium,Bruxelles
+1845,4.43,51.21,Belgium,Anversa
+1845,4.44,50.41,Belgium,Charleroi
+1845,4.48,51.93,Netherlands,Rotterdam
+1845,4.54,50.19,Belgium,Philippeville
+1845,4.65,52.38,Netherlands,Haarlem
+1845,4.7,50.88,Belgium,Lovanio
+1845,4.78,51.59,Netherlands,Breda
+1845,4.82,53.08,Netherlands,Texel
+1845,4.87,50.46,Belgium,Namur
+1845,4.9,52.37,Netherlands,Amsterdam
+1845,4.93,50.26,Belgium,Dinant
+1845,4.94,51.32,Belgium,Turnhout
+1845,5.07,49.8,Belgium,Bouillon
+1845,5.09,51.56,Netherlands,Tilburg
+1845,5.12,52.09,Netherlands,Utrecht
+1845,5.3,51.69,Netherlands,'s-Hertogenbosch
+1845,5.31,51.23,Belgium,Lommel
+1845,5.32,51.285,Netherlands,Luyksgestel
+1845,5.34,50.93,Belgium,Hasselt
+1845,5.435,49.84,Belgium,Neufchateau
+1845,5.48,51.44,Netherlands,Eindhoven
+1845,5.53,49.57,Belgium,Virton
+1845,5.57,50.64,Belgium,Liegi
+1845,5.575,50.18,Belgium,La Roche
+1845,5.65,51.79,Netherlands,Ravenstein
+1845,5.69,50.85,Netherlands,Maastricht
+1845,5.71,51.25,Netherlands,Weert
+1845,5.715,50.0,Belgium,Bastogne
+1845,5.75,50.885,Netherlands,Meerssen
+1845,5.8,53.2,Netherlands,Leeuwarden
+1845,5.81,49.685,Belgium,Arlon
+1845,5.85,51.835,Netherlands,Nimega
+1845,5.855,51.0,Netherlands,Sittard
+1845,5.86,50.49,Belgium,Spa
+1845,5.86,50.59,Belgium,Verviers
+1845,5.91,51.99,Netherlands,Arnhem
+1845,5.92,50.725,Belgium,Homburg
+1845,5.93,50.395,Belgium,Stavelot
+1845,5.94,51.935,Netherlands,Huissen
+1845,5.96,50.71,Belgium,Montzen
+1845,5.965,50.66,Belgium,Welkenraedt
+1845,5.975,50.885,Netherlands,Heerlen
+1845,5.975,51.525,Netherlands,Venray
+1845,5.975,51.695,Netherlands,Gennep
+1845,5.985,49.51,Luxembourg,Esch
+1845,5.99,50.215,Belgium,Beho
+1845,5.99,51.19,Netherlands,Roermond
+1845,6.01,50.773,Netherlands,Vaals
+1845,6.03,50.055,Luxembourg,Clervaux
+1845,6.035,50.63,Kingdom of Prussia,Eupen
+1845,6.04,50.425,Kingdom of Prussia,Malmedy
+1845,6.055,50.866,Netherlands,Kerkrade
+1845,6.072,49.622,Luxembourg,Strassen
+1845,6.075,51.93,Netherlands,Zevenaar
+1845,6.09,52.51,Netherlands,Zwolle
+1845,6.1,51.868,Netherlands,Lobith
+1845,6.115,50.675,Kingdom of Prussia,Raeren
+1845,6.127,50.28,Kingdom of Prussia,Sankt Vith
+1845,6.132,49.611,Luxembourg,Lussemburgo citta
+1845,6.16,49.87,Luxembourg,Diekirch
+1845,6.16,51.37,Netherlands,Venlo
+1845,6.2,49.935,Luxembourg,Vianden
+1845,6.205,50.425,Kingdom of Prussia,Butgenbach
+1845,6.21,51.96,Netherlands,Wehl
+1845,6.26,50.405,Kingdom of Prussia,Bullingen
+1845,6.27,50.46,Kingdom of Prussia,Elsenborn
+1845,6.34,49.555,Luxembourg,Remich
+1845,6.415,49.812,Luxembourg,Echternach
+1845,6.485,51.87,Netherlands,Dinxperlo
+1845,6.56,52.99,Netherlands,Assen
+1845,6.57,53.22,Netherlands,Groninga
+1845,6.72,51.97,Netherlands,Winterswijk
+1845,6.735,52.662,Netherlands,Coevorden
+1845,6.88,52.22,Netherlands,Enschede
+1845,6.9,52.78,Netherlands,Emmen
+1845,6.995,52.262,Netherlands,Losser
+1845,6.995,52.378,Netherlands,Denekamp
+1845,7.2,53.18,Netherlands,Bad Nieuweschans
+1850,2.66,51.07,Belgium,Furnes
+1850,2.73,50.855,Belgium,Poperinge
+1850,2.75,51.125,Belgium,Nieuport
+1850,2.825,50.784,Belgium,Kemmel
+1850,2.88,51.03,Belgium,Diksmuide est
+1850,2.885,50.85,Belgium,Ypres
+1850,2.905,50.765,Belgium,Messines
+1850,2.92,50.915,Belgium,Langemark
+1850,2.95,51.2,Belgium,Ostenda
+1850,3.22,51.21,Belgium,Bruges
+1850,3.26,50.83,Belgium,Courtrai
+1850,3.39,50.6,Belgium,Tournai
+1850,3.49,51.325,Netherlands,Oostburg
+1850,3.62,51.5,Netherlands,Middelburg
+1850,3.72,51.05,Belgium,Gand
+1850,3.84,51.31,Netherlands,Terneuzen
+1850,3.95,50.45,Belgium,Mons
+1850,4.055,51.285,Netherlands,Hulst
+1850,4.32,50.05,Belgium,Chimay
+1850,4.33,52.07,Netherlands,L'Aia
+1850,4.35,50.85,Belgium,Bruxelles
+1850,4.43,51.21,Belgium,Anversa
+1850,4.44,50.41,Belgium,Charleroi
+1850,4.48,51.93,Netherlands,Rotterdam
+1850,4.54,50.19,Belgium,Philippeville
+1850,4.65,52.38,Netherlands,Haarlem
+1850,4.7,50.88,Belgium,Lovanio
+1850,4.78,51.59,Netherlands,Breda
+1850,4.82,53.08,Netherlands,Texel
+1850,4.87,50.46,Belgium,Namur
+1850,4.9,52.37,Netherlands,Amsterdam
+1850,4.93,50.26,Belgium,Dinant
+1850,4.94,51.32,Belgium,Turnhout
+1850,5.07,49.8,Belgium,Bouillon
+1850,5.09,51.56,Netherlands,Tilburg
+1850,5.12,52.09,Netherlands,Utrecht
+1850,5.3,51.69,Netherlands,'s-Hertogenbosch
+1850,5.31,51.23,Belgium,Lommel
+1850,5.32,51.285,Netherlands,Luyksgestel
+1850,5.34,50.93,Belgium,Hasselt
+1850,5.435,49.84,Belgium,Neufchateau
+1850,5.48,51.44,Netherlands,Eindhoven
+1850,5.53,49.57,Belgium,Virton
+1850,5.57,50.64,Belgium,Liegi
+1850,5.575,50.18,Belgium,La Roche
+1850,5.65,51.79,Netherlands,Ravenstein
+1850,5.69,50.85,Netherlands,Maastricht
+1850,5.71,51.25,Netherlands,Weert
+1850,5.715,50.0,Belgium,Bastogne
+1850,5.75,50.885,Netherlands,Meerssen
+1850,5.8,53.2,Netherlands,Leeuwarden
+1850,5.81,49.685,Belgium,Arlon
+1850,5.85,51.835,Netherlands,Nimega
+1850,5.855,51.0,Netherlands,Sittard
+1850,5.86,50.49,Belgium,Spa
+1850,5.86,50.59,Belgium,Verviers
+1850,5.905,51.005,Kingdom of Prussia,Selfkant (Tuddern)
+1850,5.91,51.99,Netherlands,Arnhem
+1850,5.92,50.725,Belgium,Homburg
+1850,5.93,50.395,Belgium,Stavelot
+1850,5.94,51.935,Netherlands,Huissen
+1850,5.96,50.71,Belgium,Montzen
+1850,5.965,50.66,Belgium,Welkenraedt
+1850,5.975,50.885,Netherlands,Heerlen
+1850,5.975,51.525,Netherlands,Venray
+1850,5.975,51.695,Netherlands,Gennep
+1850,5.985,49.51,Luxembourg,Esch
+1850,5.99,50.215,Belgium,Beho
+1850,5.99,51.19,Netherlands,Roermond
+1850,6.01,50.773,Netherlands,Vaals
+1850,6.03,50.055,Luxembourg,Clervaux
+1850,6.035,50.63,Kingdom of Prussia,Eupen
+1850,6.04,50.425,Kingdom of Prussia,Malmedy
+1850,6.055,50.866,Netherlands,Kerkrade
+1850,6.072,49.622,Luxembourg,Strassen
+1850,6.075,51.93,Netherlands,Zevenaar
+1850,6.09,50.775,Kingdom of Prussia,Aquisgrana
+1850,6.09,52.51,Netherlands,Zwolle
+1850,6.095,50.87,Kingdom of Prussia,Herzogenrath
+1850,6.1,51.06,Kingdom of Prussia,Heinsberg
+1850,6.1,51.868,Netherlands,Lobith
+1850,6.115,50.675,Kingdom of Prussia,Raeren
+1850,6.127,50.28,Kingdom of Prussia,Sankt Vith
+1850,6.132,49.611,Luxembourg,Lussemburgo citta
+1850,6.14,51.79,Kingdom of Prussia,Kleve
+1850,6.16,49.87,Luxembourg,Diekirch
+1850,6.16,51.37,Netherlands,Venlo
+1850,6.165,51.865,Kingdom of Prussia,Elten
+1850,6.2,49.935,Luxembourg,Vianden
+1850,6.2,50.645,Kingdom of Prussia,Roetgen
+1850,6.205,50.425,Kingdom of Prussia,Butgenbach
+1850,6.21,51.96,Netherlands,Wehl
+1850,6.225,50.52,Kingdom of Prussia,Kalterherberg
+1850,6.25,50.555,Kingdom of Prussia,Monschau
+1850,6.25,51.835,Kingdom of Prussia,Emmerich
+1850,6.26,50.405,Kingdom of Prussia,Bullingen
+1850,6.27,50.46,Kingdom of Prussia,Elsenborn
+1850,6.34,49.555,Luxembourg,Remich
+1850,6.415,49.812,Luxembourg,Echternach
+1850,6.485,51.87,Netherlands,Dinxperlo
+1850,6.56,52.99,Netherlands,Assen
+1850,6.57,53.22,Netherlands,Groninga
+1850,6.72,51.97,Netherlands,Winterswijk
+1850,6.735,52.662,Netherlands,Coevorden
+1850,6.88,52.22,Netherlands,Enschede
+1850,6.9,52.78,Netherlands,Emmen
+1850,6.995,52.262,Netherlands,Losser
+1850,6.995,52.378,Netherlands,Denekamp
+1850,7.03,52.212,Kingdom of Prussia,Gronau
+1850,7.07,52.435,Kingdom of Hanover,Nordhorn
+1850,7.16,52.3,Kingdom of Hanover,Bentheim
+1850,7.2,53.18,Netherlands,Bad Nieuweschans
+1855,2.66,51.07,Belgium,Furnes
+1855,2.73,50.855,Belgium,Poperinge
+1855,2.75,51.125,Belgium,Nieuport
+1855,2.825,50.784,Belgium,Kemmel
+1855,2.88,51.03,Belgium,Diksmuide est
+1855,2.885,50.85,Belgium,Ypres
+1855,2.905,50.765,Belgium,Messines
+1855,2.92,50.915,Belgium,Langemark
+1855,2.95,51.2,Belgium,Ostenda
+1855,3.22,51.21,Belgium,Bruges
+1855,3.26,50.83,Belgium,Courtrai
+1855,3.39,50.6,Belgium,Tournai
+1855,3.49,51.325,Netherlands,Oostburg
+1855,3.62,51.5,Netherlands,Middelburg
+1855,3.72,51.05,Belgium,Gand
+1855,3.84,51.31,Netherlands,Terneuzen
+1855,3.95,50.45,Belgium,Mons
+1855,4.055,51.285,Netherlands,Hulst
+1855,4.32,50.05,Belgium,Chimay
+1855,4.33,52.07,Netherlands,L'Aia
+1855,4.35,50.85,Belgium,Bruxelles
+1855,4.43,51.21,Belgium,Anversa
+1855,4.44,50.41,Belgium,Charleroi
+1855,4.48,51.93,Netherlands,Rotterdam
+1855,4.54,50.19,Belgium,Philippeville
+1855,4.65,52.38,Netherlands,Haarlem
+1855,4.7,50.88,Belgium,Lovanio
+1855,4.78,51.59,Netherlands,Breda
+1855,4.82,53.08,Netherlands,Texel
+1855,4.87,50.46,Belgium,Namur
+1855,4.9,52.37,Netherlands,Amsterdam
+1855,4.93,50.26,Belgium,Dinant
+1855,4.94,51.32,Belgium,Turnhout
+1855,5.07,49.8,Belgium,Bouillon
+1855,5.09,51.56,Netherlands,Tilburg
+1855,5.12,52.09,Netherlands,Utrecht
+1855,5.3,51.69,Netherlands,'s-Hertogenbosch
+1855,5.31,51.23,Belgium,Lommel
+1855,5.32,51.285,Netherlands,Luyksgestel
+1855,5.34,50.93,Belgium,Hasselt
+1855,5.435,49.84,Belgium,Neufchateau
+1855,5.48,51.44,Netherlands,Eindhoven
+1855,5.53,49.57,Belgium,Virton
+1855,5.57,50.64,Belgium,Liegi
+1855,5.575,50.18,Belgium,La Roche
+1855,5.65,51.79,Netherlands,Ravenstein
+1855,5.69,50.85,Netherlands,Maastricht
+1855,5.71,51.25,Netherlands,Weert
+1855,5.715,50.0,Belgium,Bastogne
+1855,5.75,50.885,Netherlands,Meerssen
+1855,5.8,53.2,Netherlands,Leeuwarden
+1855,5.81,49.685,Belgium,Arlon
+1855,5.85,51.835,Netherlands,Nimega
+1855,5.855,51.0,Netherlands,Sittard
+1855,5.86,50.49,Belgium,Spa
+1855,5.86,50.59,Belgium,Verviers
+1855,5.905,51.005,Kingdom of Prussia,Selfkant (Tuddern)
+1855,5.91,51.99,Netherlands,Arnhem
+1855,5.92,50.725,Belgium,Homburg
+1855,5.93,50.395,Belgium,Stavelot
+1855,5.94,51.935,Netherlands,Huissen
+1855,5.96,50.71,Belgium,Montzen
+1855,5.965,50.66,Belgium,Welkenraedt
+1855,5.975,50.885,Netherlands,Heerlen
+1855,5.975,51.525,Netherlands,Venray
+1855,5.975,51.695,Netherlands,Gennep
+1855,5.985,49.51,Luxembourg,Esch
+1855,5.99,50.215,Belgium,Beho
+1855,5.99,51.19,Netherlands,Roermond
+1855,6.01,50.773,Netherlands,Vaals
+1855,6.03,50.055,Luxembourg,Clervaux
+1855,6.035,50.63,Kingdom of Prussia,Eupen
+1855,6.04,50.425,Kingdom of Prussia,Malmedy
+1855,6.055,50.866,Netherlands,Kerkrade
+1855,6.072,49.622,Luxembourg,Strassen
+1855,6.075,51.93,Netherlands,Zevenaar
+1855,6.09,50.775,Kingdom of Prussia,Aquisgrana
+1855,6.09,52.51,Netherlands,Zwolle
+1855,6.095,50.87,Kingdom of Prussia,Herzogenrath
+1855,6.1,51.06,Kingdom of Prussia,Heinsberg
+1855,6.1,51.868,Netherlands,Lobith
+1855,6.115,50.675,Kingdom of Prussia,Raeren
+1855,6.127,50.28,Kingdom of Prussia,Sankt Vith
+1855,6.132,49.611,Luxembourg,Lussemburgo citta
+1855,6.14,51.79,Kingdom of Prussia,Kleve
+1855,6.16,49.87,Luxembourg,Diekirch
+1855,6.16,51.37,Netherlands,Venlo
+1855,6.165,51.865,Kingdom of Prussia,Elten
+1855,6.2,49.935,Luxembourg,Vianden
+1855,6.2,50.645,Kingdom of Prussia,Roetgen
+1855,6.205,50.425,Kingdom of Prussia,Butgenbach
+1855,6.21,51.96,Netherlands,Wehl
+1855,6.225,50.52,Kingdom of Prussia,Kalterherberg
+1855,6.25,50.555,Kingdom of Prussia,Monschau
+1855,6.25,51.835,Kingdom of Prussia,Emmerich
+1855,6.26,50.405,Kingdom of Prussia,Bullingen
+1855,6.27,50.46,Kingdom of Prussia,Elsenborn
+1855,6.34,49.555,Luxembourg,Remich
+1855,6.415,49.812,Luxembourg,Echternach
+1855,6.485,51.87,Netherlands,Dinxperlo
+1855,6.56,52.99,Netherlands,Assen
+1855,6.57,53.22,Netherlands,Groninga
+1855,6.72,51.97,Netherlands,Winterswijk
+1855,6.735,52.662,Netherlands,Coevorden
+1855,6.88,52.22,Netherlands,Enschede
+1855,6.9,52.78,Netherlands,Emmen
+1855,6.995,52.262,Netherlands,Losser
+1855,6.995,52.378,Netherlands,Denekamp
+1855,7.03,52.212,Kingdom of Prussia,Gronau
+1855,7.07,52.435,Kingdom of Hanover,Nordhorn
+1855,7.16,52.3,Kingdom of Hanover,Bentheim
+1855,7.2,53.18,Netherlands,Bad Nieuweschans
+1860,2.66,51.07,Belgium,Furnes
+1860,2.73,50.855,Belgium,Poperinge
+1860,2.75,51.125,Belgium,Nieuport
+1860,2.825,50.784,Belgium,Kemmel
+1860,2.88,51.03,Belgium,Diksmuide est
+1860,2.885,50.85,Belgium,Ypres
+1860,2.905,50.765,Belgium,Messines
+1860,2.92,50.915,Belgium,Langemark
+1860,2.95,51.2,Belgium,Ostenda
+1860,3.22,51.21,Belgium,Bruges
+1860,3.26,50.83,Belgium,Courtrai
+1860,3.39,50.6,Belgium,Tournai
+1860,3.49,51.325,Netherlands,Oostburg
+1860,3.62,51.5,Netherlands,Middelburg
+1860,3.72,51.05,Belgium,Gand
+1860,3.84,51.31,Netherlands,Terneuzen
+1860,3.95,50.45,Belgium,Mons
+1860,4.055,51.285,Netherlands,Hulst
+1860,4.32,50.05,Belgium,Chimay
+1860,4.33,52.07,Netherlands,L'Aia
+1860,4.35,50.85,Belgium,Bruxelles
+1860,4.43,51.21,Belgium,Anversa
+1860,4.44,50.41,Belgium,Charleroi
+1860,4.48,51.93,Netherlands,Rotterdam
+1860,4.54,50.19,Belgium,Philippeville
+1860,4.65,52.38,Netherlands,Haarlem
+1860,4.7,50.88,Belgium,Lovanio
+1860,4.78,51.59,Netherlands,Breda
+1860,4.82,53.08,Netherlands,Texel
+1860,4.87,50.46,Belgium,Namur
+1860,4.9,52.37,Netherlands,Amsterdam
+1860,4.93,50.26,Belgium,Dinant
+1860,4.94,51.32,Belgium,Turnhout
+1860,5.07,49.8,Belgium,Bouillon
+1860,5.09,51.56,Netherlands,Tilburg
+1860,5.12,52.09,Netherlands,Utrecht
+1860,5.3,51.69,Netherlands,'s-Hertogenbosch
+1860,5.31,51.23,Belgium,Lommel
+1860,5.32,51.285,Netherlands,Luyksgestel
+1860,5.34,50.93,Belgium,Hasselt
+1860,5.435,49.84,Belgium,Neufchateau
+1860,5.48,51.44,Netherlands,Eindhoven
+1860,5.53,49.57,Belgium,Virton
+1860,5.57,50.64,Belgium,Liegi
+1860,5.575,50.18,Belgium,La Roche
+1860,5.65,51.79,Netherlands,Ravenstein
+1860,5.69,50.85,Netherlands,Maastricht
+1860,5.71,51.25,Netherlands,Weert
+1860,5.715,50.0,Belgium,Bastogne
+1860,5.75,50.885,Netherlands,Meerssen
+1860,5.8,53.2,Netherlands,Leeuwarden
+1860,5.81,49.685,Belgium,Arlon
+1860,5.85,51.835,Netherlands,Nimega
+1860,5.855,51.0,Netherlands,Sittard
+1860,5.86,50.49,Belgium,Spa
+1860,5.86,50.59,Belgium,Verviers
+1860,5.905,51.005,Kingdom of Prussia,Selfkant (Tuddern)
+1860,5.91,51.99,Netherlands,Arnhem
+1860,5.92,50.725,Belgium,Homburg
+1860,5.93,50.395,Belgium,Stavelot
+1860,5.94,51.935,Netherlands,Huissen
+1860,5.96,50.71,Belgium,Montzen
+1860,5.965,50.66,Belgium,Welkenraedt
+1860,5.975,50.885,Netherlands,Heerlen
+1860,5.975,51.525,Netherlands,Venray
+1860,5.975,51.695,Netherlands,Gennep
+1860,5.985,49.51,Luxembourg,Esch
+1860,5.99,50.215,Belgium,Beho
+1860,5.99,51.19,Netherlands,Roermond
+1860,6.01,50.773,Netherlands,Vaals
+1860,6.03,50.055,Luxembourg,Clervaux
+1860,6.035,50.63,Kingdom of Prussia,Eupen
+1860,6.04,50.425,Kingdom of Prussia,Malmedy
+1860,6.055,50.866,Netherlands,Kerkrade
+1860,6.072,49.622,Luxembourg,Strassen
+1860,6.075,51.93,Netherlands,Zevenaar
+1860,6.09,50.775,Kingdom of Prussia,Aquisgrana
+1860,6.09,52.51,Netherlands,Zwolle
+1860,6.095,50.87,Kingdom of Prussia,Herzogenrath
+1860,6.1,51.06,Kingdom of Prussia,Heinsberg
+1860,6.1,51.868,Netherlands,Lobith
+1860,6.115,50.675,Kingdom of Prussia,Raeren
+1860,6.127,50.28,Kingdom of Prussia,Sankt Vith
+1860,6.132,49.611,Luxembourg,Lussemburgo citta
+1860,6.14,51.79,Kingdom of Prussia,Kleve
+1860,6.16,49.87,Luxembourg,Diekirch
+1860,6.16,51.37,Netherlands,Venlo
+1860,6.165,51.865,Kingdom of Prussia,Elten
+1860,6.2,49.935,Luxembourg,Vianden
+1860,6.2,50.645,Kingdom of Prussia,Roetgen
+1860,6.205,50.425,Kingdom of Prussia,Butgenbach
+1860,6.21,51.96,Netherlands,Wehl
+1860,6.225,50.52,Kingdom of Prussia,Kalterherberg
+1860,6.25,50.555,Kingdom of Prussia,Monschau
+1860,6.25,51.835,Kingdom of Prussia,Emmerich
+1860,6.26,50.405,Kingdom of Prussia,Bullingen
+1860,6.27,50.46,Kingdom of Prussia,Elsenborn
+1860,6.34,49.555,Luxembourg,Remich
+1860,6.415,49.812,Luxembourg,Echternach
+1860,6.485,51.87,Netherlands,Dinxperlo
+1860,6.56,52.99,Netherlands,Assen
+1860,6.57,53.22,Netherlands,Groninga
+1860,6.72,51.97,Netherlands,Winterswijk
+1860,6.735,52.662,Netherlands,Coevorden
+1860,6.88,52.22,Netherlands,Enschede
+1860,6.9,52.78,Netherlands,Emmen
+1860,6.995,52.262,Netherlands,Losser
+1860,6.995,52.378,Netherlands,Denekamp
+1860,7.03,52.212,Kingdom of Prussia,Gronau
+1860,7.07,52.435,Kingdom of Hanover,Nordhorn
+1860,7.16,52.3,Kingdom of Hanover,Bentheim
+1860,7.2,53.18,Netherlands,Bad Nieuweschans
+1865,2.66,51.07,Belgium,Furnes
+1865,2.73,50.855,Belgium,Poperinge
+1865,2.75,51.125,Belgium,Nieuport
+1865,2.825,50.784,Belgium,Kemmel
+1865,2.88,51.03,Belgium,Diksmuide est
+1865,2.885,50.85,Belgium,Ypres
+1865,2.905,50.765,Belgium,Messines
+1865,2.92,50.915,Belgium,Langemark
+1865,2.95,51.2,Belgium,Ostenda
+1865,3.22,51.21,Belgium,Bruges
+1865,3.26,50.83,Belgium,Courtrai
+1865,3.39,50.6,Belgium,Tournai
+1865,3.49,51.325,Netherlands,Oostburg
+1865,3.62,51.5,Netherlands,Middelburg
+1865,3.72,51.05,Belgium,Gand
+1865,3.84,51.31,Netherlands,Terneuzen
+1865,3.95,50.45,Belgium,Mons
+1865,4.055,51.285,Netherlands,Hulst
+1865,4.32,50.05,Belgium,Chimay
+1865,4.33,52.07,Netherlands,L'Aia
+1865,4.35,50.85,Belgium,Bruxelles
+1865,4.43,51.21,Belgium,Anversa
+1865,4.44,50.41,Belgium,Charleroi
+1865,4.48,51.93,Netherlands,Rotterdam
+1865,4.54,50.19,Belgium,Philippeville
+1865,4.65,52.38,Netherlands,Haarlem
+1865,4.7,50.88,Belgium,Lovanio
+1865,4.78,51.59,Netherlands,Breda
+1865,4.82,53.08,Netherlands,Texel
+1865,4.87,50.46,Belgium,Namur
+1865,4.9,52.37,Netherlands,Amsterdam
+1865,4.93,50.26,Belgium,Dinant
+1865,4.94,51.32,Belgium,Turnhout
+1865,5.07,49.8,Belgium,Bouillon
+1865,5.09,51.56,Netherlands,Tilburg
+1865,5.12,52.09,Netherlands,Utrecht
+1865,5.3,51.69,Netherlands,'s-Hertogenbosch
+1865,5.31,51.23,Belgium,Lommel
+1865,5.32,51.285,Netherlands,Luyksgestel
+1865,5.34,50.93,Belgium,Hasselt
+1865,5.435,49.84,Belgium,Neufchateau
+1865,5.48,51.44,Netherlands,Eindhoven
+1865,5.53,49.57,Belgium,Virton
+1865,5.57,50.64,Belgium,Liegi
+1865,5.575,50.18,Belgium,La Roche
+1865,5.65,51.79,Netherlands,Ravenstein
+1865,5.69,50.85,Netherlands,Maastricht
+1865,5.71,51.25,Netherlands,Weert
+1865,5.715,50.0,Belgium,Bastogne
+1865,5.75,50.885,Netherlands,Meerssen
+1865,5.8,53.2,Netherlands,Leeuwarden
+1865,5.81,49.685,Belgium,Arlon
+1865,5.85,51.835,Netherlands,Nimega
+1865,5.855,51.0,Netherlands,Sittard
+1865,5.86,50.49,Belgium,Spa
+1865,5.86,50.59,Belgium,Verviers
+1865,5.905,51.005,Kingdom of Prussia,Selfkant (Tuddern)
+1865,5.91,51.99,Netherlands,Arnhem
+1865,5.92,50.725,Belgium,Homburg
+1865,5.93,50.395,Belgium,Stavelot
+1865,5.94,51.935,Netherlands,Huissen
+1865,5.96,50.71,Belgium,Montzen
+1865,5.965,50.66,Belgium,Welkenraedt
+1865,5.975,50.885,Netherlands,Heerlen
+1865,5.975,51.525,Netherlands,Venray
+1865,5.975,51.695,Netherlands,Gennep
+1865,5.985,49.51,Luxembourg,Esch
+1865,5.99,50.215,Belgium,Beho
+1865,5.99,51.19,Netherlands,Roermond
+1865,6.01,50.773,Netherlands,Vaals
+1865,6.03,50.055,Luxembourg,Clervaux
+1865,6.035,50.63,Kingdom of Prussia,Eupen
+1865,6.04,50.425,Kingdom of Prussia,Malmedy
+1865,6.055,50.866,Netherlands,Kerkrade
+1865,6.072,49.622,Luxembourg,Strassen
+1865,6.075,51.93,Netherlands,Zevenaar
+1865,6.09,50.775,Kingdom of Prussia,Aquisgrana
+1865,6.09,52.51,Netherlands,Zwolle
+1865,6.095,50.87,Kingdom of Prussia,Herzogenrath
+1865,6.1,51.06,Kingdom of Prussia,Heinsberg
+1865,6.1,51.868,Netherlands,Lobith
+1865,6.115,50.675,Kingdom of Prussia,Raeren
+1865,6.127,50.28,Kingdom of Prussia,Sankt Vith
+1865,6.132,49.611,Luxembourg,Lussemburgo citta
+1865,6.14,51.79,Kingdom of Prussia,Kleve
+1865,6.16,49.87,Luxembourg,Diekirch
+1865,6.16,51.37,Netherlands,Venlo
+1865,6.165,51.865,Kingdom of Prussia,Elten
+1865,6.2,49.935,Luxembourg,Vianden
+1865,6.2,50.645,Kingdom of Prussia,Roetgen
+1865,6.205,50.425,Kingdom of Prussia,Butgenbach
+1865,6.21,51.96,Netherlands,Wehl
+1865,6.225,50.52,Kingdom of Prussia,Kalterherberg
+1865,6.25,50.555,Kingdom of Prussia,Monschau
+1865,6.25,51.835,Kingdom of Prussia,Emmerich
+1865,6.26,50.405,Kingdom of Prussia,Bullingen
+1865,6.27,50.46,Kingdom of Prussia,Elsenborn
+1865,6.34,49.555,Luxembourg,Remich
+1865,6.415,49.812,Luxembourg,Echternach
+1865,6.485,51.87,Netherlands,Dinxperlo
+1865,6.56,52.99,Netherlands,Assen
+1865,6.57,53.22,Netherlands,Groninga
+1865,6.72,51.97,Netherlands,Winterswijk
+1865,6.735,52.662,Netherlands,Coevorden
+1865,6.88,52.22,Netherlands,Enschede
+1865,6.9,52.78,Netherlands,Emmen
+1865,6.995,52.262,Netherlands,Losser
+1865,6.995,52.378,Netherlands,Denekamp
+1865,7.03,52.212,Kingdom of Prussia,Gronau
+1865,7.07,52.435,Kingdom of Hanover,Nordhorn
+1865,7.16,52.3,Kingdom of Hanover,Bentheim
+1865,7.2,53.18,Netherlands,Bad Nieuweschans
+1870,2.66,51.07,Belgium,Furnes
+1870,2.73,50.855,Belgium,Poperinge
+1870,2.75,51.125,Belgium,Nieuport
+1870,2.825,50.784,Belgium,Kemmel
+1870,2.88,51.03,Belgium,Diksmuide est
+1870,2.885,50.85,Belgium,Ypres
+1870,2.905,50.765,Belgium,Messines
+1870,2.92,50.915,Belgium,Langemark
+1870,2.95,51.2,Belgium,Ostenda
+1870,3.22,51.21,Belgium,Bruges
+1870,3.26,50.83,Belgium,Courtrai
+1870,3.39,50.6,Belgium,Tournai
+1870,3.49,51.325,Netherlands,Oostburg
+1870,3.62,51.5,Netherlands,Middelburg
+1870,3.72,51.05,Belgium,Gand
+1870,3.84,51.31,Netherlands,Terneuzen
+1870,3.95,50.45,Belgium,Mons
+1870,4.055,51.285,Netherlands,Hulst
+1870,4.32,50.05,Belgium,Chimay
+1870,4.33,52.07,Netherlands,L'Aia
+1870,4.35,50.85,Belgium,Bruxelles
+1870,4.43,51.21,Belgium,Anversa
+1870,4.44,50.41,Belgium,Charleroi
+1870,4.48,51.93,Netherlands,Rotterdam
+1870,4.54,50.19,Belgium,Philippeville
+1870,4.65,52.38,Netherlands,Haarlem
+1870,4.7,50.88,Belgium,Lovanio
+1870,4.78,51.59,Netherlands,Breda
+1870,4.82,53.08,Netherlands,Texel
+1870,4.87,50.46,Belgium,Namur
+1870,4.9,52.37,Netherlands,Amsterdam
+1870,4.93,50.26,Belgium,Dinant
+1870,4.94,51.32,Belgium,Turnhout
+1870,5.07,49.8,Belgium,Bouillon
+1870,5.09,51.56,Netherlands,Tilburg
+1870,5.12,52.09,Netherlands,Utrecht
+1870,5.3,51.69,Netherlands,'s-Hertogenbosch
+1870,5.31,51.23,Belgium,Lommel
+1870,5.32,51.285,Netherlands,Luyksgestel
+1870,5.34,50.93,Belgium,Hasselt
+1870,5.435,49.84,Belgium,Neufchateau
+1870,5.48,51.44,Netherlands,Eindhoven
+1870,5.53,49.57,Belgium,Virton
+1870,5.57,50.64,Belgium,Liegi
+1870,5.575,50.18,Belgium,La Roche
+1870,5.65,51.79,Netherlands,Ravenstein
+1870,5.69,50.85,Netherlands,Maastricht
+1870,5.71,51.25,Netherlands,Weert
+1870,5.715,50.0,Belgium,Bastogne
+1870,5.75,50.885,Netherlands,Meerssen
+1870,5.8,53.2,Netherlands,Leeuwarden
+1870,5.81,49.685,Belgium,Arlon
+1870,5.85,51.835,Netherlands,Nimega
+1870,5.855,51.0,Netherlands,Sittard
+1870,5.86,50.49,Belgium,Spa
+1870,5.86,50.59,Belgium,Verviers
+1870,5.905,51.005,North German Confederation,Selfkant (Tuddern)
+1870,5.91,51.99,Netherlands,Arnhem
+1870,5.92,50.725,Belgium,Homburg
+1870,5.93,50.395,Belgium,Stavelot
+1870,5.94,51.935,Netherlands,Huissen
+1870,5.96,50.71,Belgium,Montzen
+1870,5.965,50.66,Belgium,Welkenraedt
+1870,5.975,50.885,Netherlands,Heerlen
+1870,5.975,51.525,Netherlands,Venray
+1870,5.975,51.695,Netherlands,Gennep
+1870,5.985,49.51,Luxembourg,Esch
+1870,5.99,50.215,Belgium,Beho
+1870,5.99,51.19,Netherlands,Roermond
+1870,6.01,50.773,Netherlands,Vaals
+1870,6.03,50.055,Luxembourg,Clervaux
+1870,6.035,50.63,North German Confederation,Eupen
+1870,6.04,50.425,North German Confederation,Malmedy
+1870,6.055,50.866,Netherlands,Kerkrade
+1870,6.072,49.622,Luxembourg,Strassen
+1870,6.075,51.93,Netherlands,Zevenaar
+1870,6.09,50.775,North German Confederation,Aquisgrana
+1870,6.09,52.51,Netherlands,Zwolle
+1870,6.095,50.87,North German Confederation,Herzogenrath
+1870,6.1,51.06,North German Confederation,Heinsberg
+1870,6.1,51.868,Netherlands,Lobith
+1870,6.115,50.675,North German Confederation,Raeren
+1870,6.127,50.28,North German Confederation,Sankt Vith
+1870,6.132,49.611,Luxembourg,Lussemburgo citta
+1870,6.14,51.79,North German Confederation,Kleve
+1870,6.16,49.87,Luxembourg,Diekirch
+1870,6.16,51.37,Netherlands,Venlo
+1870,6.165,51.865,North German Confederation,Elten
+1870,6.2,49.935,Luxembourg,Vianden
+1870,6.2,50.645,North German Confederation,Roetgen
+1870,6.205,50.425,North German Confederation,Butgenbach
+1870,6.21,51.96,Netherlands,Wehl
+1870,6.225,50.52,North German Confederation,Kalterherberg
+1870,6.25,50.555,North German Confederation,Monschau
+1870,6.25,51.835,North German Confederation,Emmerich
+1870,6.26,50.405,North German Confederation,Bullingen
+1870,6.27,50.46,North German Confederation,Elsenborn
+1870,6.34,49.555,Luxembourg,Remich
+1870,6.415,49.812,Luxembourg,Echternach
+1870,6.485,51.87,Netherlands,Dinxperlo
+1870,6.56,52.99,Netherlands,Assen
+1870,6.57,53.22,Netherlands,Groninga
+1870,6.72,51.97,Netherlands,Winterswijk
+1870,6.735,52.662,Netherlands,Coevorden
+1870,6.88,52.22,Netherlands,Enschede
+1870,6.9,52.78,Netherlands,Emmen
+1870,6.995,52.262,Netherlands,Losser
+1870,6.995,52.378,Netherlands,Denekamp
+1870,7.03,52.212,North German Confederation,Gronau
+1870,7.07,52.435,North German Confederation,Nordhorn
+1870,7.16,52.3,North German Confederation,Bentheim
+1870,7.2,53.18,Netherlands,Bad Nieuweschans
+1875,2.66,51.07,Belgium,Furnes
+1875,2.73,50.855,Belgium,Poperinge
+1875,2.75,51.125,Belgium,Nieuport
+1875,2.825,50.784,Belgium,Kemmel
+1875,2.88,51.03,Belgium,Diksmuide est
+1875,2.885,50.85,Belgium,Ypres
+1875,2.905,50.765,Belgium,Messines
+1875,2.92,50.915,Belgium,Langemark
+1875,2.95,51.2,Belgium,Ostenda
+1875,3.22,51.21,Belgium,Bruges
+1875,3.26,50.83,Belgium,Courtrai
+1875,3.39,50.6,Belgium,Tournai
+1875,3.49,51.325,Netherlands,Oostburg
+1875,3.62,51.5,Netherlands,Middelburg
+1875,3.72,51.05,Belgium,Gand
+1875,3.84,51.31,Netherlands,Terneuzen
+1875,3.95,50.45,Belgium,Mons
+1875,4.055,51.285,Netherlands,Hulst
+1875,4.32,50.05,Belgium,Chimay
+1875,4.33,52.07,Netherlands,L'Aia
+1875,4.35,50.85,Belgium,Bruxelles
+1875,4.43,51.21,Belgium,Anversa
+1875,4.44,50.41,Belgium,Charleroi
+1875,4.48,51.93,Netherlands,Rotterdam
+1875,4.54,50.19,Belgium,Philippeville
+1875,4.65,52.38,Netherlands,Haarlem
+1875,4.7,50.88,Belgium,Lovanio
+1875,4.78,51.59,Netherlands,Breda
+1875,4.82,53.08,Netherlands,Texel
+1875,4.87,50.46,Belgium,Namur
+1875,4.9,52.37,Netherlands,Amsterdam
+1875,4.93,50.26,Belgium,Dinant
+1875,4.94,51.32,Belgium,Turnhout
+1875,5.07,49.8,Belgium,Bouillon
+1875,5.09,51.56,Netherlands,Tilburg
+1875,5.12,52.09,Netherlands,Utrecht
+1875,5.3,51.69,Netherlands,'s-Hertogenbosch
+1875,5.31,51.23,Belgium,Lommel
+1875,5.32,51.285,Netherlands,Luyksgestel
+1875,5.34,50.93,Belgium,Hasselt
+1875,5.435,49.84,Belgium,Neufchateau
+1875,5.48,51.44,Netherlands,Eindhoven
+1875,5.53,49.57,Belgium,Virton
+1875,5.57,50.64,Belgium,Liegi
+1875,5.575,50.18,Belgium,La Roche
+1875,5.65,51.79,Netherlands,Ravenstein
+1875,5.69,50.85,Netherlands,Maastricht
+1875,5.71,51.25,Netherlands,Weert
+1875,5.715,50.0,Belgium,Bastogne
+1875,5.75,50.885,Netherlands,Meerssen
+1875,5.8,53.2,Netherlands,Leeuwarden
+1875,5.81,49.685,Belgium,Arlon
+1875,5.85,51.835,Netherlands,Nimega
+1875,5.855,51.0,Netherlands,Sittard
+1875,5.86,50.49,Belgium,Spa
+1875,5.86,50.59,Belgium,Verviers
+1875,5.905,51.005,German Empire,Selfkant (Tuddern)
+1875,5.91,51.99,Netherlands,Arnhem
+1875,5.92,50.725,Belgium,Homburg
+1875,5.93,50.395,Belgium,Stavelot
+1875,5.94,51.935,Netherlands,Huissen
+1875,5.96,50.71,Belgium,Montzen
+1875,5.965,50.66,Belgium,Welkenraedt
+1875,5.975,50.885,Netherlands,Heerlen
+1875,5.975,51.525,Netherlands,Venray
+1875,5.975,51.695,Netherlands,Gennep
+1875,5.985,49.51,Luxembourg,Esch
+1875,5.99,50.215,Belgium,Beho
+1875,5.99,51.19,Netherlands,Roermond
+1875,6.01,50.773,Netherlands,Vaals
+1875,6.03,50.055,Luxembourg,Clervaux
+1875,6.035,50.63,German Empire,Eupen
+1875,6.04,50.425,German Empire,Malmedy
+1875,6.055,50.866,Netherlands,Kerkrade
+1875,6.072,49.622,Luxembourg,Strassen
+1875,6.075,51.93,Netherlands,Zevenaar
+1875,6.09,50.775,German Empire,Aquisgrana
+1875,6.09,52.51,Netherlands,Zwolle
+1875,6.095,50.87,German Empire,Herzogenrath
+1875,6.1,51.06,German Empire,Heinsberg
+1875,6.1,51.868,Netherlands,Lobith
+1875,6.115,50.675,German Empire,Raeren
+1875,6.127,50.28,German Empire,Sankt Vith
+1875,6.132,49.611,Luxembourg,Lussemburgo citta
+1875,6.14,51.79,German Empire,Kleve
+1875,6.16,49.87,Luxembourg,Diekirch
+1875,6.16,51.37,Netherlands,Venlo
+1875,6.165,51.865,German Empire,Elten
+1875,6.2,49.935,Luxembourg,Vianden
+1875,6.2,50.645,German Empire,Roetgen
+1875,6.205,50.425,German Empire,Butgenbach
+1875,6.21,51.96,Netherlands,Wehl
+1875,6.225,50.52,German Empire,Kalterherberg
+1875,6.25,50.555,German Empire,Monschau
+1875,6.25,51.835,German Empire,Emmerich
+1875,6.26,50.405,German Empire,Bullingen
+1875,6.27,50.46,German Empire,Elsenborn
+1875,6.34,49.555,Luxembourg,Remich
+1875,6.415,49.812,Luxembourg,Echternach
+1875,6.485,51.87,Netherlands,Dinxperlo
+1875,6.56,52.99,Netherlands,Assen
+1875,6.57,53.22,Netherlands,Groninga
+1875,6.72,51.97,Netherlands,Winterswijk
+1875,6.735,52.662,Netherlands,Coevorden
+1875,6.88,52.22,Netherlands,Enschede
+1875,6.9,52.78,Netherlands,Emmen
+1875,6.995,52.262,Netherlands,Losser
+1875,6.995,52.378,Netherlands,Denekamp
+1875,7.03,52.212,German Empire,Gronau
+1875,7.07,52.435,German Empire,Nordhorn
+1875,7.16,52.3,German Empire,Bentheim
+1875,7.2,53.18,Netherlands,Bad Nieuweschans
+1880,2.66,51.07,Belgium,Furnes
+1880,2.73,50.855,Belgium,Poperinge
+1880,2.75,51.125,Belgium,Nieuport
+1880,2.825,50.784,Belgium,Kemmel
+1880,2.88,51.03,Belgium,Diksmuide est
+1880,2.885,50.85,Belgium,Ypres
+1880,2.905,50.765,Belgium,Messines
+1880,2.92,50.915,Belgium,Langemark
+1880,2.95,51.2,Belgium,Ostenda
+1880,3.22,51.21,Belgium,Bruges
+1880,3.26,50.83,Belgium,Courtrai
+1880,3.39,50.6,Belgium,Tournai
+1880,3.49,51.325,Netherlands,Oostburg
+1880,3.62,51.5,Netherlands,Middelburg
+1880,3.72,51.05,Belgium,Gand
+1880,3.84,51.31,Netherlands,Terneuzen
+1880,3.95,50.45,Belgium,Mons
+1880,4.055,51.285,Netherlands,Hulst
+1880,4.32,50.05,Belgium,Chimay
+1880,4.33,52.07,Netherlands,L'Aia
+1880,4.35,50.85,Belgium,Bruxelles
+1880,4.43,51.21,Belgium,Anversa
+1880,4.44,50.41,Belgium,Charleroi
+1880,4.48,51.93,Netherlands,Rotterdam
+1880,4.54,50.19,Belgium,Philippeville
+1880,4.65,52.38,Netherlands,Haarlem
+1880,4.7,50.88,Belgium,Lovanio
+1880,4.78,51.59,Netherlands,Breda
+1880,4.82,53.08,Netherlands,Texel
+1880,4.87,50.46,Belgium,Namur
+1880,4.9,52.37,Netherlands,Amsterdam
+1880,4.93,50.26,Belgium,Dinant
+1880,4.94,51.32,Belgium,Turnhout
+1880,5.07,49.8,Belgium,Bouillon
+1880,5.09,51.56,Netherlands,Tilburg
+1880,5.12,52.09,Netherlands,Utrecht
+1880,5.3,51.69,Netherlands,'s-Hertogenbosch
+1880,5.31,51.23,Belgium,Lommel
+1880,5.32,51.285,Netherlands,Luyksgestel
+1880,5.34,50.93,Belgium,Hasselt
+1880,5.435,49.84,Belgium,Neufchateau
+1880,5.48,51.44,Netherlands,Eindhoven
+1880,5.53,49.57,Belgium,Virton
+1880,5.57,50.64,Belgium,Liegi
+1880,5.575,50.18,Belgium,La Roche
+1880,5.65,51.79,Netherlands,Ravenstein
+1880,5.69,50.85,Netherlands,Maastricht
+1880,5.71,51.25,Netherlands,Weert
+1880,5.715,50.0,Belgium,Bastogne
+1880,5.75,50.885,Netherlands,Meerssen
+1880,5.8,53.2,Netherlands,Leeuwarden
+1880,5.81,49.685,Belgium,Arlon
+1880,5.85,51.835,Netherlands,Nimega
+1880,5.855,51.0,Netherlands,Sittard
+1880,5.86,50.49,Belgium,Spa
+1880,5.86,50.59,Belgium,Verviers
+1880,5.905,51.005,German Empire,Selfkant (Tuddern)
+1880,5.91,51.99,Netherlands,Arnhem
+1880,5.92,50.725,Belgium,Homburg
+1880,5.93,50.395,Belgium,Stavelot
+1880,5.94,51.935,Netherlands,Huissen
+1880,5.96,50.71,Belgium,Montzen
+1880,5.965,50.66,Belgium,Welkenraedt
+1880,5.975,50.885,Netherlands,Heerlen
+1880,5.975,51.525,Netherlands,Venray
+1880,5.975,51.695,Netherlands,Gennep
+1880,5.985,49.51,Luxembourg,Esch
+1880,5.99,50.215,Belgium,Beho
+1880,5.99,51.19,Netherlands,Roermond
+1880,6.01,50.773,Netherlands,Vaals
+1880,6.03,50.055,Luxembourg,Clervaux
+1880,6.035,50.63,German Empire,Eupen
+1880,6.04,50.425,German Empire,Malmedy
+1880,6.055,50.866,Netherlands,Kerkrade
+1880,6.072,49.622,Luxembourg,Strassen
+1880,6.075,51.93,Netherlands,Zevenaar
+1880,6.09,50.775,German Empire,Aquisgrana
+1880,6.09,52.51,Netherlands,Zwolle
+1880,6.095,50.87,German Empire,Herzogenrath
+1880,6.1,51.06,German Empire,Heinsberg
+1880,6.1,51.868,Netherlands,Lobith
+1880,6.115,50.675,German Empire,Raeren
+1880,6.127,50.28,German Empire,Sankt Vith
+1880,6.132,49.611,Luxembourg,Lussemburgo citta
+1880,6.14,51.79,German Empire,Kleve
+1880,6.16,49.87,Luxembourg,Diekirch
+1880,6.16,51.37,Netherlands,Venlo
+1880,6.165,51.865,German Empire,Elten
+1880,6.2,49.935,Luxembourg,Vianden
+1880,6.2,50.645,German Empire,Roetgen
+1880,6.205,50.425,German Empire,Butgenbach
+1880,6.21,51.96,Netherlands,Wehl
+1880,6.225,50.52,German Empire,Kalterherberg
+1880,6.25,50.555,German Empire,Monschau
+1880,6.25,51.835,German Empire,Emmerich
+1880,6.26,50.405,German Empire,Bullingen
+1880,6.27,50.46,German Empire,Elsenborn
+1880,6.34,49.555,Luxembourg,Remich
+1880,6.415,49.812,Luxembourg,Echternach
+1880,6.485,51.87,Netherlands,Dinxperlo
+1880,6.56,52.99,Netherlands,Assen
+1880,6.57,53.22,Netherlands,Groninga
+1880,6.72,51.97,Netherlands,Winterswijk
+1880,6.735,52.662,Netherlands,Coevorden
+1880,6.88,52.22,Netherlands,Enschede
+1880,6.9,52.78,Netherlands,Emmen
+1880,6.995,52.262,Netherlands,Losser
+1880,6.995,52.378,Netherlands,Denekamp
+1880,7.03,52.212,German Empire,Gronau
+1880,7.07,52.435,German Empire,Nordhorn
+1880,7.16,52.3,German Empire,Bentheim
+1880,7.2,53.18,Netherlands,Bad Nieuweschans
+1885,2.66,51.07,Belgium,Furnes
+1885,2.73,50.855,Belgium,Poperinge
+1885,2.75,51.125,Belgium,Nieuport
+1885,2.825,50.784,Belgium,Kemmel
+1885,2.88,51.03,Belgium,Diksmuide est
+1885,2.885,50.85,Belgium,Ypres
+1885,2.905,50.765,Belgium,Messines
+1885,2.92,50.915,Belgium,Langemark
+1885,2.95,51.2,Belgium,Ostenda
+1885,3.22,51.21,Belgium,Bruges
+1885,3.26,50.83,Belgium,Courtrai
+1885,3.39,50.6,Belgium,Tournai
+1885,3.49,51.325,Netherlands,Oostburg
+1885,3.62,51.5,Netherlands,Middelburg
+1885,3.72,51.05,Belgium,Gand
+1885,3.84,51.31,Netherlands,Terneuzen
+1885,3.95,50.45,Belgium,Mons
+1885,4.055,51.285,Netherlands,Hulst
+1885,4.32,50.05,Belgium,Chimay
+1885,4.33,52.07,Netherlands,L'Aia
+1885,4.35,50.85,Belgium,Bruxelles
+1885,4.43,51.21,Belgium,Anversa
+1885,4.44,50.41,Belgium,Charleroi
+1885,4.48,51.93,Netherlands,Rotterdam
+1885,4.54,50.19,Belgium,Philippeville
+1885,4.65,52.38,Netherlands,Haarlem
+1885,4.7,50.88,Belgium,Lovanio
+1885,4.78,51.59,Netherlands,Breda
+1885,4.82,53.08,Netherlands,Texel
+1885,4.87,50.46,Belgium,Namur
+1885,4.9,52.37,Netherlands,Amsterdam
+1885,4.93,50.26,Belgium,Dinant
+1885,4.94,51.32,Belgium,Turnhout
+1885,5.07,49.8,Belgium,Bouillon
+1885,5.09,51.56,Netherlands,Tilburg
+1885,5.12,52.09,Netherlands,Utrecht
+1885,5.3,51.69,Netherlands,'s-Hertogenbosch
+1885,5.31,51.23,Belgium,Lommel
+1885,5.32,51.285,Netherlands,Luyksgestel
+1885,5.34,50.93,Belgium,Hasselt
+1885,5.435,49.84,Belgium,Neufchateau
+1885,5.48,51.44,Netherlands,Eindhoven
+1885,5.53,49.57,Belgium,Virton
+1885,5.57,50.64,Belgium,Liegi
+1885,5.575,50.18,Belgium,La Roche
+1885,5.65,51.79,Netherlands,Ravenstein
+1885,5.69,50.85,Netherlands,Maastricht
+1885,5.71,51.25,Netherlands,Weert
+1885,5.715,50.0,Belgium,Bastogne
+1885,5.75,50.885,Netherlands,Meerssen
+1885,5.8,53.2,Netherlands,Leeuwarden
+1885,5.81,49.685,Belgium,Arlon
+1885,5.85,51.835,Netherlands,Nimega
+1885,5.855,51.0,Netherlands,Sittard
+1885,5.86,50.49,Belgium,Spa
+1885,5.86,50.59,Belgium,Verviers
+1885,5.905,51.005,German Empire,Selfkant (Tuddern)
+1885,5.91,51.99,Netherlands,Arnhem
+1885,5.92,50.725,Belgium,Homburg
+1885,5.93,50.395,Belgium,Stavelot
+1885,5.94,51.935,Netherlands,Huissen
+1885,5.96,50.71,Belgium,Montzen
+1885,5.965,50.66,Belgium,Welkenraedt
+1885,5.975,50.885,Netherlands,Heerlen
+1885,5.975,51.525,Netherlands,Venray
+1885,5.975,51.695,Netherlands,Gennep
+1885,5.985,49.51,Luxembourg,Esch
+1885,5.99,50.215,Belgium,Beho
+1885,5.99,51.19,Netherlands,Roermond
+1885,6.01,50.773,Netherlands,Vaals
+1885,6.03,50.055,Luxembourg,Clervaux
+1885,6.035,50.63,German Empire,Eupen
+1885,6.04,50.425,German Empire,Malmedy
+1885,6.055,50.866,Netherlands,Kerkrade
+1885,6.072,49.622,Luxembourg,Strassen
+1885,6.075,51.93,Netherlands,Zevenaar
+1885,6.09,50.775,German Empire,Aquisgrana
+1885,6.09,52.51,Netherlands,Zwolle
+1885,6.095,50.87,German Empire,Herzogenrath
+1885,6.1,51.06,German Empire,Heinsberg
+1885,6.1,51.868,Netherlands,Lobith
+1885,6.115,50.675,German Empire,Raeren
+1885,6.127,50.28,German Empire,Sankt Vith
+1885,6.132,49.611,Luxembourg,Lussemburgo citta
+1885,6.14,51.79,German Empire,Kleve
+1885,6.16,49.87,Luxembourg,Diekirch
+1885,6.16,51.37,Netherlands,Venlo
+1885,6.165,51.865,German Empire,Elten
+1885,6.2,49.935,Luxembourg,Vianden
+1885,6.2,50.645,German Empire,Roetgen
+1885,6.205,50.425,German Empire,Butgenbach
+1885,6.21,51.96,Netherlands,Wehl
+1885,6.225,50.52,German Empire,Kalterherberg
+1885,6.25,50.555,German Empire,Monschau
+1885,6.25,51.835,German Empire,Emmerich
+1885,6.26,50.405,German Empire,Bullingen
+1885,6.27,50.46,German Empire,Elsenborn
+1885,6.34,49.555,Luxembourg,Remich
+1885,6.415,49.812,Luxembourg,Echternach
+1885,6.485,51.87,Netherlands,Dinxperlo
+1885,6.56,52.99,Netherlands,Assen
+1885,6.57,53.22,Netherlands,Groninga
+1885,6.72,51.97,Netherlands,Winterswijk
+1885,6.735,52.662,Netherlands,Coevorden
+1885,6.88,52.22,Netherlands,Enschede
+1885,6.9,52.78,Netherlands,Emmen
+1885,6.995,52.262,Netherlands,Losser
+1885,6.995,52.378,Netherlands,Denekamp
+1885,7.03,52.212,German Empire,Gronau
+1885,7.07,52.435,German Empire,Nordhorn
+1885,7.16,52.3,German Empire,Bentheim
+1885,7.2,53.18,Netherlands,Bad Nieuweschans
+1890,2.66,51.07,Belgium,Furnes
+1890,2.73,50.855,Belgium,Poperinge
+1890,2.75,51.125,Belgium,Nieuport
+1890,2.825,50.784,Belgium,Kemmel
+1890,2.88,51.03,Belgium,Diksmuide est
+1890,2.885,50.85,Belgium,Ypres
+1890,2.905,50.765,Belgium,Messines
+1890,2.92,50.915,Belgium,Langemark
+1890,2.95,51.2,Belgium,Ostenda
+1890,3.22,51.21,Belgium,Bruges
+1890,3.26,50.83,Belgium,Courtrai
+1890,3.39,50.6,Belgium,Tournai
+1890,3.49,51.325,Netherlands,Oostburg
+1890,3.62,51.5,Netherlands,Middelburg
+1890,3.72,51.05,Belgium,Gand
+1890,3.84,51.31,Netherlands,Terneuzen
+1890,3.95,50.45,Belgium,Mons
+1890,4.055,51.285,Netherlands,Hulst
+1890,4.32,50.05,Belgium,Chimay
+1890,4.33,52.07,Netherlands,L'Aia
+1890,4.35,50.85,Belgium,Bruxelles
+1890,4.43,51.21,Belgium,Anversa
+1890,4.44,50.41,Belgium,Charleroi
+1890,4.48,51.93,Netherlands,Rotterdam
+1890,4.54,50.19,Belgium,Philippeville
+1890,4.65,52.38,Netherlands,Haarlem
+1890,4.7,50.88,Belgium,Lovanio
+1890,4.78,51.59,Netherlands,Breda
+1890,4.82,53.08,Netherlands,Texel
+1890,4.87,50.46,Belgium,Namur
+1890,4.9,52.37,Netherlands,Amsterdam
+1890,4.93,50.26,Belgium,Dinant
+1890,4.94,51.32,Belgium,Turnhout
+1890,5.07,49.8,Belgium,Bouillon
+1890,5.09,51.56,Netherlands,Tilburg
+1890,5.12,52.09,Netherlands,Utrecht
+1890,5.3,51.69,Netherlands,'s-Hertogenbosch
+1890,5.31,51.23,Belgium,Lommel
+1890,5.32,51.285,Netherlands,Luyksgestel
+1890,5.34,50.93,Belgium,Hasselt
+1890,5.435,49.84,Belgium,Neufchateau
+1890,5.48,51.44,Netherlands,Eindhoven
+1890,5.53,49.57,Belgium,Virton
+1890,5.57,50.64,Belgium,Liegi
+1890,5.575,50.18,Belgium,La Roche
+1890,5.65,51.79,Netherlands,Ravenstein
+1890,5.69,50.85,Netherlands,Maastricht
+1890,5.71,51.25,Netherlands,Weert
+1890,5.715,50.0,Belgium,Bastogne
+1890,5.75,50.885,Netherlands,Meerssen
+1890,5.8,53.2,Netherlands,Leeuwarden
+1890,5.81,49.685,Belgium,Arlon
+1890,5.85,51.835,Netherlands,Nimega
+1890,5.855,51.0,Netherlands,Sittard
+1890,5.86,50.49,Belgium,Spa
+1890,5.86,50.59,Belgium,Verviers
+1890,5.905,51.005,German Empire,Selfkant (Tuddern)
+1890,5.91,51.99,Netherlands,Arnhem
+1890,5.92,50.725,Belgium,Homburg
+1890,5.93,50.395,Belgium,Stavelot
+1890,5.94,51.935,Netherlands,Huissen
+1890,5.96,50.71,Belgium,Montzen
+1890,5.965,50.66,Belgium,Welkenraedt
+1890,5.975,50.885,Netherlands,Heerlen
+1890,5.975,51.525,Netherlands,Venray
+1890,5.975,51.695,Netherlands,Gennep
+1890,5.985,49.51,Luxembourg,Esch
+1890,5.99,50.215,Belgium,Beho
+1890,5.99,51.19,Netherlands,Roermond
+1890,6.01,50.773,Netherlands,Vaals
+1890,6.03,50.055,Luxembourg,Clervaux
+1890,6.035,50.63,German Empire,Eupen
+1890,6.04,50.425,German Empire,Malmedy
+1890,6.055,50.866,Netherlands,Kerkrade
+1890,6.072,49.622,Luxembourg,Strassen
+1890,6.075,51.93,Netherlands,Zevenaar
+1890,6.09,50.775,German Empire,Aquisgrana
+1890,6.09,52.51,Netherlands,Zwolle
+1890,6.095,50.87,German Empire,Herzogenrath
+1890,6.1,51.06,German Empire,Heinsberg
+1890,6.1,51.868,Netherlands,Lobith
+1890,6.115,50.675,German Empire,Raeren
+1890,6.127,50.28,German Empire,Sankt Vith
+1890,6.132,49.611,Luxembourg,Lussemburgo citta
+1890,6.14,51.79,German Empire,Kleve
+1890,6.16,49.87,Luxembourg,Diekirch
+1890,6.16,51.37,Netherlands,Venlo
+1890,6.165,51.865,German Empire,Elten
+1890,6.2,49.935,Luxembourg,Vianden
+1890,6.2,50.645,German Empire,Roetgen
+1890,6.205,50.425,German Empire,Butgenbach
+1890,6.21,51.96,Netherlands,Wehl
+1890,6.225,50.52,German Empire,Kalterherberg
+1890,6.25,50.555,German Empire,Monschau
+1890,6.25,51.835,German Empire,Emmerich
+1890,6.26,50.405,German Empire,Bullingen
+1890,6.27,50.46,German Empire,Elsenborn
+1890,6.34,49.555,Luxembourg,Remich
+1890,6.415,49.812,Luxembourg,Echternach
+1890,6.485,51.87,Netherlands,Dinxperlo
+1890,6.56,52.99,Netherlands,Assen
+1890,6.57,53.22,Netherlands,Groninga
+1890,6.72,51.97,Netherlands,Winterswijk
+1890,6.735,52.662,Netherlands,Coevorden
+1890,6.88,52.22,Netherlands,Enschede
+1890,6.9,52.78,Netherlands,Emmen
+1890,6.995,52.262,Netherlands,Losser
+1890,6.995,52.378,Netherlands,Denekamp
+1890,7.03,52.212,German Empire,Gronau
+1890,7.07,52.435,German Empire,Nordhorn
+1890,7.16,52.3,German Empire,Bentheim
+1890,7.2,53.18,Netherlands,Bad Nieuweschans
+1895,2.66,51.07,Belgium,Furnes
+1895,2.73,50.855,Belgium,Poperinge
+1895,2.75,51.125,Belgium,Nieuport
+1895,2.825,50.784,Belgium,Kemmel
+1895,2.88,51.03,Belgium,Diksmuide est
+1895,2.885,50.85,Belgium,Ypres
+1895,2.905,50.765,Belgium,Messines
+1895,2.92,50.915,Belgium,Langemark
+1895,2.95,51.2,Belgium,Ostenda
+1895,3.22,51.21,Belgium,Bruges
+1895,3.26,50.83,Belgium,Courtrai
+1895,3.39,50.6,Belgium,Tournai
+1895,3.49,51.325,Netherlands,Oostburg
+1895,3.62,51.5,Netherlands,Middelburg
+1895,3.72,51.05,Belgium,Gand
+1895,3.84,51.31,Netherlands,Terneuzen
+1895,3.95,50.45,Belgium,Mons
+1895,4.055,51.285,Netherlands,Hulst
+1895,4.32,50.05,Belgium,Chimay
+1895,4.33,52.07,Netherlands,L'Aia
+1895,4.35,50.85,Belgium,Bruxelles
+1895,4.43,51.21,Belgium,Anversa
+1895,4.44,50.41,Belgium,Charleroi
+1895,4.48,51.93,Netherlands,Rotterdam
+1895,4.54,50.19,Belgium,Philippeville
+1895,4.65,52.38,Netherlands,Haarlem
+1895,4.7,50.88,Belgium,Lovanio
+1895,4.78,51.59,Netherlands,Breda
+1895,4.82,53.08,Netherlands,Texel
+1895,4.87,50.46,Belgium,Namur
+1895,4.9,52.37,Netherlands,Amsterdam
+1895,4.93,50.26,Belgium,Dinant
+1895,4.94,51.32,Belgium,Turnhout
+1895,5.07,49.8,Belgium,Bouillon
+1895,5.09,51.56,Netherlands,Tilburg
+1895,5.12,52.09,Netherlands,Utrecht
+1895,5.3,51.69,Netherlands,'s-Hertogenbosch
+1895,5.31,51.23,Belgium,Lommel
+1895,5.32,51.285,Netherlands,Luyksgestel
+1895,5.34,50.93,Belgium,Hasselt
+1895,5.435,49.84,Belgium,Neufchateau
+1895,5.48,51.44,Netherlands,Eindhoven
+1895,5.53,49.57,Belgium,Virton
+1895,5.57,50.64,Belgium,Liegi
+1895,5.575,50.18,Belgium,La Roche
+1895,5.65,51.79,Netherlands,Ravenstein
+1895,5.69,50.85,Netherlands,Maastricht
+1895,5.71,51.25,Netherlands,Weert
+1895,5.715,50.0,Belgium,Bastogne
+1895,5.75,50.885,Netherlands,Meerssen
+1895,5.8,53.2,Netherlands,Leeuwarden
+1895,5.81,49.685,Belgium,Arlon
+1895,5.85,51.835,Netherlands,Nimega
+1895,5.855,51.0,Netherlands,Sittard
+1895,5.86,50.49,Belgium,Spa
+1895,5.86,50.59,Belgium,Verviers
+1895,5.905,51.005,German Empire,Selfkant (Tuddern)
+1895,5.91,51.99,Netherlands,Arnhem
+1895,5.92,50.725,Belgium,Homburg
+1895,5.93,50.395,Belgium,Stavelot
+1895,5.94,51.935,Netherlands,Huissen
+1895,5.96,50.71,Belgium,Montzen
+1895,5.965,50.66,Belgium,Welkenraedt
+1895,5.975,50.885,Netherlands,Heerlen
+1895,5.975,51.525,Netherlands,Venray
+1895,5.975,51.695,Netherlands,Gennep
+1895,5.985,49.51,Luxembourg,Esch
+1895,5.99,50.215,Belgium,Beho
+1895,5.99,51.19,Netherlands,Roermond
+1895,6.01,50.773,Netherlands,Vaals
+1895,6.03,50.055,Luxembourg,Clervaux
+1895,6.035,50.63,German Empire,Eupen
+1895,6.04,50.425,German Empire,Malmedy
+1895,6.055,50.866,Netherlands,Kerkrade
+1895,6.072,49.622,Luxembourg,Strassen
+1895,6.075,51.93,Netherlands,Zevenaar
+1895,6.09,50.775,German Empire,Aquisgrana
+1895,6.09,52.51,Netherlands,Zwolle
+1895,6.095,50.87,German Empire,Herzogenrath
+1895,6.1,51.06,German Empire,Heinsberg
+1895,6.1,51.868,Netherlands,Lobith
+1895,6.115,50.675,German Empire,Raeren
+1895,6.127,50.28,German Empire,Sankt Vith
+1895,6.132,49.611,Luxembourg,Lussemburgo citta
+1895,6.14,51.79,German Empire,Kleve
+1895,6.16,49.87,Luxembourg,Diekirch
+1895,6.16,51.37,Netherlands,Venlo
+1895,6.165,51.865,German Empire,Elten
+1895,6.2,49.935,Luxembourg,Vianden
+1895,6.2,50.645,German Empire,Roetgen
+1895,6.205,50.425,German Empire,Butgenbach
+1895,6.21,51.96,Netherlands,Wehl
+1895,6.225,50.52,German Empire,Kalterherberg
+1895,6.25,50.555,German Empire,Monschau
+1895,6.25,51.835,German Empire,Emmerich
+1895,6.26,50.405,German Empire,Bullingen
+1895,6.27,50.46,German Empire,Elsenborn
+1895,6.34,49.555,Luxembourg,Remich
+1895,6.415,49.812,Luxembourg,Echternach
+1895,6.485,51.87,Netherlands,Dinxperlo
+1895,6.56,52.99,Netherlands,Assen
+1895,6.57,53.22,Netherlands,Groninga
+1895,6.72,51.97,Netherlands,Winterswijk
+1895,6.735,52.662,Netherlands,Coevorden
+1895,6.88,52.22,Netherlands,Enschede
+1895,6.9,52.78,Netherlands,Emmen
+1895,6.995,52.262,Netherlands,Losser
+1895,6.995,52.378,Netherlands,Denekamp
+1895,7.03,52.212,German Empire,Gronau
+1895,7.07,52.435,German Empire,Nordhorn
+1895,7.16,52.3,German Empire,Bentheim
+1895,7.2,53.18,Netherlands,Bad Nieuweschans
+1900,2.66,51.07,Belgium,Furnes
+1900,2.73,50.855,Belgium,Poperinge
+1900,2.75,51.125,Belgium,Nieuport
+1900,2.825,50.784,Belgium,Kemmel
+1900,2.88,51.03,Belgium,Diksmuide est
+1900,2.885,50.85,Belgium,Ypres
+1900,2.905,50.765,Belgium,Messines
+1900,2.92,50.915,Belgium,Langemark
+1900,2.95,51.2,Belgium,Ostenda
+1900,3.22,51.21,Belgium,Bruges
+1900,3.26,50.83,Belgium,Courtrai
+1900,3.39,50.6,Belgium,Tournai
+1900,3.49,51.325,Netherlands,Oostburg
+1900,3.62,51.5,Netherlands,Middelburg
+1900,3.72,51.05,Belgium,Gand
+1900,3.84,51.31,Netherlands,Terneuzen
+1900,3.95,50.45,Belgium,Mons
+1900,4.055,51.285,Netherlands,Hulst
+1900,4.32,50.05,Belgium,Chimay
+1900,4.33,52.07,Netherlands,L'Aia
+1900,4.35,50.85,Belgium,Bruxelles
+1900,4.43,51.21,Belgium,Anversa
+1900,4.44,50.41,Belgium,Charleroi
+1900,4.48,51.93,Netherlands,Rotterdam
+1900,4.54,50.19,Belgium,Philippeville
+1900,4.65,52.38,Netherlands,Haarlem
+1900,4.7,50.88,Belgium,Lovanio
+1900,4.78,51.59,Netherlands,Breda
+1900,4.82,53.08,Netherlands,Texel
+1900,4.87,50.46,Belgium,Namur
+1900,4.9,52.37,Netherlands,Amsterdam
+1900,4.93,50.26,Belgium,Dinant
+1900,4.94,51.32,Belgium,Turnhout
+1900,5.07,49.8,Belgium,Bouillon
+1900,5.09,51.56,Netherlands,Tilburg
+1900,5.12,52.09,Netherlands,Utrecht
+1900,5.3,51.69,Netherlands,'s-Hertogenbosch
+1900,5.31,51.23,Belgium,Lommel
+1900,5.32,51.285,Netherlands,Luyksgestel
+1900,5.34,50.93,Belgium,Hasselt
+1900,5.435,49.84,Belgium,Neufchateau
+1900,5.48,51.44,Netherlands,Eindhoven
+1900,5.53,49.57,Belgium,Virton
+1900,5.57,50.64,Belgium,Liegi
+1900,5.575,50.18,Belgium,La Roche
+1900,5.65,51.79,Netherlands,Ravenstein
+1900,5.69,50.85,Netherlands,Maastricht
+1900,5.71,51.25,Netherlands,Weert
+1900,5.715,50.0,Belgium,Bastogne
+1900,5.75,50.885,Netherlands,Meerssen
+1900,5.8,53.2,Netherlands,Leeuwarden
+1900,5.81,49.685,Belgium,Arlon
+1900,5.85,51.835,Netherlands,Nimega
+1900,5.855,51.0,Netherlands,Sittard
+1900,5.86,50.49,Belgium,Spa
+1900,5.86,50.59,Belgium,Verviers
+1900,5.905,51.005,German Empire,Selfkant (Tuddern)
+1900,5.91,51.99,Netherlands,Arnhem
+1900,5.92,50.725,Belgium,Homburg
+1900,5.93,50.395,Belgium,Stavelot
+1900,5.94,51.935,Netherlands,Huissen
+1900,5.96,50.71,Belgium,Montzen
+1900,5.965,50.66,Belgium,Welkenraedt
+1900,5.975,50.885,Netherlands,Heerlen
+1900,5.975,51.525,Netherlands,Venray
+1900,5.975,51.695,Netherlands,Gennep
+1900,5.985,49.51,Luxembourg,Esch
+1900,5.99,50.215,Belgium,Beho
+1900,5.99,51.19,Netherlands,Roermond
+1900,6.01,50.773,Netherlands,Vaals
+1900,6.03,50.055,Luxembourg,Clervaux
+1900,6.035,50.63,German Empire,Eupen
+1900,6.04,50.425,German Empire,Malmedy
+1900,6.055,50.866,Netherlands,Kerkrade
+1900,6.072,49.622,Luxembourg,Strassen
+1900,6.075,51.93,Netherlands,Zevenaar
+1900,6.09,50.775,German Empire,Aquisgrana
+1900,6.09,52.51,Netherlands,Zwolle
+1900,6.095,50.87,German Empire,Herzogenrath
+1900,6.1,51.06,German Empire,Heinsberg
+1900,6.1,51.868,Netherlands,Lobith
+1900,6.115,50.675,German Empire,Raeren
+1900,6.127,50.28,German Empire,Sankt Vith
+1900,6.132,49.611,Luxembourg,Lussemburgo citta
+1900,6.14,51.79,German Empire,Kleve
+1900,6.16,49.87,Luxembourg,Diekirch
+1900,6.16,51.37,Netherlands,Venlo
+1900,6.165,51.865,German Empire,Elten
+1900,6.2,49.935,Luxembourg,Vianden
+1900,6.2,50.645,German Empire,Roetgen
+1900,6.205,50.425,German Empire,Butgenbach
+1900,6.21,51.96,Netherlands,Wehl
+1900,6.225,50.52,German Empire,Kalterherberg
+1900,6.25,50.555,German Empire,Monschau
+1900,6.25,51.835,German Empire,Emmerich
+1900,6.26,50.405,German Empire,Bullingen
+1900,6.27,50.46,German Empire,Elsenborn
+1900,6.34,49.555,Luxembourg,Remich
+1900,6.415,49.812,Luxembourg,Echternach
+1900,6.485,51.87,Netherlands,Dinxperlo
+1900,6.56,52.99,Netherlands,Assen
+1900,6.57,53.22,Netherlands,Groninga
+1900,6.72,51.97,Netherlands,Winterswijk
+1900,6.735,52.662,Netherlands,Coevorden
+1900,6.88,52.22,Netherlands,Enschede
+1900,6.9,52.78,Netherlands,Emmen
+1900,6.995,52.262,Netherlands,Losser
+1900,6.995,52.378,Netherlands,Denekamp
+1900,7.03,52.212,German Empire,Gronau
+1900,7.07,52.435,German Empire,Nordhorn
+1900,7.16,52.3,German Empire,Bentheim
+1900,7.2,53.18,Netherlands,Bad Nieuweschans
+1905,2.66,51.07,Belgium,Furnes
+1905,2.73,50.855,Belgium,Poperinge
+1905,2.75,51.125,Belgium,Nieuport
+1905,2.825,50.784,Belgium,Kemmel
+1905,2.88,51.03,Belgium,Diksmuide est
+1905,2.885,50.85,Belgium,Ypres
+1905,2.905,50.765,Belgium,Messines
+1905,2.92,50.915,Belgium,Langemark
+1905,2.95,51.2,Belgium,Ostenda
+1905,3.22,51.21,Belgium,Bruges
+1905,3.26,50.83,Belgium,Courtrai
+1905,3.39,50.6,Belgium,Tournai
+1905,3.49,51.325,Netherlands,Oostburg
+1905,3.62,51.5,Netherlands,Middelburg
+1905,3.72,51.05,Belgium,Gand
+1905,3.84,51.31,Netherlands,Terneuzen
+1905,3.95,50.45,Belgium,Mons
+1905,4.055,51.285,Netherlands,Hulst
+1905,4.32,50.05,Belgium,Chimay
+1905,4.33,52.07,Netherlands,L'Aia
+1905,4.35,50.85,Belgium,Bruxelles
+1905,4.43,51.21,Belgium,Anversa
+1905,4.44,50.41,Belgium,Charleroi
+1905,4.48,51.93,Netherlands,Rotterdam
+1905,4.54,50.19,Belgium,Philippeville
+1905,4.65,52.38,Netherlands,Haarlem
+1905,4.7,50.88,Belgium,Lovanio
+1905,4.78,51.59,Netherlands,Breda
+1905,4.82,53.08,Netherlands,Texel
+1905,4.87,50.46,Belgium,Namur
+1905,4.9,52.37,Netherlands,Amsterdam
+1905,4.93,50.26,Belgium,Dinant
+1905,4.94,51.32,Belgium,Turnhout
+1905,5.07,49.8,Belgium,Bouillon
+1905,5.09,51.56,Netherlands,Tilburg
+1905,5.12,52.09,Netherlands,Utrecht
+1905,5.3,51.69,Netherlands,'s-Hertogenbosch
+1905,5.31,51.23,Belgium,Lommel
+1905,5.32,51.285,Netherlands,Luyksgestel
+1905,5.34,50.93,Belgium,Hasselt
+1905,5.435,49.84,Belgium,Neufchateau
+1905,5.48,51.44,Netherlands,Eindhoven
+1905,5.53,49.57,Belgium,Virton
+1905,5.57,50.64,Belgium,Liegi
+1905,5.575,50.18,Belgium,La Roche
+1905,5.65,51.79,Netherlands,Ravenstein
+1905,5.69,50.85,Netherlands,Maastricht
+1905,5.71,51.25,Netherlands,Weert
+1905,5.715,50.0,Belgium,Bastogne
+1905,5.75,50.885,Netherlands,Meerssen
+1905,5.8,53.2,Netherlands,Leeuwarden
+1905,5.81,49.685,Belgium,Arlon
+1905,5.85,51.835,Netherlands,Nimega
+1905,5.855,51.0,Netherlands,Sittard
+1905,5.86,50.49,Belgium,Spa
+1905,5.86,50.59,Belgium,Verviers
+1905,5.905,51.005,German Empire,Selfkant (Tuddern)
+1905,5.91,51.99,Netherlands,Arnhem
+1905,5.92,50.725,Belgium,Homburg
+1905,5.93,50.395,Belgium,Stavelot
+1905,5.94,51.935,Netherlands,Huissen
+1905,5.96,50.71,Belgium,Montzen
+1905,5.965,50.66,Belgium,Welkenraedt
+1905,5.975,50.885,Netherlands,Heerlen
+1905,5.975,51.525,Netherlands,Venray
+1905,5.975,51.695,Netherlands,Gennep
+1905,5.985,49.51,Luxembourg,Esch
+1905,5.99,50.215,Belgium,Beho
+1905,5.99,51.19,Netherlands,Roermond
+1905,6.01,50.773,Netherlands,Vaals
+1905,6.03,50.055,Luxembourg,Clervaux
+1905,6.035,50.63,German Empire,Eupen
+1905,6.04,50.425,German Empire,Malmedy
+1905,6.055,50.866,Netherlands,Kerkrade
+1905,6.072,49.622,Luxembourg,Strassen
+1905,6.075,51.93,Netherlands,Zevenaar
+1905,6.09,50.775,German Empire,Aquisgrana
+1905,6.09,52.51,Netherlands,Zwolle
+1905,6.095,50.87,German Empire,Herzogenrath
+1905,6.1,51.06,German Empire,Heinsberg
+1905,6.1,51.868,Netherlands,Lobith
+1905,6.115,50.675,German Empire,Raeren
+1905,6.127,50.28,German Empire,Sankt Vith
+1905,6.132,49.611,Luxembourg,Lussemburgo citta
+1905,6.14,51.79,German Empire,Kleve
+1905,6.16,49.87,Luxembourg,Diekirch
+1905,6.16,51.37,Netherlands,Venlo
+1905,6.165,51.865,German Empire,Elten
+1905,6.2,49.935,Luxembourg,Vianden
+1905,6.2,50.645,German Empire,Roetgen
+1905,6.205,50.425,German Empire,Butgenbach
+1905,6.21,51.96,Netherlands,Wehl
+1905,6.225,50.52,German Empire,Kalterherberg
+1905,6.25,50.555,German Empire,Monschau
+1905,6.25,51.835,German Empire,Emmerich
+1905,6.26,50.405,German Empire,Bullingen
+1905,6.27,50.46,German Empire,Elsenborn
+1905,6.34,49.555,Luxembourg,Remich
+1905,6.415,49.812,Luxembourg,Echternach
+1905,6.485,51.87,Netherlands,Dinxperlo
+1905,6.56,52.99,Netherlands,Assen
+1905,6.57,53.22,Netherlands,Groninga
+1905,6.72,51.97,Netherlands,Winterswijk
+1905,6.735,52.662,Netherlands,Coevorden
+1905,6.88,52.22,Netherlands,Enschede
+1905,6.9,52.78,Netherlands,Emmen
+1905,6.995,52.262,Netherlands,Losser
+1905,6.995,52.378,Netherlands,Denekamp
+1905,7.03,52.212,German Empire,Gronau
+1905,7.07,52.435,German Empire,Nordhorn
+1905,7.16,52.3,German Empire,Bentheim
+1905,7.2,53.18,Netherlands,Bad Nieuweschans
+1910,2.66,51.07,Belgium,Furnes
+1910,2.73,50.855,Belgium,Poperinge
+1910,2.75,51.125,Belgium,Nieuport
+1910,2.825,50.784,Belgium,Kemmel
+1910,2.88,51.03,Belgium,Diksmuide est
+1910,2.885,50.85,Belgium,Ypres
+1910,2.905,50.765,Belgium,Messines
+1910,2.92,50.915,Belgium,Langemark
+1910,2.95,51.2,Belgium,Ostenda
+1910,3.22,51.21,Belgium,Bruges
+1910,3.26,50.83,Belgium,Courtrai
+1910,3.39,50.6,Belgium,Tournai
+1910,3.49,51.325,Netherlands,Oostburg
+1910,3.62,51.5,Netherlands,Middelburg
+1910,3.72,51.05,Belgium,Gand
+1910,3.84,51.31,Netherlands,Terneuzen
+1910,3.95,50.45,Belgium,Mons
+1910,4.055,51.285,Netherlands,Hulst
+1910,4.32,50.05,Belgium,Chimay
+1910,4.33,52.07,Netherlands,L'Aia
+1910,4.35,50.85,Belgium,Bruxelles
+1910,4.43,51.21,Belgium,Anversa
+1910,4.44,50.41,Belgium,Charleroi
+1910,4.48,51.93,Netherlands,Rotterdam
+1910,4.54,50.19,Belgium,Philippeville
+1910,4.65,52.38,Netherlands,Haarlem
+1910,4.7,50.88,Belgium,Lovanio
+1910,4.78,51.59,Netherlands,Breda
+1910,4.82,53.08,Netherlands,Texel
+1910,4.87,50.46,Belgium,Namur
+1910,4.9,52.37,Netherlands,Amsterdam
+1910,4.93,50.26,Belgium,Dinant
+1910,4.94,51.32,Belgium,Turnhout
+1910,5.07,49.8,Belgium,Bouillon
+1910,5.09,51.56,Netherlands,Tilburg
+1910,5.12,52.09,Netherlands,Utrecht
+1910,5.3,51.69,Netherlands,'s-Hertogenbosch
+1910,5.31,51.23,Belgium,Lommel
+1910,5.32,51.285,Netherlands,Luyksgestel
+1910,5.34,50.93,Belgium,Hasselt
+1910,5.435,49.84,Belgium,Neufchateau
+1910,5.48,51.44,Netherlands,Eindhoven
+1910,5.53,49.57,Belgium,Virton
+1910,5.57,50.64,Belgium,Liegi
+1910,5.575,50.18,Belgium,La Roche
+1910,5.65,51.79,Netherlands,Ravenstein
+1910,5.69,50.85,Netherlands,Maastricht
+1910,5.71,51.25,Netherlands,Weert
+1910,5.715,50.0,Belgium,Bastogne
+1910,5.75,50.885,Netherlands,Meerssen
+1910,5.8,53.2,Netherlands,Leeuwarden
+1910,5.81,49.685,Belgium,Arlon
+1910,5.85,51.835,Netherlands,Nimega
+1910,5.855,51.0,Netherlands,Sittard
+1910,5.86,50.49,Belgium,Spa
+1910,5.86,50.59,Belgium,Verviers
+1910,5.905,51.005,German Empire,Selfkant (Tuddern)
+1910,5.91,51.99,Netherlands,Arnhem
+1910,5.92,50.725,Belgium,Homburg
+1910,5.93,50.395,Belgium,Stavelot
+1910,5.94,51.935,Netherlands,Huissen
+1910,5.96,50.71,Belgium,Montzen
+1910,5.965,50.66,Belgium,Welkenraedt
+1910,5.975,50.885,Netherlands,Heerlen
+1910,5.975,51.525,Netherlands,Venray
+1910,5.975,51.695,Netherlands,Gennep
+1910,5.985,49.51,Luxembourg,Esch
+1910,5.99,50.215,Belgium,Beho
+1910,5.99,51.19,Netherlands,Roermond
+1910,6.01,50.773,Netherlands,Vaals
+1910,6.03,50.055,Luxembourg,Clervaux
+1910,6.035,50.63,German Empire,Eupen
+1910,6.04,50.425,German Empire,Malmedy
+1910,6.055,50.866,Netherlands,Kerkrade
+1910,6.072,49.622,Luxembourg,Strassen
+1910,6.075,51.93,Netherlands,Zevenaar
+1910,6.09,50.775,German Empire,Aquisgrana
+1910,6.09,52.51,Netherlands,Zwolle
+1910,6.095,50.87,German Empire,Herzogenrath
+1910,6.1,51.06,German Empire,Heinsberg
+1910,6.1,51.868,Netherlands,Lobith
+1910,6.115,50.675,German Empire,Raeren
+1910,6.127,50.28,German Empire,Sankt Vith
+1910,6.132,49.611,Luxembourg,Lussemburgo citta
+1910,6.14,51.79,German Empire,Kleve
+1910,6.16,49.87,Luxembourg,Diekirch
+1910,6.16,51.37,Netherlands,Venlo
+1910,6.165,51.865,German Empire,Elten
+1910,6.2,49.935,Luxembourg,Vianden
+1910,6.2,50.645,German Empire,Roetgen
+1910,6.205,50.425,German Empire,Butgenbach
+1910,6.21,51.96,Netherlands,Wehl
+1910,6.225,50.52,German Empire,Kalterherberg
+1910,6.25,50.555,German Empire,Monschau
+1910,6.25,51.835,German Empire,Emmerich
+1910,6.26,50.405,German Empire,Bullingen
+1910,6.27,50.46,German Empire,Elsenborn
+1910,6.34,49.555,Luxembourg,Remich
+1910,6.415,49.812,Luxembourg,Echternach
+1910,6.485,51.87,Netherlands,Dinxperlo
+1910,6.56,52.99,Netherlands,Assen
+1910,6.57,53.22,Netherlands,Groninga
+1910,6.72,51.97,Netherlands,Winterswijk
+1910,6.735,52.662,Netherlands,Coevorden
+1910,6.88,52.22,Netherlands,Enschede
+1910,6.9,52.78,Netherlands,Emmen
+1910,6.995,52.262,Netherlands,Losser
+1910,6.995,52.378,Netherlands,Denekamp
+1910,7.03,52.212,German Empire,Gronau
+1910,7.07,52.435,German Empire,Nordhorn
+1910,7.16,52.3,German Empire,Bentheim
+1910,7.2,53.18,Netherlands,Bad Nieuweschans
+1915,2.66,51.07,Belgium,Furnes
+1915,2.73,50.855,Belgium,Poperinge
+1915,2.75,51.125,Belgium,Nieuport
+1915,2.825,50.784,Belgium,Kemmel
+1915,2.88,51.03,Belgium (German military administration),Diksmuide est
+1915,2.885,50.85,Belgium,Ypres
+1915,2.905,50.765,Belgium (German military administration),Messines
+1915,2.92,50.915,Belgium (German military administration),Langemark
+1915,2.95,51.2,Belgium (German military administration),Ostenda
+1915,3.22,51.21,Belgium (German military administration),Bruges
+1915,3.26,50.83,Belgium (German military administration),Courtrai
+1915,3.39,50.6,Belgium (German military administration),Tournai
+1915,3.49,51.325,Netherlands,Oostburg
+1915,3.62,51.5,Netherlands,Middelburg
+1915,3.72,51.05,Belgium (German military administration),Gand
+1915,3.84,51.31,Netherlands,Terneuzen
+1915,3.95,50.45,Belgium (German military administration),Mons
+1915,4.055,51.285,Netherlands,Hulst
+1915,4.32,50.05,Belgium (German military administration),Chimay
+1915,4.33,52.07,Netherlands,L'Aia
+1915,4.35,50.85,Belgium (German military administration),Bruxelles
+1915,4.43,51.21,Belgium (German military administration),Anversa
+1915,4.44,50.41,Belgium (German military administration),Charleroi
+1915,4.48,51.93,Netherlands,Rotterdam
+1915,4.54,50.19,Belgium (German military administration),Philippeville
+1915,4.65,52.38,Netherlands,Haarlem
+1915,4.7,50.88,Belgium (German military administration),Lovanio
+1915,4.78,51.59,Netherlands,Breda
+1915,4.82,53.08,Netherlands,Texel
+1915,4.87,50.46,Belgium (German military administration),Namur
+1915,4.9,52.37,Netherlands,Amsterdam
+1915,4.93,50.26,Belgium (German military administration),Dinant
+1915,4.94,51.32,Belgium (German military administration),Turnhout
+1915,5.07,49.8,Belgium (German military administration),Bouillon
+1915,5.09,51.56,Netherlands,Tilburg
+1915,5.12,52.09,Netherlands,Utrecht
+1915,5.3,51.69,Netherlands,'s-Hertogenbosch
+1915,5.31,51.23,Belgium (German military administration),Lommel
+1915,5.32,51.285,Netherlands,Luyksgestel
+1915,5.34,50.93,Belgium (German military administration),Hasselt
+1915,5.435,49.84,Belgium (German military administration),Neufchateau
+1915,5.48,51.44,Netherlands,Eindhoven
+1915,5.53,49.57,Belgium (German military administration),Virton
+1915,5.57,50.64,Belgium (German military administration),Liegi
+1915,5.575,50.18,Belgium (German military administration),La Roche
+1915,5.65,51.79,Netherlands,Ravenstein
+1915,5.69,50.85,Netherlands,Maastricht
+1915,5.71,51.25,Netherlands,Weert
+1915,5.715,50.0,Belgium (German military administration),Bastogne
+1915,5.75,50.885,Netherlands,Meerssen
+1915,5.8,53.2,Netherlands,Leeuwarden
+1915,5.81,49.685,Belgium (German military administration),Arlon
+1915,5.85,51.835,Netherlands,Nimega
+1915,5.855,51.0,Netherlands,Sittard
+1915,5.86,50.49,Belgium (German military administration),Spa
+1915,5.86,50.59,Belgium (German military administration),Verviers
+1915,5.905,51.005,German Empire,Selfkant (Tuddern)
+1915,5.91,51.99,Netherlands,Arnhem
+1915,5.92,50.725,Belgium (German military administration),Homburg
+1915,5.93,50.395,Belgium (German military administration),Stavelot
+1915,5.94,51.935,Netherlands,Huissen
+1915,5.96,50.71,Belgium (German military administration),Montzen
+1915,5.965,50.66,Belgium (German military administration),Welkenraedt
+1915,5.975,50.885,Netherlands,Heerlen
+1915,5.975,51.525,Netherlands,Venray
+1915,5.975,51.695,Netherlands,Gennep
+1915,5.985,49.51,Luxembourg (German-occupied),Esch
+1915,5.99,50.215,Belgium (German military administration),Beho
+1915,5.99,51.19,Netherlands,Roermond
+1915,6.01,50.773,Netherlands,Vaals
+1915,6.03,50.055,Luxembourg (German-occupied),Clervaux
+1915,6.035,50.63,German Empire,Eupen
+1915,6.04,50.425,German Empire,Malmedy
+1915,6.055,50.866,Netherlands,Kerkrade
+1915,6.072,49.622,Luxembourg (German-occupied),Strassen
+1915,6.075,51.93,Netherlands,Zevenaar
+1915,6.09,50.775,German Empire,Aquisgrana
+1915,6.09,52.51,Netherlands,Zwolle
+1915,6.095,50.87,German Empire,Herzogenrath
+1915,6.1,51.06,German Empire,Heinsberg
+1915,6.1,51.868,Netherlands,Lobith
+1915,6.115,50.675,German Empire,Raeren
+1915,6.127,50.28,German Empire,Sankt Vith
+1915,6.132,49.611,Luxembourg (German-occupied),Lussemburgo citta
+1915,6.14,51.79,German Empire,Kleve
+1915,6.16,49.87,Luxembourg (German-occupied),Diekirch
+1915,6.16,51.37,Netherlands,Venlo
+1915,6.165,51.865,German Empire,Elten
+1915,6.2,49.935,Luxembourg (German-occupied),Vianden
+1915,6.2,50.645,German Empire,Roetgen
+1915,6.205,50.425,German Empire,Butgenbach
+1915,6.21,51.96,Netherlands,Wehl
+1915,6.225,50.52,German Empire,Kalterherberg
+1915,6.25,50.555,German Empire,Monschau
+1915,6.25,51.835,German Empire,Emmerich
+1915,6.26,50.405,German Empire,Bullingen
+1915,6.27,50.46,German Empire,Elsenborn
+1915,6.34,49.555,Luxembourg (German-occupied),Remich
+1915,6.415,49.812,Luxembourg (German-occupied),Echternach
+1915,6.485,51.87,Netherlands,Dinxperlo
+1915,6.56,52.99,Netherlands,Assen
+1915,6.57,53.22,Netherlands,Groninga
+1915,6.72,51.97,Netherlands,Winterswijk
+1915,6.735,52.662,Netherlands,Coevorden
+1915,6.88,52.22,Netherlands,Enschede
+1915,6.9,52.78,Netherlands,Emmen
+1915,6.995,52.262,Netherlands,Losser
+1915,6.995,52.378,Netherlands,Denekamp
+1915,7.03,52.212,German Empire,Gronau
+1915,7.07,52.435,German Empire,Nordhorn
+1915,7.16,52.3,German Empire,Bentheim
+1915,7.2,53.18,Netherlands,Bad Nieuweschans
+1920,2.66,51.07,Belgium,Furnes
+1920,2.73,50.855,Belgium,Poperinge
+1920,2.75,51.125,Belgium,Nieuport
+1920,2.825,50.784,Belgium,Kemmel
+1920,2.88,51.03,Belgium,Diksmuide est
+1920,2.885,50.85,Belgium,Ypres
+1920,2.905,50.765,Belgium,Messines
+1920,2.92,50.915,Belgium,Langemark
+1920,2.95,51.2,Belgium,Ostenda
+1920,3.22,51.21,Belgium,Bruges
+1920,3.26,50.83,Belgium,Courtrai
+1920,3.39,50.6,Belgium,Tournai
+1920,3.49,51.325,Netherlands,Oostburg
+1920,3.62,51.5,Netherlands,Middelburg
+1920,3.72,51.05,Belgium,Gand
+1920,3.84,51.31,Netherlands,Terneuzen
+1920,3.95,50.45,Belgium,Mons
+1920,4.055,51.285,Netherlands,Hulst
+1920,4.32,50.05,Belgium,Chimay
+1920,4.33,52.07,Netherlands,L'Aia
+1920,4.35,50.85,Belgium,Bruxelles
+1920,4.43,51.21,Belgium,Anversa
+1920,4.44,50.41,Belgium,Charleroi
+1920,4.48,51.93,Netherlands,Rotterdam
+1920,4.54,50.19,Belgium,Philippeville
+1920,4.65,52.38,Netherlands,Haarlem
+1920,4.7,50.88,Belgium,Lovanio
+1920,4.78,51.59,Netherlands,Breda
+1920,4.82,53.08,Netherlands,Texel
+1920,4.87,50.46,Belgium,Namur
+1920,4.9,52.37,Netherlands,Amsterdam
+1920,4.93,50.26,Belgium,Dinant
+1920,4.94,51.32,Belgium,Turnhout
+1920,5.07,49.8,Belgium,Bouillon
+1920,5.09,51.56,Netherlands,Tilburg
+1920,5.12,52.09,Netherlands,Utrecht
+1920,5.3,51.69,Netherlands,'s-Hertogenbosch
+1920,5.31,51.23,Belgium,Lommel
+1920,5.32,51.285,Netherlands,Luyksgestel
+1920,5.34,50.93,Belgium,Hasselt
+1920,5.435,49.84,Belgium,Neufchateau
+1920,5.48,51.44,Netherlands,Eindhoven
+1920,5.53,49.57,Belgium,Virton
+1920,5.57,50.64,Belgium,Liegi
+1920,5.575,50.18,Belgium,La Roche
+1920,5.65,51.79,Netherlands,Ravenstein
+1920,5.69,50.85,Netherlands,Maastricht
+1920,5.71,51.25,Netherlands,Weert
+1920,5.715,50.0,Belgium,Bastogne
+1920,5.75,50.885,Netherlands,Meerssen
+1920,5.8,53.2,Netherlands,Leeuwarden
+1920,5.81,49.685,Belgium,Arlon
+1920,5.85,51.835,Netherlands,Nimega
+1920,5.855,51.0,Netherlands,Sittard
+1920,5.86,50.49,Belgium,Spa
+1920,5.86,50.59,Belgium,Verviers
+1920,5.905,51.005,Germany,Selfkant (Tuddern)
+1920,5.91,51.99,Netherlands,Arnhem
+1920,5.92,50.725,Belgium,Homburg
+1920,5.93,50.395,Belgium,Stavelot
+1920,5.94,51.935,Netherlands,Huissen
+1920,5.96,50.71,Belgium,Montzen
+1920,5.965,50.66,Belgium,Welkenraedt
+1920,5.975,50.885,Netherlands,Heerlen
+1920,5.975,51.525,Netherlands,Venray
+1920,5.975,51.695,Netherlands,Gennep
+1920,5.985,49.51,Luxembourg,Esch
+1920,5.99,50.215,Belgium,Beho
+1920,5.99,51.19,Netherlands,Roermond
+1920,6.01,50.773,Netherlands,Vaals
+1920,6.03,50.055,Luxembourg,Clervaux
+1920,6.035,50.63,Belgium,Eupen
+1920,6.04,50.425,Belgium,Malmedy
+1920,6.055,50.866,Netherlands,Kerkrade
+1920,6.072,49.622,Luxembourg,Strassen
+1920,6.075,51.93,Netherlands,Zevenaar
+1920,6.09,50.775,Germany,Aquisgrana
+1920,6.09,52.51,Netherlands,Zwolle
+1920,6.095,50.87,Germany,Herzogenrath
+1920,6.1,51.06,Germany,Heinsberg
+1920,6.1,51.868,Netherlands,Lobith
+1920,6.115,50.675,Belgium,Raeren
+1920,6.127,50.28,Belgium,Sankt Vith
+1920,6.132,49.611,Luxembourg,Lussemburgo citta
+1920,6.14,51.79,Germany,Kleve
+1920,6.16,49.87,Luxembourg,Diekirch
+1920,6.16,51.37,Netherlands,Venlo
+1920,6.165,51.865,Germany,Elten
+1920,6.2,49.935,Luxembourg,Vianden
+1920,6.2,50.645,Germany,Roetgen
+1920,6.205,50.425,Belgium,Butgenbach
+1920,6.21,51.96,Netherlands,Wehl
+1920,6.225,50.52,Germany,Kalterherberg
+1920,6.25,50.555,Germany,Monschau
+1920,6.25,51.835,Germany,Emmerich
+1920,6.26,50.405,Belgium,Bullingen
+1920,6.27,50.46,Belgium,Elsenborn
+1920,6.34,49.555,Luxembourg,Remich
+1920,6.415,49.812,Luxembourg,Echternach
+1920,6.485,51.87,Netherlands,Dinxperlo
+1920,6.56,52.99,Netherlands,Assen
+1920,6.57,53.22,Netherlands,Groninga
+1920,6.72,51.97,Netherlands,Winterswijk
+1920,6.735,52.662,Netherlands,Coevorden
+1920,6.88,52.22,Netherlands,Enschede
+1920,6.9,52.78,Netherlands,Emmen
+1920,6.995,52.262,Netherlands,Losser
+1920,6.995,52.378,Netherlands,Denekamp
+1920,7.03,52.212,Germany,Gronau
+1920,7.07,52.435,Germany,Nordhorn
+1920,7.16,52.3,Germany,Bentheim
+1920,7.2,53.18,Netherlands,Bad Nieuweschans
+1925,2.66,51.07,Belgium,Furnes
+1925,2.73,50.855,Belgium,Poperinge
+1925,2.75,51.125,Belgium,Nieuport
+1925,2.825,50.784,Belgium,Kemmel
+1925,2.88,51.03,Belgium,Diksmuide est
+1925,2.885,50.85,Belgium,Ypres
+1925,2.905,50.765,Belgium,Messines
+1925,2.92,50.915,Belgium,Langemark
+1925,2.95,51.2,Belgium,Ostenda
+1925,3.22,51.21,Belgium,Bruges
+1925,3.26,50.83,Belgium,Courtrai
+1925,3.39,50.6,Belgium,Tournai
+1925,3.49,51.325,Netherlands,Oostburg
+1925,3.62,51.5,Netherlands,Middelburg
+1925,3.72,51.05,Belgium,Gand
+1925,3.84,51.31,Netherlands,Terneuzen
+1925,3.95,50.45,Belgium,Mons
+1925,4.055,51.285,Netherlands,Hulst
+1925,4.32,50.05,Belgium,Chimay
+1925,4.33,52.07,Netherlands,L'Aia
+1925,4.35,50.85,Belgium,Bruxelles
+1925,4.43,51.21,Belgium,Anversa
+1925,4.44,50.41,Belgium,Charleroi
+1925,4.48,51.93,Netherlands,Rotterdam
+1925,4.54,50.19,Belgium,Philippeville
+1925,4.65,52.38,Netherlands,Haarlem
+1925,4.7,50.88,Belgium,Lovanio
+1925,4.78,51.59,Netherlands,Breda
+1925,4.82,53.08,Netherlands,Texel
+1925,4.87,50.46,Belgium,Namur
+1925,4.9,52.37,Netherlands,Amsterdam
+1925,4.93,50.26,Belgium,Dinant
+1925,4.94,51.32,Belgium,Turnhout
+1925,5.07,49.8,Belgium,Bouillon
+1925,5.09,51.56,Netherlands,Tilburg
+1925,5.12,52.09,Netherlands,Utrecht
+1925,5.3,51.69,Netherlands,'s-Hertogenbosch
+1925,5.31,51.23,Belgium,Lommel
+1925,5.32,51.285,Netherlands,Luyksgestel
+1925,5.34,50.93,Belgium,Hasselt
+1925,5.435,49.84,Belgium,Neufchateau
+1925,5.48,51.44,Netherlands,Eindhoven
+1925,5.53,49.57,Belgium,Virton
+1925,5.57,50.64,Belgium,Liegi
+1925,5.575,50.18,Belgium,La Roche
+1925,5.65,51.79,Netherlands,Ravenstein
+1925,5.69,50.85,Netherlands,Maastricht
+1925,5.71,51.25,Netherlands,Weert
+1925,5.715,50.0,Belgium,Bastogne
+1925,5.75,50.885,Netherlands,Meerssen
+1925,5.8,53.2,Netherlands,Leeuwarden
+1925,5.81,49.685,Belgium,Arlon
+1925,5.85,51.835,Netherlands,Nimega
+1925,5.855,51.0,Netherlands,Sittard
+1925,5.86,50.49,Belgium,Spa
+1925,5.86,50.59,Belgium,Verviers
+1925,5.905,51.005,Germany,Selfkant (Tuddern)
+1925,5.91,51.99,Netherlands,Arnhem
+1925,5.92,50.725,Belgium,Homburg
+1925,5.93,50.395,Belgium,Stavelot
+1925,5.94,51.935,Netherlands,Huissen
+1925,5.96,50.71,Belgium,Montzen
+1925,5.965,50.66,Belgium,Welkenraedt
+1925,5.975,50.885,Netherlands,Heerlen
+1925,5.975,51.525,Netherlands,Venray
+1925,5.975,51.695,Netherlands,Gennep
+1925,5.985,49.51,Luxembourg,Esch
+1925,5.99,50.215,Belgium,Beho
+1925,5.99,51.19,Netherlands,Roermond
+1925,6.01,50.773,Netherlands,Vaals
+1925,6.03,50.055,Luxembourg,Clervaux
+1925,6.035,50.63,Belgium,Eupen
+1925,6.04,50.425,Belgium,Malmedy
+1925,6.055,50.866,Netherlands,Kerkrade
+1925,6.072,49.622,Luxembourg,Strassen
+1925,6.075,51.93,Netherlands,Zevenaar
+1925,6.09,50.775,Germany,Aquisgrana
+1925,6.09,52.51,Netherlands,Zwolle
+1925,6.095,50.87,Germany,Herzogenrath
+1925,6.1,51.06,Germany,Heinsberg
+1925,6.1,51.868,Netherlands,Lobith
+1925,6.115,50.675,Belgium,Raeren
+1925,6.127,50.28,Belgium,Sankt Vith
+1925,6.132,49.611,Luxembourg,Lussemburgo citta
+1925,6.14,51.79,Germany,Kleve
+1925,6.16,49.87,Luxembourg,Diekirch
+1925,6.16,51.37,Netherlands,Venlo
+1925,6.165,51.865,Germany,Elten
+1925,6.2,49.935,Luxembourg,Vianden
+1925,6.2,50.645,Germany,Roetgen
+1925,6.205,50.425,Belgium,Butgenbach
+1925,6.21,51.96,Netherlands,Wehl
+1925,6.225,50.52,Germany,Kalterherberg
+1925,6.25,50.555,Germany,Monschau
+1925,6.25,51.835,Germany,Emmerich
+1925,6.26,50.405,Belgium,Bullingen
+1925,6.27,50.46,Belgium,Elsenborn
+1925,6.34,49.555,Luxembourg,Remich
+1925,6.415,49.812,Luxembourg,Echternach
+1925,6.485,51.87,Netherlands,Dinxperlo
+1925,6.56,52.99,Netherlands,Assen
+1925,6.57,53.22,Netherlands,Groninga
+1925,6.72,51.97,Netherlands,Winterswijk
+1925,6.735,52.662,Netherlands,Coevorden
+1925,6.88,52.22,Netherlands,Enschede
+1925,6.9,52.78,Netherlands,Emmen
+1925,6.995,52.262,Netherlands,Losser
+1925,6.995,52.378,Netherlands,Denekamp
+1925,7.03,52.212,Germany,Gronau
+1925,7.07,52.435,Germany,Nordhorn
+1925,7.16,52.3,Germany,Bentheim
+1925,7.2,53.18,Netherlands,Bad Nieuweschans
+1930,2.66,51.07,Belgium,Furnes
+1930,2.73,50.855,Belgium,Poperinge
+1930,2.75,51.125,Belgium,Nieuport
+1930,2.825,50.784,Belgium,Kemmel
+1930,2.88,51.03,Belgium,Diksmuide est
+1930,2.885,50.85,Belgium,Ypres
+1930,2.905,50.765,Belgium,Messines
+1930,2.92,50.915,Belgium,Langemark
+1930,2.95,51.2,Belgium,Ostenda
+1930,3.22,51.21,Belgium,Bruges
+1930,3.26,50.83,Belgium,Courtrai
+1930,3.39,50.6,Belgium,Tournai
+1930,3.49,51.325,Netherlands,Oostburg
+1930,3.62,51.5,Netherlands,Middelburg
+1930,3.72,51.05,Belgium,Gand
+1930,3.84,51.31,Netherlands,Terneuzen
+1930,3.95,50.45,Belgium,Mons
+1930,4.055,51.285,Netherlands,Hulst
+1930,4.32,50.05,Belgium,Chimay
+1930,4.33,52.07,Netherlands,L'Aia
+1930,4.35,50.85,Belgium,Bruxelles
+1930,4.43,51.21,Belgium,Anversa
+1930,4.44,50.41,Belgium,Charleroi
+1930,4.48,51.93,Netherlands,Rotterdam
+1930,4.54,50.19,Belgium,Philippeville
+1930,4.65,52.38,Netherlands,Haarlem
+1930,4.7,50.88,Belgium,Lovanio
+1930,4.78,51.59,Netherlands,Breda
+1930,4.82,53.08,Netherlands,Texel
+1930,4.87,50.46,Belgium,Namur
+1930,4.9,52.37,Netherlands,Amsterdam
+1930,4.93,50.26,Belgium,Dinant
+1930,4.94,51.32,Belgium,Turnhout
+1930,5.07,49.8,Belgium,Bouillon
+1930,5.09,51.56,Netherlands,Tilburg
+1930,5.12,52.09,Netherlands,Utrecht
+1930,5.3,51.69,Netherlands,'s-Hertogenbosch
+1930,5.31,51.23,Belgium,Lommel
+1930,5.32,51.285,Netherlands,Luyksgestel
+1930,5.34,50.93,Belgium,Hasselt
+1930,5.435,49.84,Belgium,Neufchateau
+1930,5.48,51.44,Netherlands,Eindhoven
+1930,5.53,49.57,Belgium,Virton
+1930,5.57,50.64,Belgium,Liegi
+1930,5.575,50.18,Belgium,La Roche
+1930,5.65,51.79,Netherlands,Ravenstein
+1930,5.69,50.85,Netherlands,Maastricht
+1930,5.71,51.25,Netherlands,Weert
+1930,5.715,50.0,Belgium,Bastogne
+1930,5.75,50.885,Netherlands,Meerssen
+1930,5.8,53.2,Netherlands,Leeuwarden
+1930,5.81,49.685,Belgium,Arlon
+1930,5.85,51.835,Netherlands,Nimega
+1930,5.855,51.0,Netherlands,Sittard
+1930,5.86,50.49,Belgium,Spa
+1930,5.86,50.59,Belgium,Verviers
+1930,5.905,51.005,Germany,Selfkant (Tuddern)
+1930,5.91,51.99,Netherlands,Arnhem
+1930,5.92,50.725,Belgium,Homburg
+1930,5.93,50.395,Belgium,Stavelot
+1930,5.94,51.935,Netherlands,Huissen
+1930,5.96,50.71,Belgium,Montzen
+1930,5.965,50.66,Belgium,Welkenraedt
+1930,5.975,50.885,Netherlands,Heerlen
+1930,5.975,51.525,Netherlands,Venray
+1930,5.975,51.695,Netherlands,Gennep
+1930,5.985,49.51,Luxembourg,Esch
+1930,5.99,50.215,Belgium,Beho
+1930,5.99,51.19,Netherlands,Roermond
+1930,6.01,50.773,Netherlands,Vaals
+1930,6.03,50.055,Luxembourg,Clervaux
+1930,6.035,50.63,Belgium,Eupen
+1930,6.04,50.425,Belgium,Malmedy
+1930,6.055,50.866,Netherlands,Kerkrade
+1930,6.072,49.622,Luxembourg,Strassen
+1930,6.075,51.93,Netherlands,Zevenaar
+1930,6.09,50.775,Germany,Aquisgrana
+1930,6.09,52.51,Netherlands,Zwolle
+1930,6.095,50.87,Germany,Herzogenrath
+1930,6.1,51.06,Germany,Heinsberg
+1930,6.1,51.868,Netherlands,Lobith
+1930,6.115,50.675,Belgium,Raeren
+1930,6.127,50.28,Belgium,Sankt Vith
+1930,6.132,49.611,Luxembourg,Lussemburgo citta
+1930,6.14,51.79,Germany,Kleve
+1930,6.16,49.87,Luxembourg,Diekirch
+1930,6.16,51.37,Netherlands,Venlo
+1930,6.165,51.865,Germany,Elten
+1930,6.2,49.935,Luxembourg,Vianden
+1930,6.2,50.645,Germany,Roetgen
+1930,6.205,50.425,Belgium,Butgenbach
+1930,6.21,51.96,Netherlands,Wehl
+1930,6.225,50.52,Germany,Kalterherberg
+1930,6.25,50.555,Germany,Monschau
+1930,6.25,51.835,Germany,Emmerich
+1930,6.26,50.405,Belgium,Bullingen
+1930,6.27,50.46,Belgium,Elsenborn
+1930,6.34,49.555,Luxembourg,Remich
+1930,6.415,49.812,Luxembourg,Echternach
+1930,6.485,51.87,Netherlands,Dinxperlo
+1930,6.56,52.99,Netherlands,Assen
+1930,6.57,53.22,Netherlands,Groninga
+1930,6.72,51.97,Netherlands,Winterswijk
+1930,6.735,52.662,Netherlands,Coevorden
+1930,6.88,52.22,Netherlands,Enschede
+1930,6.9,52.78,Netherlands,Emmen
+1930,6.995,52.262,Netherlands,Losser
+1930,6.995,52.378,Netherlands,Denekamp
+1930,7.03,52.212,Germany,Gronau
+1930,7.07,52.435,Germany,Nordhorn
+1930,7.16,52.3,Germany,Bentheim
+1930,7.2,53.18,Netherlands,Bad Nieuweschans
+1935,2.66,51.07,Belgium,Furnes
+1935,2.73,50.855,Belgium,Poperinge
+1935,2.75,51.125,Belgium,Nieuport
+1935,2.825,50.784,Belgium,Kemmel
+1935,2.88,51.03,Belgium,Diksmuide est
+1935,2.885,50.85,Belgium,Ypres
+1935,2.905,50.765,Belgium,Messines
+1935,2.92,50.915,Belgium,Langemark
+1935,2.95,51.2,Belgium,Ostenda
+1935,3.22,51.21,Belgium,Bruges
+1935,3.26,50.83,Belgium,Courtrai
+1935,3.39,50.6,Belgium,Tournai
+1935,3.49,51.325,Netherlands,Oostburg
+1935,3.62,51.5,Netherlands,Middelburg
+1935,3.72,51.05,Belgium,Gand
+1935,3.84,51.31,Netherlands,Terneuzen
+1935,3.95,50.45,Belgium,Mons
+1935,4.055,51.285,Netherlands,Hulst
+1935,4.32,50.05,Belgium,Chimay
+1935,4.33,52.07,Netherlands,L'Aia
+1935,4.35,50.85,Belgium,Bruxelles
+1935,4.43,51.21,Belgium,Anversa
+1935,4.44,50.41,Belgium,Charleroi
+1935,4.48,51.93,Netherlands,Rotterdam
+1935,4.54,50.19,Belgium,Philippeville
+1935,4.65,52.38,Netherlands,Haarlem
+1935,4.7,50.88,Belgium,Lovanio
+1935,4.78,51.59,Netherlands,Breda
+1935,4.82,53.08,Netherlands,Texel
+1935,4.87,50.46,Belgium,Namur
+1935,4.9,52.37,Netherlands,Amsterdam
+1935,4.93,50.26,Belgium,Dinant
+1935,4.94,51.32,Belgium,Turnhout
+1935,5.07,49.8,Belgium,Bouillon
+1935,5.09,51.56,Netherlands,Tilburg
+1935,5.12,52.09,Netherlands,Utrecht
+1935,5.3,51.69,Netherlands,'s-Hertogenbosch
+1935,5.31,51.23,Belgium,Lommel
+1935,5.32,51.285,Netherlands,Luyksgestel
+1935,5.34,50.93,Belgium,Hasselt
+1935,5.435,49.84,Belgium,Neufchateau
+1935,5.48,51.44,Netherlands,Eindhoven
+1935,5.53,49.57,Belgium,Virton
+1935,5.57,50.64,Belgium,Liegi
+1935,5.575,50.18,Belgium,La Roche
+1935,5.65,51.79,Netherlands,Ravenstein
+1935,5.69,50.85,Netherlands,Maastricht
+1935,5.71,51.25,Netherlands,Weert
+1935,5.715,50.0,Belgium,Bastogne
+1935,5.75,50.885,Netherlands,Meerssen
+1935,5.8,53.2,Netherlands,Leeuwarden
+1935,5.81,49.685,Belgium,Arlon
+1935,5.85,51.835,Netherlands,Nimega
+1935,5.855,51.0,Netherlands,Sittard
+1935,5.86,50.49,Belgium,Spa
+1935,5.86,50.59,Belgium,Verviers
+1935,5.905,51.005,German Reich,Selfkant (Tuddern)
+1935,5.91,51.99,Netherlands,Arnhem
+1935,5.92,50.725,Belgium,Homburg
+1935,5.93,50.395,Belgium,Stavelot
+1935,5.94,51.935,Netherlands,Huissen
+1935,5.96,50.71,Belgium,Montzen
+1935,5.965,50.66,Belgium,Welkenraedt
+1935,5.975,50.885,Netherlands,Heerlen
+1935,5.975,51.525,Netherlands,Venray
+1935,5.975,51.695,Netherlands,Gennep
+1935,5.985,49.51,Luxembourg,Esch
+1935,5.99,50.215,Belgium,Beho
+1935,5.99,51.19,Netherlands,Roermond
+1935,6.01,50.773,Netherlands,Vaals
+1935,6.03,50.055,Luxembourg,Clervaux
+1935,6.035,50.63,Belgium,Eupen
+1935,6.04,50.425,Belgium,Malmedy
+1935,6.055,50.866,Netherlands,Kerkrade
+1935,6.072,49.622,Luxembourg,Strassen
+1935,6.075,51.93,Netherlands,Zevenaar
+1935,6.09,50.775,German Reich,Aquisgrana
+1935,6.09,52.51,Netherlands,Zwolle
+1935,6.095,50.87,German Reich,Herzogenrath
+1935,6.1,51.06,German Reich,Heinsberg
+1935,6.1,51.868,Netherlands,Lobith
+1935,6.115,50.675,Belgium,Raeren
+1935,6.127,50.28,Belgium,Sankt Vith
+1935,6.132,49.611,Luxembourg,Lussemburgo citta
+1935,6.14,51.79,German Reich,Kleve
+1935,6.16,49.87,Luxembourg,Diekirch
+1935,6.16,51.37,Netherlands,Venlo
+1935,6.165,51.865,German Reich,Elten
+1935,6.2,49.935,Luxembourg,Vianden
+1935,6.2,50.645,German Reich,Roetgen
+1935,6.205,50.425,Belgium,Butgenbach
+1935,6.21,51.96,Netherlands,Wehl
+1935,6.225,50.52,German Reich,Kalterherberg
+1935,6.25,50.555,German Reich,Monschau
+1935,6.25,51.835,German Reich,Emmerich
+1935,6.26,50.405,Belgium,Bullingen
+1935,6.27,50.46,Belgium,Elsenborn
+1935,6.34,49.555,Luxembourg,Remich
+1935,6.415,49.812,Luxembourg,Echternach
+1935,6.485,51.87,Netherlands,Dinxperlo
+1935,6.56,52.99,Netherlands,Assen
+1935,6.57,53.22,Netherlands,Groninga
+1935,6.72,51.97,Netherlands,Winterswijk
+1935,6.735,52.662,Netherlands,Coevorden
+1935,6.88,52.22,Netherlands,Enschede
+1935,6.9,52.78,Netherlands,Emmen
+1935,6.995,52.262,Netherlands,Losser
+1935,6.995,52.378,Netherlands,Denekamp
+1935,7.03,52.212,German Reich,Gronau
+1935,7.07,52.435,German Reich,Nordhorn
+1935,7.16,52.3,German Reich,Bentheim
+1935,7.2,53.18,Netherlands,Bad Nieuweschans
+1940,2.66,51.07,Belgium (German military administration),Furnes
+1940,2.73,50.855,Belgium (German military administration),Poperinge
+1940,2.75,51.125,Belgium (German military administration),Nieuport
+1940,2.825,50.784,Belgium (German military administration),Kemmel
+1940,2.88,51.03,Belgium (German military administration),Diksmuide est
+1940,2.885,50.85,Belgium (German military administration),Ypres
+1940,2.905,50.765,Belgium (German military administration),Messines
+1940,2.92,50.915,Belgium (German military administration),Langemark
+1940,2.95,51.2,Belgium (German military administration),Ostenda
+1940,3.22,51.21,Belgium (German military administration),Bruges
+1940,3.26,50.83,Belgium (German military administration),Courtrai
+1940,3.39,50.6,Belgium (German military administration),Tournai
+1940,3.49,51.325,Netherlands (German-occupied),Oostburg
+1940,3.62,51.5,Netherlands (German-occupied),Middelburg
+1940,3.72,51.05,Belgium (German military administration),Gand
+1940,3.84,51.31,Netherlands (German-occupied),Terneuzen
+1940,3.95,50.45,Belgium (German military administration),Mons
+1940,4.055,51.285,Netherlands (German-occupied),Hulst
+1940,4.32,50.05,Belgium (German military administration),Chimay
+1940,4.33,52.07,Netherlands (German-occupied),L'Aia
+1940,4.35,50.85,Belgium (German military administration),Bruxelles
+1940,4.43,51.21,Belgium (German military administration),Anversa
+1940,4.44,50.41,Belgium (German military administration),Charleroi
+1940,4.48,51.93,Netherlands (German-occupied),Rotterdam
+1940,4.54,50.19,Belgium (German military administration),Philippeville
+1940,4.65,52.38,Netherlands (German-occupied),Haarlem
+1940,4.7,50.88,Belgium (German military administration),Lovanio
+1940,4.78,51.59,Netherlands (German-occupied),Breda
+1940,4.82,53.08,Netherlands (German-occupied),Texel
+1940,4.87,50.46,Belgium (German military administration),Namur
+1940,4.9,52.37,Netherlands (German-occupied),Amsterdam
+1940,4.93,50.26,Belgium (German military administration),Dinant
+1940,4.94,51.32,Belgium (German military administration),Turnhout
+1940,5.07,49.8,Belgium (German military administration),Bouillon
+1940,5.09,51.56,Netherlands (German-occupied),Tilburg
+1940,5.12,52.09,Netherlands (German-occupied),Utrecht
+1940,5.3,51.69,Netherlands (German-occupied),'s-Hertogenbosch
+1940,5.31,51.23,Belgium (German military administration),Lommel
+1940,5.32,51.285,Netherlands (German-occupied),Luyksgestel
+1940,5.34,50.93,Belgium (German military administration),Hasselt
+1940,5.435,49.84,Belgium (German military administration),Neufchateau
+1940,5.48,51.44,Netherlands (German-occupied),Eindhoven
+1940,5.53,49.57,Belgium (German military administration),Virton
+1940,5.57,50.64,Belgium (German military administration),Liegi
+1940,5.575,50.18,Belgium (German military administration),La Roche
+1940,5.65,51.79,Netherlands (German-occupied),Ravenstein
+1940,5.69,50.85,Netherlands (German-occupied),Maastricht
+1940,5.71,51.25,Netherlands (German-occupied),Weert
+1940,5.715,50.0,Belgium (German military administration),Bastogne
+1940,5.75,50.885,Netherlands (German-occupied),Meerssen
+1940,5.8,53.2,Netherlands (German-occupied),Leeuwarden
+1940,5.81,49.685,Belgium (German military administration),Arlon
+1940,5.85,51.835,Netherlands (German-occupied),Nimega
+1940,5.855,51.0,Netherlands (German-occupied),Sittard
+1940,5.86,50.49,Belgium (German military administration),Spa
+1940,5.86,50.59,Belgium (German military administration),Verviers
+1940,5.905,51.005,German Reich,Selfkant (Tuddern)
+1940,5.91,51.99,Netherlands (German-occupied),Arnhem
+1940,5.92,50.725,German Reich,Homburg
+1940,5.93,50.395,Belgium (German military administration),Stavelot
+1940,5.94,51.935,Netherlands (German-occupied),Huissen
+1940,5.96,50.71,German Reich,Montzen
+1940,5.965,50.66,German Reich,Welkenraedt
+1940,5.975,50.885,Netherlands (German-occupied),Heerlen
+1940,5.975,51.525,Netherlands (German-occupied),Venray
+1940,5.975,51.695,Netherlands (German-occupied),Gennep
+1940,5.985,49.51,Luxembourg (German-administered),Esch
+1940,5.99,50.215,German Reich,Beho
+1940,5.99,51.19,Netherlands (German-occupied),Roermond
+1940,6.01,50.773,Netherlands (German-occupied),Vaals
+1940,6.03,50.055,Luxembourg (German-administered),Clervaux
+1940,6.035,50.63,German Reich,Eupen
+1940,6.04,50.425,German Reich,Malmedy
+1940,6.055,50.866,Netherlands (German-occupied),Kerkrade
+1940,6.072,49.622,Luxembourg (German-administered),Strassen
+1940,6.075,51.93,Netherlands (German-occupied),Zevenaar
+1940,6.09,50.775,German Reich,Aquisgrana
+1940,6.09,52.51,Netherlands (German-occupied),Zwolle
+1940,6.095,50.87,German Reich,Herzogenrath
+1940,6.1,51.06,German Reich,Heinsberg
+1940,6.1,51.868,Netherlands (German-occupied),Lobith
+1940,6.115,50.675,German Reich,Raeren
+1940,6.127,50.28,German Reich,Sankt Vith
+1940,6.132,49.611,Luxembourg (German-administered),Lussemburgo citta
+1940,6.14,51.79,German Reich,Kleve
+1940,6.16,49.87,Luxembourg (German-administered),Diekirch
+1940,6.16,51.37,Netherlands (German-occupied),Venlo
+1940,6.165,51.865,German Reich,Elten
+1940,6.2,49.935,Luxembourg (German-administered),Vianden
+1940,6.2,50.645,German Reich,Roetgen
+1940,6.205,50.425,German Reich,Butgenbach
+1940,6.21,51.96,Netherlands (German-occupied),Wehl
+1940,6.225,50.52,German Reich,Kalterherberg
+1940,6.25,50.555,German Reich,Monschau
+1940,6.25,51.835,German Reich,Emmerich
+1940,6.26,50.405,German Reich,Bullingen
+1940,6.27,50.46,German Reich,Elsenborn
+1940,6.34,49.555,Luxembourg (German-administered),Remich
+1940,6.415,49.812,Luxembourg (German-administered),Echternach
+1940,6.485,51.87,Netherlands (German-occupied),Dinxperlo
+1940,6.56,52.99,Netherlands (German-occupied),Assen
+1940,6.57,53.22,Netherlands (German-occupied),Groninga
+1940,6.72,51.97,Netherlands (German-occupied),Winterswijk
+1940,6.735,52.662,Netherlands (German-occupied),Coevorden
+1940,6.88,52.22,Netherlands (German-occupied),Enschede
+1940,6.9,52.78,Netherlands (German-occupied),Emmen
+1940,6.995,52.262,Netherlands (German-occupied),Losser
+1940,6.995,52.378,Netherlands (German-occupied),Denekamp
+1940,7.03,52.212,German Reich,Gronau
+1940,7.07,52.435,German Reich,Nordhorn
+1940,7.16,52.3,German Reich,Bentheim
+1940,7.2,53.18,Netherlands (German-occupied),Bad Nieuweschans
+1945,2.66,51.07,Belgium,Furnes
+1945,2.73,50.855,Belgium,Poperinge
+1945,2.75,51.125,Belgium,Nieuport
+1945,2.825,50.784,Belgium,Kemmel
+1945,2.88,51.03,Belgium,Diksmuide est
+1945,2.885,50.85,Belgium,Ypres
+1945,2.905,50.765,Belgium,Messines
+1945,2.92,50.915,Belgium,Langemark
+1945,2.95,51.2,Belgium,Ostenda
+1945,3.22,51.21,Belgium,Bruges
+1945,3.26,50.83,Belgium,Courtrai
+1945,3.39,50.6,Belgium,Tournai
+1945,3.49,51.325,Netherlands,Oostburg
+1945,3.62,51.5,Netherlands,Middelburg
+1945,3.72,51.05,Belgium,Gand
+1945,3.84,51.31,Netherlands,Terneuzen
+1945,3.95,50.45,Belgium,Mons
+1945,4.055,51.285,Netherlands,Hulst
+1945,4.32,50.05,Belgium,Chimay
+1945,4.33,52.07,Netherlands,L'Aia
+1945,4.35,50.85,Belgium,Bruxelles
+1945,4.43,51.21,Belgium,Anversa
+1945,4.44,50.41,Belgium,Charleroi
+1945,4.48,51.93,Netherlands,Rotterdam
+1945,4.54,50.19,Belgium,Philippeville
+1945,4.65,52.38,Netherlands,Haarlem
+1945,4.7,50.88,Belgium,Lovanio
+1945,4.78,51.59,Netherlands,Breda
+1945,4.82,53.08,Netherlands,Texel
+1945,4.87,50.46,Belgium,Namur
+1945,4.9,52.37,Netherlands,Amsterdam
+1945,4.93,50.26,Belgium,Dinant
+1945,4.94,51.32,Belgium,Turnhout
+1945,5.07,49.8,Belgium,Bouillon
+1945,5.09,51.56,Netherlands,Tilburg
+1945,5.12,52.09,Netherlands,Utrecht
+1945,5.3,51.69,Netherlands,'s-Hertogenbosch
+1945,5.31,51.23,Belgium,Lommel
+1945,5.32,51.285,Netherlands,Luyksgestel
+1945,5.34,50.93,Belgium,Hasselt
+1945,5.435,49.84,Belgium,Neufchateau
+1945,5.48,51.44,Netherlands,Eindhoven
+1945,5.53,49.57,Belgium,Virton
+1945,5.57,50.64,Belgium,Liegi
+1945,5.575,50.18,Belgium,La Roche
+1945,5.65,51.79,Netherlands,Ravenstein
+1945,5.69,50.85,Netherlands,Maastricht
+1945,5.71,51.25,Netherlands,Weert
+1945,5.715,50.0,Belgium,Bastogne
+1945,5.75,50.885,Netherlands,Meerssen
+1945,5.8,53.2,Netherlands,Leeuwarden
+1945,5.81,49.685,Belgium,Arlon
+1945,5.85,51.835,Netherlands,Nimega
+1945,5.855,51.0,Netherlands,Sittard
+1945,5.86,50.49,Belgium,Spa
+1945,5.86,50.59,Belgium,Verviers
+1945,5.905,51.005,Germany (British occupation zone),Selfkant (Tuddern)
+1945,5.91,51.99,Netherlands,Arnhem
+1945,5.92,50.725,Belgium,Homburg
+1945,5.93,50.395,Belgium,Stavelot
+1945,5.94,51.935,Netherlands,Huissen
+1945,5.96,50.71,Belgium,Montzen
+1945,5.965,50.66,Belgium,Welkenraedt
+1945,5.975,50.885,Netherlands,Heerlen
+1945,5.975,51.525,Netherlands,Venray
+1945,5.975,51.695,Netherlands,Gennep
+1945,5.985,49.51,Luxembourg,Esch
+1945,5.99,50.215,Belgium,Beho
+1945,5.99,51.19,Netherlands,Roermond
+1945,6.01,50.773,Netherlands,Vaals
+1945,6.03,50.055,Luxembourg,Clervaux
+1945,6.035,50.63,Belgium,Eupen
+1945,6.04,50.425,Belgium,Malmedy
+1945,6.055,50.866,Netherlands,Kerkrade
+1945,6.072,49.622,Luxembourg,Strassen
+1945,6.075,51.93,Netherlands,Zevenaar
+1945,6.09,50.775,Germany (British occupation zone),Aquisgrana
+1945,6.09,52.51,Netherlands,Zwolle
+1945,6.095,50.87,Germany (British occupation zone),Herzogenrath
+1945,6.1,51.06,Germany (British occupation zone),Heinsberg
+1945,6.1,51.868,Netherlands,Lobith
+1945,6.115,50.675,Belgium,Raeren
+1945,6.127,50.28,Belgium,Sankt Vith
+1945,6.132,49.611,Luxembourg,Lussemburgo citta
+1945,6.14,51.79,Germany (British occupation zone),Kleve
+1945,6.16,49.87,Luxembourg,Diekirch
+1945,6.16,51.37,Netherlands,Venlo
+1945,6.165,51.865,Germany (British occupation zone),Elten
+1945,6.2,49.935,Luxembourg,Vianden
+1945,6.2,50.645,Germany (British occupation zone),Roetgen
+1945,6.205,50.425,Belgium,Butgenbach
+1945,6.21,51.96,Netherlands,Wehl
+1945,6.225,50.52,Germany (British occupation zone),Kalterherberg
+1945,6.25,50.555,Germany (British occupation zone),Monschau
+1945,6.25,51.835,Germany (British occupation zone),Emmerich
+1945,6.26,50.405,Belgium,Bullingen
+1945,6.27,50.46,Belgium,Elsenborn
+1945,6.34,49.555,Luxembourg,Remich
+1945,6.415,49.812,Luxembourg,Echternach
+1945,6.485,51.87,Netherlands,Dinxperlo
+1945,6.56,52.99,Netherlands,Assen
+1945,6.57,53.22,Netherlands,Groninga
+1945,6.72,51.97,Netherlands,Winterswijk
+1945,6.735,52.662,Netherlands,Coevorden
+1945,6.88,52.22,Netherlands,Enschede
+1945,6.9,52.78,Netherlands,Emmen
+1945,6.995,52.262,Netherlands,Losser
+1945,6.995,52.378,Netherlands,Denekamp
+1945,7.03,52.212,Germany (British occupation zone),Gronau
+1945,7.07,52.435,Germany (British occupation zone),Nordhorn
+1945,7.16,52.3,Germany (British occupation zone),Bentheim
+1945,7.2,53.18,Netherlands,Bad Nieuweschans
+1950,2.66,51.07,Belgium,Furnes
+1950,2.73,50.855,Belgium,Poperinge
+1950,2.75,51.125,Belgium,Nieuport
+1950,2.825,50.784,Belgium,Kemmel
+1950,2.88,51.03,Belgium,Diksmuide est
+1950,2.885,50.85,Belgium,Ypres
+1950,2.905,50.765,Belgium,Messines
+1950,2.92,50.915,Belgium,Langemark
+1950,2.95,51.2,Belgium,Ostenda
+1950,3.22,51.21,Belgium,Bruges
+1950,3.26,50.83,Belgium,Courtrai
+1950,3.39,50.6,Belgium,Tournai
+1950,3.49,51.325,Netherlands,Oostburg
+1950,3.62,51.5,Netherlands,Middelburg
+1950,3.72,51.05,Belgium,Gand
+1950,3.84,51.31,Netherlands,Terneuzen
+1950,3.95,50.45,Belgium,Mons
+1950,4.055,51.285,Netherlands,Hulst
+1950,4.32,50.05,Belgium,Chimay
+1950,4.33,52.07,Netherlands,L'Aia
+1950,4.35,50.85,Belgium,Bruxelles
+1950,4.43,51.21,Belgium,Anversa
+1950,4.44,50.41,Belgium,Charleroi
+1950,4.48,51.93,Netherlands,Rotterdam
+1950,4.54,50.19,Belgium,Philippeville
+1950,4.65,52.38,Netherlands,Haarlem
+1950,4.7,50.88,Belgium,Lovanio
+1950,4.78,51.59,Netherlands,Breda
+1950,4.82,53.08,Netherlands,Texel
+1950,4.87,50.46,Belgium,Namur
+1950,4.9,52.37,Netherlands,Amsterdam
+1950,4.93,50.26,Belgium,Dinant
+1950,4.94,51.32,Belgium,Turnhout
+1950,5.07,49.8,Belgium,Bouillon
+1950,5.09,51.56,Netherlands,Tilburg
+1950,5.12,52.09,Netherlands,Utrecht
+1950,5.3,51.69,Netherlands,'s-Hertogenbosch
+1950,5.31,51.23,Belgium,Lommel
+1950,5.32,51.285,Netherlands,Luyksgestel
+1950,5.34,50.93,Belgium,Hasselt
+1950,5.435,49.84,Belgium,Neufchateau
+1950,5.48,51.44,Netherlands,Eindhoven
+1950,5.53,49.57,Belgium,Virton
+1950,5.57,50.64,Belgium,Liegi
+1950,5.575,50.18,Belgium,La Roche
+1950,5.65,51.79,Netherlands,Ravenstein
+1950,5.69,50.85,Netherlands,Maastricht
+1950,5.71,51.25,Netherlands,Weert
+1950,5.715,50.0,Belgium,Bastogne
+1950,5.75,50.885,Netherlands,Meerssen
+1950,5.8,53.2,Netherlands,Leeuwarden
+1950,5.81,49.685,Belgium,Arlon
+1950,5.85,51.835,Netherlands,Nimega
+1950,5.855,51.0,Netherlands,Sittard
+1950,5.86,50.49,Belgium,Spa
+1950,5.86,50.59,Belgium,Verviers
+1950,5.905,51.005,Netherlands,Selfkant (Tuddern)
+1950,5.91,51.99,Netherlands,Arnhem
+1950,5.92,50.725,Belgium,Homburg
+1950,5.93,50.395,Belgium,Stavelot
+1950,5.94,51.935,Netherlands,Huissen
+1950,5.96,50.71,Belgium,Montzen
+1950,5.965,50.66,Belgium,Welkenraedt
+1950,5.975,50.885,Netherlands,Heerlen
+1950,5.975,51.525,Netherlands,Venray
+1950,5.975,51.695,Netherlands,Gennep
+1950,5.985,49.51,Luxembourg,Esch
+1950,5.99,50.215,Belgium,Beho
+1950,5.99,51.19,Netherlands,Roermond
+1950,6.01,50.773,Netherlands,Vaals
+1950,6.03,50.055,Luxembourg,Clervaux
+1950,6.035,50.63,Belgium,Eupen
+1950,6.04,50.425,Belgium,Malmedy
+1950,6.055,50.866,Netherlands,Kerkrade
+1950,6.072,49.622,Luxembourg,Strassen
+1950,6.075,51.93,Netherlands,Zevenaar
+1950,6.09,50.775,West Germany,Aquisgrana
+1950,6.09,52.51,Netherlands,Zwolle
+1950,6.095,50.87,West Germany,Herzogenrath
+1950,6.1,51.06,West Germany,Heinsberg
+1950,6.1,51.868,Netherlands,Lobith
+1950,6.115,50.675,Belgium,Raeren
+1950,6.127,50.28,Belgium,Sankt Vith
+1950,6.132,49.611,Luxembourg,Lussemburgo citta
+1950,6.14,51.79,West Germany,Kleve
+1950,6.16,49.87,Luxembourg,Diekirch
+1950,6.16,51.37,Netherlands,Venlo
+1950,6.165,51.865,Netherlands,Elten
+1950,6.2,49.935,Luxembourg,Vianden
+1950,6.2,50.645,West Germany,Roetgen
+1950,6.205,50.425,Belgium,Butgenbach
+1950,6.21,51.96,Netherlands,Wehl
+1950,6.225,50.52,West Germany,Kalterherberg
+1950,6.25,50.555,West Germany,Monschau
+1950,6.25,51.835,West Germany,Emmerich
+1950,6.26,50.405,Belgium,Bullingen
+1950,6.27,50.46,Belgium,Elsenborn
+1950,6.34,49.555,Luxembourg,Remich
+1950,6.415,49.812,Luxembourg,Echternach
+1950,6.485,51.87,Netherlands,Dinxperlo
+1950,6.56,52.99,Netherlands,Assen
+1950,6.57,53.22,Netherlands,Groninga
+1950,6.72,51.97,Netherlands,Winterswijk
+1950,6.735,52.662,Netherlands,Coevorden
+1950,6.88,52.22,Netherlands,Enschede
+1950,6.9,52.78,Netherlands,Emmen
+1950,6.995,52.262,Netherlands,Losser
+1950,6.995,52.378,Netherlands,Denekamp
+1950,7.03,52.212,West Germany,Gronau
+1950,7.07,52.435,West Germany,Nordhorn
+1950,7.16,52.3,West Germany,Bentheim
+1950,7.2,53.18,Netherlands,Bad Nieuweschans
+1955,2.66,51.07,Belgium,Furnes
+1955,2.73,50.855,Belgium,Poperinge
+1955,2.75,51.125,Belgium,Nieuport
+1955,2.825,50.784,Belgium,Kemmel
+1955,2.88,51.03,Belgium,Diksmuide est
+1955,2.885,50.85,Belgium,Ypres
+1955,2.905,50.765,Belgium,Messines
+1955,2.92,50.915,Belgium,Langemark
+1955,2.95,51.2,Belgium,Ostenda
+1955,3.22,51.21,Belgium,Bruges
+1955,3.26,50.83,Belgium,Courtrai
+1955,3.39,50.6,Belgium,Tournai
+1955,3.49,51.325,Netherlands,Oostburg
+1955,3.62,51.5,Netherlands,Middelburg
+1955,3.72,51.05,Belgium,Gand
+1955,3.84,51.31,Netherlands,Terneuzen
+1955,3.95,50.45,Belgium,Mons
+1955,4.055,51.285,Netherlands,Hulst
+1955,4.32,50.05,Belgium,Chimay
+1955,4.33,52.07,Netherlands,L'Aia
+1955,4.35,50.85,Belgium,Bruxelles
+1955,4.43,51.21,Belgium,Anversa
+1955,4.44,50.41,Belgium,Charleroi
+1955,4.48,51.93,Netherlands,Rotterdam
+1955,4.54,50.19,Belgium,Philippeville
+1955,4.65,52.38,Netherlands,Haarlem
+1955,4.7,50.88,Belgium,Lovanio
+1955,4.78,51.59,Netherlands,Breda
+1955,4.82,53.08,Netherlands,Texel
+1955,4.87,50.46,Belgium,Namur
+1955,4.9,52.37,Netherlands,Amsterdam
+1955,4.93,50.26,Belgium,Dinant
+1955,4.94,51.32,Belgium,Turnhout
+1955,5.07,49.8,Belgium,Bouillon
+1955,5.09,51.56,Netherlands,Tilburg
+1955,5.12,52.09,Netherlands,Utrecht
+1955,5.3,51.69,Netherlands,'s-Hertogenbosch
+1955,5.31,51.23,Belgium,Lommel
+1955,5.32,51.285,Netherlands,Luyksgestel
+1955,5.34,50.93,Belgium,Hasselt
+1955,5.435,49.84,Belgium,Neufchateau
+1955,5.48,51.44,Netherlands,Eindhoven
+1955,5.53,49.57,Belgium,Virton
+1955,5.57,50.64,Belgium,Liegi
+1955,5.575,50.18,Belgium,La Roche
+1955,5.65,51.79,Netherlands,Ravenstein
+1955,5.69,50.85,Netherlands,Maastricht
+1955,5.71,51.25,Netherlands,Weert
+1955,5.715,50.0,Belgium,Bastogne
+1955,5.75,50.885,Netherlands,Meerssen
+1955,5.8,53.2,Netherlands,Leeuwarden
+1955,5.81,49.685,Belgium,Arlon
+1955,5.85,51.835,Netherlands,Nimega
+1955,5.855,51.0,Netherlands,Sittard
+1955,5.86,50.49,Belgium,Spa
+1955,5.86,50.59,Belgium,Verviers
+1955,5.905,51.005,Netherlands,Selfkant (Tuddern)
+1955,5.91,51.99,Netherlands,Arnhem
+1955,5.92,50.725,Belgium,Homburg
+1955,5.93,50.395,Belgium,Stavelot
+1955,5.94,51.935,Netherlands,Huissen
+1955,5.96,50.71,Belgium,Montzen
+1955,5.965,50.66,Belgium,Welkenraedt
+1955,5.975,50.885,Netherlands,Heerlen
+1955,5.975,51.525,Netherlands,Venray
+1955,5.975,51.695,Netherlands,Gennep
+1955,5.985,49.51,Luxembourg,Esch
+1955,5.99,50.215,Belgium,Beho
+1955,5.99,51.19,Netherlands,Roermond
+1955,6.01,50.773,Netherlands,Vaals
+1955,6.03,50.055,Luxembourg,Clervaux
+1955,6.035,50.63,Belgium,Eupen
+1955,6.04,50.425,Belgium,Malmedy
+1955,6.055,50.866,Netherlands,Kerkrade
+1955,6.072,49.622,Luxembourg,Strassen
+1955,6.075,51.93,Netherlands,Zevenaar
+1955,6.09,50.775,West Germany,Aquisgrana
+1955,6.09,52.51,Netherlands,Zwolle
+1955,6.095,50.87,West Germany,Herzogenrath
+1955,6.1,51.06,West Germany,Heinsberg
+1955,6.1,51.868,Netherlands,Lobith
+1955,6.115,50.675,Belgium,Raeren
+1955,6.127,50.28,Belgium,Sankt Vith
+1955,6.132,49.611,Luxembourg,Lussemburgo citta
+1955,6.14,51.79,West Germany,Kleve
+1955,6.16,49.87,Luxembourg,Diekirch
+1955,6.16,51.37,Netherlands,Venlo
+1955,6.165,51.865,Netherlands,Elten
+1955,6.2,49.935,Luxembourg,Vianden
+1955,6.2,50.645,West Germany,Roetgen
+1955,6.205,50.425,Belgium,Butgenbach
+1955,6.21,51.96,Netherlands,Wehl
+1955,6.225,50.52,West Germany,Kalterherberg
+1955,6.25,50.555,West Germany,Monschau
+1955,6.25,51.835,West Germany,Emmerich
+1955,6.26,50.405,Belgium,Bullingen
+1955,6.27,50.46,Belgium,Elsenborn
+1955,6.34,49.555,Luxembourg,Remich
+1955,6.415,49.812,Luxembourg,Echternach
+1955,6.485,51.87,Netherlands,Dinxperlo
+1955,6.56,52.99,Netherlands,Assen
+1955,6.57,53.22,Netherlands,Groninga
+1955,6.72,51.97,Netherlands,Winterswijk
+1955,6.735,52.662,Netherlands,Coevorden
+1955,6.88,52.22,Netherlands,Enschede
+1955,6.9,52.78,Netherlands,Emmen
+1955,6.995,52.262,Netherlands,Losser
+1955,6.995,52.378,Netherlands,Denekamp
+1955,7.03,52.212,West Germany,Gronau
+1955,7.07,52.435,West Germany,Nordhorn
+1955,7.16,52.3,West Germany,Bentheim
+1955,7.2,53.18,Netherlands,Bad Nieuweschans
+1960,2.66,51.07,Belgium,Furnes
+1960,2.73,50.855,Belgium,Poperinge
+1960,2.75,51.125,Belgium,Nieuport
+1960,2.825,50.784,Belgium,Kemmel
+1960,2.88,51.03,Belgium,Diksmuide est
+1960,2.885,50.85,Belgium,Ypres
+1960,2.905,50.765,Belgium,Messines
+1960,2.92,50.915,Belgium,Langemark
+1960,2.95,51.2,Belgium,Ostenda
+1960,3.22,51.21,Belgium,Bruges
+1960,3.26,50.83,Belgium,Courtrai
+1960,3.39,50.6,Belgium,Tournai
+1960,3.49,51.325,Netherlands,Oostburg
+1960,3.62,51.5,Netherlands,Middelburg
+1960,3.72,51.05,Belgium,Gand
+1960,3.84,51.31,Netherlands,Terneuzen
+1960,3.95,50.45,Belgium,Mons
+1960,4.055,51.285,Netherlands,Hulst
+1960,4.32,50.05,Belgium,Chimay
+1960,4.33,52.07,Netherlands,L'Aia
+1960,4.35,50.85,Belgium,Bruxelles
+1960,4.43,51.21,Belgium,Anversa
+1960,4.44,50.41,Belgium,Charleroi
+1960,4.48,51.93,Netherlands,Rotterdam
+1960,4.54,50.19,Belgium,Philippeville
+1960,4.65,52.38,Netherlands,Haarlem
+1960,4.7,50.88,Belgium,Lovanio
+1960,4.78,51.59,Netherlands,Breda
+1960,4.82,53.08,Netherlands,Texel
+1960,4.87,50.46,Belgium,Namur
+1960,4.9,52.37,Netherlands,Amsterdam
+1960,4.93,50.26,Belgium,Dinant
+1960,4.94,51.32,Belgium,Turnhout
+1960,5.07,49.8,Belgium,Bouillon
+1960,5.09,51.56,Netherlands,Tilburg
+1960,5.12,52.09,Netherlands,Utrecht
+1960,5.3,51.69,Netherlands,'s-Hertogenbosch
+1960,5.31,51.23,Belgium,Lommel
+1960,5.32,51.285,Netherlands,Luyksgestel
+1960,5.34,50.93,Belgium,Hasselt
+1960,5.435,49.84,Belgium,Neufchateau
+1960,5.48,51.44,Netherlands,Eindhoven
+1960,5.53,49.57,Belgium,Virton
+1960,5.57,50.64,Belgium,Liegi
+1960,5.575,50.18,Belgium,La Roche
+1960,5.65,51.79,Netherlands,Ravenstein
+1960,5.69,50.85,Netherlands,Maastricht
+1960,5.71,51.25,Netherlands,Weert
+1960,5.715,50.0,Belgium,Bastogne
+1960,5.75,50.885,Netherlands,Meerssen
+1960,5.8,53.2,Netherlands,Leeuwarden
+1960,5.81,49.685,Belgium,Arlon
+1960,5.85,51.835,Netherlands,Nimega
+1960,5.855,51.0,Netherlands,Sittard
+1960,5.86,50.49,Belgium,Spa
+1960,5.86,50.59,Belgium,Verviers
+1960,5.905,51.005,Netherlands,Selfkant (Tuddern)
+1960,5.91,51.99,Netherlands,Arnhem
+1960,5.92,50.725,Belgium,Homburg
+1960,5.93,50.395,Belgium,Stavelot
+1960,5.94,51.935,Netherlands,Huissen
+1960,5.96,50.71,Belgium,Montzen
+1960,5.965,50.66,Belgium,Welkenraedt
+1960,5.975,50.885,Netherlands,Heerlen
+1960,5.975,51.525,Netherlands,Venray
+1960,5.975,51.695,Netherlands,Gennep
+1960,5.985,49.51,Luxembourg,Esch
+1960,5.99,50.215,Belgium,Beho
+1960,5.99,51.19,Netherlands,Roermond
+1960,6.01,50.773,Netherlands,Vaals
+1960,6.03,50.055,Luxembourg,Clervaux
+1960,6.035,50.63,Belgium,Eupen
+1960,6.04,50.425,Belgium,Malmedy
+1960,6.055,50.866,Netherlands,Kerkrade
+1960,6.072,49.622,Luxembourg,Strassen
+1960,6.075,51.93,Netherlands,Zevenaar
+1960,6.09,50.775,West Germany,Aquisgrana
+1960,6.09,52.51,Netherlands,Zwolle
+1960,6.095,50.87,West Germany,Herzogenrath
+1960,6.1,51.06,West Germany,Heinsberg
+1960,6.1,51.868,Netherlands,Lobith
+1960,6.115,50.675,Belgium,Raeren
+1960,6.127,50.28,Belgium,Sankt Vith
+1960,6.132,49.611,Luxembourg,Lussemburgo citta
+1960,6.14,51.79,West Germany,Kleve
+1960,6.16,49.87,Luxembourg,Diekirch
+1960,6.16,51.37,Netherlands,Venlo
+1960,6.165,51.865,Netherlands,Elten
+1960,6.2,49.935,Luxembourg,Vianden
+1960,6.2,50.645,West Germany,Roetgen
+1960,6.205,50.425,Belgium,Butgenbach
+1960,6.21,51.96,Netherlands,Wehl
+1960,6.225,50.52,West Germany,Kalterherberg
+1960,6.25,50.555,West Germany,Monschau
+1960,6.25,51.835,West Germany,Emmerich
+1960,6.26,50.405,Belgium,Bullingen
+1960,6.27,50.46,Belgium,Elsenborn
+1960,6.34,49.555,Luxembourg,Remich
+1960,6.415,49.812,Luxembourg,Echternach
+1960,6.485,51.87,Netherlands,Dinxperlo
+1960,6.56,52.99,Netherlands,Assen
+1960,6.57,53.22,Netherlands,Groninga
+1960,6.72,51.97,Netherlands,Winterswijk
+1960,6.735,52.662,Netherlands,Coevorden
+1960,6.88,52.22,Netherlands,Enschede
+1960,6.9,52.78,Netherlands,Emmen
+1960,6.995,52.262,Netherlands,Losser
+1960,6.995,52.378,Netherlands,Denekamp
+1960,7.03,52.212,West Germany,Gronau
+1960,7.07,52.435,West Germany,Nordhorn
+1960,7.16,52.3,West Germany,Bentheim
+1960,7.2,53.18,Netherlands,Bad Nieuweschans
+1965,2.66,51.07,Belgium,Furnes
+1965,2.73,50.855,Belgium,Poperinge
+1965,2.75,51.125,Belgium,Nieuport
+1965,2.825,50.784,Belgium,Kemmel
+1965,2.88,51.03,Belgium,Diksmuide est
+1965,2.885,50.85,Belgium,Ypres
+1965,2.905,50.765,Belgium,Messines
+1965,2.92,50.915,Belgium,Langemark
+1965,2.95,51.2,Belgium,Ostenda
+1965,3.22,51.21,Belgium,Bruges
+1965,3.26,50.83,Belgium,Courtrai
+1965,3.39,50.6,Belgium,Tournai
+1965,3.49,51.325,Netherlands,Oostburg
+1965,3.62,51.5,Netherlands,Middelburg
+1965,3.72,51.05,Belgium,Gand
+1965,3.84,51.31,Netherlands,Terneuzen
+1965,3.95,50.45,Belgium,Mons
+1965,4.055,51.285,Netherlands,Hulst
+1965,4.32,50.05,Belgium,Chimay
+1965,4.33,52.07,Netherlands,L'Aia
+1965,4.35,50.85,Belgium,Bruxelles
+1965,4.43,51.21,Belgium,Anversa
+1965,4.44,50.41,Belgium,Charleroi
+1965,4.48,51.93,Netherlands,Rotterdam
+1965,4.54,50.19,Belgium,Philippeville
+1965,4.65,52.38,Netherlands,Haarlem
+1965,4.7,50.88,Belgium,Lovanio
+1965,4.78,51.59,Netherlands,Breda
+1965,4.82,53.08,Netherlands,Texel
+1965,4.87,50.46,Belgium,Namur
+1965,4.9,52.37,Netherlands,Amsterdam
+1965,4.93,50.26,Belgium,Dinant
+1965,4.94,51.32,Belgium,Turnhout
+1965,5.07,49.8,Belgium,Bouillon
+1965,5.09,51.56,Netherlands,Tilburg
+1965,5.12,52.09,Netherlands,Utrecht
+1965,5.3,51.69,Netherlands,'s-Hertogenbosch
+1965,5.31,51.23,Belgium,Lommel
+1965,5.32,51.285,Netherlands,Luyksgestel
+1965,5.34,50.93,Belgium,Hasselt
+1965,5.435,49.84,Belgium,Neufchateau
+1965,5.48,51.44,Netherlands,Eindhoven
+1965,5.53,49.57,Belgium,Virton
+1965,5.57,50.64,Belgium,Liegi
+1965,5.575,50.18,Belgium,La Roche
+1965,5.65,51.79,Netherlands,Ravenstein
+1965,5.69,50.85,Netherlands,Maastricht
+1965,5.71,51.25,Netherlands,Weert
+1965,5.715,50.0,Belgium,Bastogne
+1965,5.75,50.885,Netherlands,Meerssen
+1965,5.8,53.2,Netherlands,Leeuwarden
+1965,5.81,49.685,Belgium,Arlon
+1965,5.85,51.835,Netherlands,Nimega
+1965,5.855,51.0,Netherlands,Sittard
+1965,5.86,50.49,Belgium,Spa
+1965,5.86,50.59,Belgium,Verviers
+1965,5.905,51.005,West Germany,Selfkant (Tuddern)
+1965,5.91,51.99,Netherlands,Arnhem
+1965,5.92,50.725,Belgium,Homburg
+1965,5.93,50.395,Belgium,Stavelot
+1965,5.94,51.935,Netherlands,Huissen
+1965,5.96,50.71,Belgium,Montzen
+1965,5.965,50.66,Belgium,Welkenraedt
+1965,5.975,50.885,Netherlands,Heerlen
+1965,5.975,51.525,Netherlands,Venray
+1965,5.975,51.695,Netherlands,Gennep
+1965,5.985,49.51,Luxembourg,Esch
+1965,5.99,50.215,Belgium,Beho
+1965,5.99,51.19,Netherlands,Roermond
+1965,6.01,50.773,Netherlands,Vaals
+1965,6.03,50.055,Luxembourg,Clervaux
+1965,6.035,50.63,Belgium,Eupen
+1965,6.04,50.425,Belgium,Malmedy
+1965,6.055,50.866,Netherlands,Kerkrade
+1965,6.072,49.622,Luxembourg,Strassen
+1965,6.075,51.93,Netherlands,Zevenaar
+1965,6.09,50.775,West Germany,Aquisgrana
+1965,6.09,52.51,Netherlands,Zwolle
+1965,6.095,50.87,West Germany,Herzogenrath
+1965,6.1,51.06,West Germany,Heinsberg
+1965,6.1,51.868,Netherlands,Lobith
+1965,6.115,50.675,Belgium,Raeren
+1965,6.127,50.28,Belgium,Sankt Vith
+1965,6.132,49.611,Luxembourg,Lussemburgo citta
+1965,6.14,51.79,West Germany,Kleve
+1965,6.16,49.87,Luxembourg,Diekirch
+1965,6.16,51.37,Netherlands,Venlo
+1965,6.165,51.865,West Germany,Elten
+1965,6.2,49.935,Luxembourg,Vianden
+1965,6.2,50.645,West Germany,Roetgen
+1965,6.205,50.425,Belgium,Butgenbach
+1965,6.21,51.96,Netherlands,Wehl
+1965,6.225,50.52,West Germany,Kalterherberg
+1965,6.25,50.555,West Germany,Monschau
+1965,6.25,51.835,West Germany,Emmerich
+1965,6.26,50.405,Belgium,Bullingen
+1965,6.27,50.46,Belgium,Elsenborn
+1965,6.34,49.555,Luxembourg,Remich
+1965,6.415,49.812,Luxembourg,Echternach
+1965,6.485,51.87,Netherlands,Dinxperlo
+1965,6.56,52.99,Netherlands,Assen
+1965,6.57,53.22,Netherlands,Groninga
+1965,6.72,51.97,Netherlands,Winterswijk
+1965,6.735,52.662,Netherlands,Coevorden
+1965,6.88,52.22,Netherlands,Enschede
+1965,6.9,52.78,Netherlands,Emmen
+1965,6.995,52.262,Netherlands,Losser
+1965,6.995,52.378,Netherlands,Denekamp
+1965,7.03,52.212,West Germany,Gronau
+1965,7.07,52.435,West Germany,Nordhorn
+1965,7.16,52.3,West Germany,Bentheim
+1965,7.2,53.18,Netherlands,Bad Nieuweschans
+1970,2.66,51.07,Belgium,Furnes
+1970,2.73,50.855,Belgium,Poperinge
+1970,2.75,51.125,Belgium,Nieuport
+1970,2.825,50.784,Belgium,Kemmel
+1970,2.88,51.03,Belgium,Diksmuide est
+1970,2.885,50.85,Belgium,Ypres
+1970,2.905,50.765,Belgium,Messines
+1970,2.92,50.915,Belgium,Langemark
+1970,2.95,51.2,Belgium,Ostenda
+1970,3.22,51.21,Belgium,Bruges
+1970,3.26,50.83,Belgium,Courtrai
+1970,3.39,50.6,Belgium,Tournai
+1970,3.49,51.325,Netherlands,Oostburg
+1970,3.62,51.5,Netherlands,Middelburg
+1970,3.72,51.05,Belgium,Gand
+1970,3.84,51.31,Netherlands,Terneuzen
+1970,3.95,50.45,Belgium,Mons
+1970,4.055,51.285,Netherlands,Hulst
+1970,4.32,50.05,Belgium,Chimay
+1970,4.33,52.07,Netherlands,L'Aia
+1970,4.35,50.85,Belgium,Bruxelles
+1970,4.43,51.21,Belgium,Anversa
+1970,4.44,50.41,Belgium,Charleroi
+1970,4.48,51.93,Netherlands,Rotterdam
+1970,4.54,50.19,Belgium,Philippeville
+1970,4.65,52.38,Netherlands,Haarlem
+1970,4.7,50.88,Belgium,Lovanio
+1970,4.78,51.59,Netherlands,Breda
+1970,4.82,53.08,Netherlands,Texel
+1970,4.87,50.46,Belgium,Namur
+1970,4.9,52.37,Netherlands,Amsterdam
+1970,4.93,50.26,Belgium,Dinant
+1970,4.94,51.32,Belgium,Turnhout
+1970,5.07,49.8,Belgium,Bouillon
+1970,5.09,51.56,Netherlands,Tilburg
+1970,5.12,52.09,Netherlands,Utrecht
+1970,5.3,51.69,Netherlands,'s-Hertogenbosch
+1970,5.31,51.23,Belgium,Lommel
+1970,5.32,51.285,Netherlands,Luyksgestel
+1970,5.34,50.93,Belgium,Hasselt
+1970,5.435,49.84,Belgium,Neufchateau
+1970,5.48,51.44,Netherlands,Eindhoven
+1970,5.53,49.57,Belgium,Virton
+1970,5.57,50.64,Belgium,Liegi
+1970,5.575,50.18,Belgium,La Roche
+1970,5.65,51.79,Netherlands,Ravenstein
+1970,5.69,50.85,Netherlands,Maastricht
+1970,5.71,51.25,Netherlands,Weert
+1970,5.715,50.0,Belgium,Bastogne
+1970,5.75,50.885,Netherlands,Meerssen
+1970,5.8,53.2,Netherlands,Leeuwarden
+1970,5.81,49.685,Belgium,Arlon
+1970,5.85,51.835,Netherlands,Nimega
+1970,5.855,51.0,Netherlands,Sittard
+1970,5.86,50.49,Belgium,Spa
+1970,5.86,50.59,Belgium,Verviers
+1970,5.905,51.005,West Germany,Selfkant (Tuddern)
+1970,5.91,51.99,Netherlands,Arnhem
+1970,5.92,50.725,Belgium,Homburg
+1970,5.93,50.395,Belgium,Stavelot
+1970,5.94,51.935,Netherlands,Huissen
+1970,5.96,50.71,Belgium,Montzen
+1970,5.965,50.66,Belgium,Welkenraedt
+1970,5.975,50.885,Netherlands,Heerlen
+1970,5.975,51.525,Netherlands,Venray
+1970,5.975,51.695,Netherlands,Gennep
+1970,5.985,49.51,Luxembourg,Esch
+1970,5.99,50.215,Belgium,Beho
+1970,5.99,51.19,Netherlands,Roermond
+1970,6.01,50.773,Netherlands,Vaals
+1970,6.03,50.055,Luxembourg,Clervaux
+1970,6.035,50.63,Belgium,Eupen
+1970,6.04,50.425,Belgium,Malmedy
+1970,6.055,50.866,Netherlands,Kerkrade
+1970,6.072,49.622,Luxembourg,Strassen
+1970,6.075,51.93,Netherlands,Zevenaar
+1970,6.09,50.775,West Germany,Aquisgrana
+1970,6.09,52.51,Netherlands,Zwolle
+1970,6.095,50.87,West Germany,Herzogenrath
+1970,6.1,51.06,West Germany,Heinsberg
+1970,6.1,51.868,Netherlands,Lobith
+1970,6.115,50.675,Belgium,Raeren
+1970,6.127,50.28,Belgium,Sankt Vith
+1970,6.132,49.611,Luxembourg,Lussemburgo citta
+1970,6.14,51.79,West Germany,Kleve
+1970,6.16,49.87,Luxembourg,Diekirch
+1970,6.16,51.37,Netherlands,Venlo
+1970,6.165,51.865,West Germany,Elten
+1970,6.2,49.935,Luxembourg,Vianden
+1970,6.2,50.645,West Germany,Roetgen
+1970,6.205,50.425,Belgium,Butgenbach
+1970,6.21,51.96,Netherlands,Wehl
+1970,6.225,50.52,West Germany,Kalterherberg
+1970,6.25,50.555,West Germany,Monschau
+1970,6.25,51.835,West Germany,Emmerich
+1970,6.26,50.405,Belgium,Bullingen
+1970,6.27,50.46,Belgium,Elsenborn
+1970,6.34,49.555,Luxembourg,Remich
+1970,6.415,49.812,Luxembourg,Echternach
+1970,6.485,51.87,Netherlands,Dinxperlo
+1970,6.56,52.99,Netherlands,Assen
+1970,6.57,53.22,Netherlands,Groninga
+1970,6.72,51.97,Netherlands,Winterswijk
+1970,6.735,52.662,Netherlands,Coevorden
+1970,6.88,52.22,Netherlands,Enschede
+1970,6.9,52.78,Netherlands,Emmen
+1970,6.995,52.262,Netherlands,Losser
+1970,6.995,52.378,Netherlands,Denekamp
+1970,7.03,52.212,West Germany,Gronau
+1970,7.07,52.435,West Germany,Nordhorn
+1970,7.16,52.3,West Germany,Bentheim
+1970,7.2,53.18,Netherlands,Bad Nieuweschans
+1975,2.66,51.07,Belgium,Furnes
+1975,2.73,50.855,Belgium,Poperinge
+1975,2.75,51.125,Belgium,Nieuport
+1975,2.825,50.784,Belgium,Kemmel
+1975,2.88,51.03,Belgium,Diksmuide est
+1975,2.885,50.85,Belgium,Ypres
+1975,2.905,50.765,Belgium,Messines
+1975,2.92,50.915,Belgium,Langemark
+1975,2.95,51.2,Belgium,Ostenda
+1975,3.22,51.21,Belgium,Bruges
+1975,3.26,50.83,Belgium,Courtrai
+1975,3.39,50.6,Belgium,Tournai
+1975,3.49,51.325,Netherlands,Oostburg
+1975,3.62,51.5,Netherlands,Middelburg
+1975,3.72,51.05,Belgium,Gand
+1975,3.84,51.31,Netherlands,Terneuzen
+1975,3.95,50.45,Belgium,Mons
+1975,4.055,51.285,Netherlands,Hulst
+1975,4.32,50.05,Belgium,Chimay
+1975,4.33,52.07,Netherlands,L'Aia
+1975,4.35,50.85,Belgium,Bruxelles
+1975,4.43,51.21,Belgium,Anversa
+1975,4.44,50.41,Belgium,Charleroi
+1975,4.48,51.93,Netherlands,Rotterdam
+1975,4.54,50.19,Belgium,Philippeville
+1975,4.65,52.38,Netherlands,Haarlem
+1975,4.7,50.88,Belgium,Lovanio
+1975,4.78,51.59,Netherlands,Breda
+1975,4.82,53.08,Netherlands,Texel
+1975,4.87,50.46,Belgium,Namur
+1975,4.9,52.37,Netherlands,Amsterdam
+1975,4.93,50.26,Belgium,Dinant
+1975,4.94,51.32,Belgium,Turnhout
+1975,5.07,49.8,Belgium,Bouillon
+1975,5.09,51.56,Netherlands,Tilburg
+1975,5.12,52.09,Netherlands,Utrecht
+1975,5.3,51.69,Netherlands,'s-Hertogenbosch
+1975,5.31,51.23,Belgium,Lommel
+1975,5.32,51.285,Netherlands,Luyksgestel
+1975,5.34,50.93,Belgium,Hasselt
+1975,5.435,49.84,Belgium,Neufchateau
+1975,5.48,51.44,Netherlands,Eindhoven
+1975,5.53,49.57,Belgium,Virton
+1975,5.57,50.64,Belgium,Liegi
+1975,5.575,50.18,Belgium,La Roche
+1975,5.65,51.79,Netherlands,Ravenstein
+1975,5.69,50.85,Netherlands,Maastricht
+1975,5.71,51.25,Netherlands,Weert
+1975,5.715,50.0,Belgium,Bastogne
+1975,5.75,50.885,Netherlands,Meerssen
+1975,5.8,53.2,Netherlands,Leeuwarden
+1975,5.81,49.685,Belgium,Arlon
+1975,5.85,51.835,Netherlands,Nimega
+1975,5.855,51.0,Netherlands,Sittard
+1975,5.86,50.49,Belgium,Spa
+1975,5.86,50.59,Belgium,Verviers
+1975,5.905,51.005,West Germany,Selfkant (Tuddern)
+1975,5.91,51.99,Netherlands,Arnhem
+1975,5.92,50.725,Belgium,Homburg
+1975,5.93,50.395,Belgium,Stavelot
+1975,5.94,51.935,Netherlands,Huissen
+1975,5.96,50.71,Belgium,Montzen
+1975,5.965,50.66,Belgium,Welkenraedt
+1975,5.975,50.885,Netherlands,Heerlen
+1975,5.975,51.525,Netherlands,Venray
+1975,5.975,51.695,Netherlands,Gennep
+1975,5.985,49.51,Luxembourg,Esch
+1975,5.99,50.215,Belgium,Beho
+1975,5.99,51.19,Netherlands,Roermond
+1975,6.01,50.773,Netherlands,Vaals
+1975,6.03,50.055,Luxembourg,Clervaux
+1975,6.035,50.63,Belgium,Eupen
+1975,6.04,50.425,Belgium,Malmedy
+1975,6.055,50.866,Netherlands,Kerkrade
+1975,6.072,49.622,Luxembourg,Strassen
+1975,6.075,51.93,Netherlands,Zevenaar
+1975,6.09,50.775,West Germany,Aquisgrana
+1975,6.09,52.51,Netherlands,Zwolle
+1975,6.095,50.87,West Germany,Herzogenrath
+1975,6.1,51.06,West Germany,Heinsberg
+1975,6.1,51.868,Netherlands,Lobith
+1975,6.115,50.675,Belgium,Raeren
+1975,6.127,50.28,Belgium,Sankt Vith
+1975,6.132,49.611,Luxembourg,Lussemburgo citta
+1975,6.14,51.79,West Germany,Kleve
+1975,6.16,49.87,Luxembourg,Diekirch
+1975,6.16,51.37,Netherlands,Venlo
+1975,6.165,51.865,West Germany,Elten
+1975,6.2,49.935,Luxembourg,Vianden
+1975,6.2,50.645,West Germany,Roetgen
+1975,6.205,50.425,Belgium,Butgenbach
+1975,6.21,51.96,Netherlands,Wehl
+1975,6.225,50.52,West Germany,Kalterherberg
+1975,6.25,50.555,West Germany,Monschau
+1975,6.25,51.835,West Germany,Emmerich
+1975,6.26,50.405,Belgium,Bullingen
+1975,6.27,50.46,Belgium,Elsenborn
+1975,6.34,49.555,Luxembourg,Remich
+1975,6.415,49.812,Luxembourg,Echternach
+1975,6.485,51.87,Netherlands,Dinxperlo
+1975,6.56,52.99,Netherlands,Assen
+1975,6.57,53.22,Netherlands,Groninga
+1975,6.72,51.97,Netherlands,Winterswijk
+1975,6.735,52.662,Netherlands,Coevorden
+1975,6.88,52.22,Netherlands,Enschede
+1975,6.9,52.78,Netherlands,Emmen
+1975,6.995,52.262,Netherlands,Losser
+1975,6.995,52.378,Netherlands,Denekamp
+1975,7.03,52.212,West Germany,Gronau
+1975,7.07,52.435,West Germany,Nordhorn
+1975,7.16,52.3,West Germany,Bentheim
+1975,7.2,53.18,Netherlands,Bad Nieuweschans
+1980,2.66,51.07,Belgium,Furnes
+1980,2.73,50.855,Belgium,Poperinge
+1980,2.75,51.125,Belgium,Nieuport
+1980,2.825,50.784,Belgium,Kemmel
+1980,2.88,51.03,Belgium,Diksmuide est
+1980,2.885,50.85,Belgium,Ypres
+1980,2.905,50.765,Belgium,Messines
+1980,2.92,50.915,Belgium,Langemark
+1980,2.95,51.2,Belgium,Ostenda
+1980,3.22,51.21,Belgium,Bruges
+1980,3.26,50.83,Belgium,Courtrai
+1980,3.39,50.6,Belgium,Tournai
+1980,3.49,51.325,Netherlands,Oostburg
+1980,3.62,51.5,Netherlands,Middelburg
+1980,3.72,51.05,Belgium,Gand
+1980,3.84,51.31,Netherlands,Terneuzen
+1980,3.95,50.45,Belgium,Mons
+1980,4.055,51.285,Netherlands,Hulst
+1980,4.32,50.05,Belgium,Chimay
+1980,4.33,52.07,Netherlands,L'Aia
+1980,4.35,50.85,Belgium,Bruxelles
+1980,4.43,51.21,Belgium,Anversa
+1980,4.44,50.41,Belgium,Charleroi
+1980,4.48,51.93,Netherlands,Rotterdam
+1980,4.54,50.19,Belgium,Philippeville
+1980,4.65,52.38,Netherlands,Haarlem
+1980,4.7,50.88,Belgium,Lovanio
+1980,4.78,51.59,Netherlands,Breda
+1980,4.82,53.08,Netherlands,Texel
+1980,4.87,50.46,Belgium,Namur
+1980,4.9,52.37,Netherlands,Amsterdam
+1980,4.93,50.26,Belgium,Dinant
+1980,4.94,51.32,Belgium,Turnhout
+1980,5.07,49.8,Belgium,Bouillon
+1980,5.09,51.56,Netherlands,Tilburg
+1980,5.12,52.09,Netherlands,Utrecht
+1980,5.3,51.69,Netherlands,'s-Hertogenbosch
+1980,5.31,51.23,Belgium,Lommel
+1980,5.32,51.285,Netherlands,Luyksgestel
+1980,5.34,50.93,Belgium,Hasselt
+1980,5.435,49.84,Belgium,Neufchateau
+1980,5.48,51.44,Netherlands,Eindhoven
+1980,5.53,49.57,Belgium,Virton
+1980,5.57,50.64,Belgium,Liegi
+1980,5.575,50.18,Belgium,La Roche
+1980,5.65,51.79,Netherlands,Ravenstein
+1980,5.69,50.85,Netherlands,Maastricht
+1980,5.71,51.25,Netherlands,Weert
+1980,5.715,50.0,Belgium,Bastogne
+1980,5.75,50.885,Netherlands,Meerssen
+1980,5.8,53.2,Netherlands,Leeuwarden
+1980,5.81,49.685,Belgium,Arlon
+1980,5.85,51.835,Netherlands,Nimega
+1980,5.855,51.0,Netherlands,Sittard
+1980,5.86,50.49,Belgium,Spa
+1980,5.86,50.59,Belgium,Verviers
+1980,5.905,51.005,West Germany,Selfkant (Tuddern)
+1980,5.91,51.99,Netherlands,Arnhem
+1980,5.92,50.725,Belgium,Homburg
+1980,5.93,50.395,Belgium,Stavelot
+1980,5.94,51.935,Netherlands,Huissen
+1980,5.96,50.71,Belgium,Montzen
+1980,5.965,50.66,Belgium,Welkenraedt
+1980,5.975,50.885,Netherlands,Heerlen
+1980,5.975,51.525,Netherlands,Venray
+1980,5.975,51.695,Netherlands,Gennep
+1980,5.985,49.51,Luxembourg,Esch
+1980,5.99,50.215,Belgium,Beho
+1980,5.99,51.19,Netherlands,Roermond
+1980,6.01,50.773,Netherlands,Vaals
+1980,6.03,50.055,Luxembourg,Clervaux
+1980,6.035,50.63,Belgium,Eupen
+1980,6.04,50.425,Belgium,Malmedy
+1980,6.055,50.866,Netherlands,Kerkrade
+1980,6.072,49.622,Luxembourg,Strassen
+1980,6.075,51.93,Netherlands,Zevenaar
+1980,6.09,50.775,West Germany,Aquisgrana
+1980,6.09,52.51,Netherlands,Zwolle
+1980,6.095,50.87,West Germany,Herzogenrath
+1980,6.1,51.06,West Germany,Heinsberg
+1980,6.1,51.868,Netherlands,Lobith
+1980,6.115,50.675,Belgium,Raeren
+1980,6.127,50.28,Belgium,Sankt Vith
+1980,6.132,49.611,Luxembourg,Lussemburgo citta
+1980,6.14,51.79,West Germany,Kleve
+1980,6.16,49.87,Luxembourg,Diekirch
+1980,6.16,51.37,Netherlands,Venlo
+1980,6.165,51.865,West Germany,Elten
+1980,6.2,49.935,Luxembourg,Vianden
+1980,6.2,50.645,West Germany,Roetgen
+1980,6.205,50.425,Belgium,Butgenbach
+1980,6.21,51.96,Netherlands,Wehl
+1980,6.225,50.52,West Germany,Kalterherberg
+1980,6.25,50.555,West Germany,Monschau
+1980,6.25,51.835,West Germany,Emmerich
+1980,6.26,50.405,Belgium,Bullingen
+1980,6.27,50.46,Belgium,Elsenborn
+1980,6.34,49.555,Luxembourg,Remich
+1980,6.415,49.812,Luxembourg,Echternach
+1980,6.485,51.87,Netherlands,Dinxperlo
+1980,6.56,52.99,Netherlands,Assen
+1980,6.57,53.22,Netherlands,Groninga
+1980,6.72,51.97,Netherlands,Winterswijk
+1980,6.735,52.662,Netherlands,Coevorden
+1980,6.88,52.22,Netherlands,Enschede
+1980,6.9,52.78,Netherlands,Emmen
+1980,6.995,52.262,Netherlands,Losser
+1980,6.995,52.378,Netherlands,Denekamp
+1980,7.03,52.212,West Germany,Gronau
+1980,7.07,52.435,West Germany,Nordhorn
+1980,7.16,52.3,West Germany,Bentheim
+1980,7.2,53.18,Netherlands,Bad Nieuweschans
+1985,2.66,51.07,Belgium,Furnes
+1985,2.73,50.855,Belgium,Poperinge
+1985,2.75,51.125,Belgium,Nieuport
+1985,2.825,50.784,Belgium,Kemmel
+1985,2.88,51.03,Belgium,Diksmuide est
+1985,2.885,50.85,Belgium,Ypres
+1985,2.905,50.765,Belgium,Messines
+1985,2.92,50.915,Belgium,Langemark
+1985,2.95,51.2,Belgium,Ostenda
+1985,3.22,51.21,Belgium,Bruges
+1985,3.26,50.83,Belgium,Courtrai
+1985,3.39,50.6,Belgium,Tournai
+1985,3.49,51.325,Netherlands,Oostburg
+1985,3.62,51.5,Netherlands,Middelburg
+1985,3.72,51.05,Belgium,Gand
+1985,3.84,51.31,Netherlands,Terneuzen
+1985,3.95,50.45,Belgium,Mons
+1985,4.055,51.285,Netherlands,Hulst
+1985,4.32,50.05,Belgium,Chimay
+1985,4.33,52.07,Netherlands,L'Aia
+1985,4.35,50.85,Belgium,Bruxelles
+1985,4.43,51.21,Belgium,Anversa
+1985,4.44,50.41,Belgium,Charleroi
+1985,4.48,51.93,Netherlands,Rotterdam
+1985,4.54,50.19,Belgium,Philippeville
+1985,4.65,52.38,Netherlands,Haarlem
+1985,4.7,50.88,Belgium,Lovanio
+1985,4.78,51.59,Netherlands,Breda
+1985,4.82,53.08,Netherlands,Texel
+1985,4.87,50.46,Belgium,Namur
+1985,4.9,52.37,Netherlands,Amsterdam
+1985,4.93,50.26,Belgium,Dinant
+1985,4.94,51.32,Belgium,Turnhout
+1985,5.07,49.8,Belgium,Bouillon
+1985,5.09,51.56,Netherlands,Tilburg
+1985,5.12,52.09,Netherlands,Utrecht
+1985,5.3,51.69,Netherlands,'s-Hertogenbosch
+1985,5.31,51.23,Belgium,Lommel
+1985,5.32,51.285,Netherlands,Luyksgestel
+1985,5.34,50.93,Belgium,Hasselt
+1985,5.435,49.84,Belgium,Neufchateau
+1985,5.48,51.44,Netherlands,Eindhoven
+1985,5.53,49.57,Belgium,Virton
+1985,5.57,50.64,Belgium,Liegi
+1985,5.575,50.18,Belgium,La Roche
+1985,5.65,51.79,Netherlands,Ravenstein
+1985,5.69,50.85,Netherlands,Maastricht
+1985,5.71,51.25,Netherlands,Weert
+1985,5.715,50.0,Belgium,Bastogne
+1985,5.75,50.885,Netherlands,Meerssen
+1985,5.8,53.2,Netherlands,Leeuwarden
+1985,5.81,49.685,Belgium,Arlon
+1985,5.85,51.835,Netherlands,Nimega
+1985,5.855,51.0,Netherlands,Sittard
+1985,5.86,50.49,Belgium,Spa
+1985,5.86,50.59,Belgium,Verviers
+1985,5.905,51.005,West Germany,Selfkant (Tuddern)
+1985,5.91,51.99,Netherlands,Arnhem
+1985,5.92,50.725,Belgium,Homburg
+1985,5.93,50.395,Belgium,Stavelot
+1985,5.94,51.935,Netherlands,Huissen
+1985,5.96,50.71,Belgium,Montzen
+1985,5.965,50.66,Belgium,Welkenraedt
+1985,5.975,50.885,Netherlands,Heerlen
+1985,5.975,51.525,Netherlands,Venray
+1985,5.975,51.695,Netherlands,Gennep
+1985,5.985,49.51,Luxembourg,Esch
+1985,5.99,50.215,Belgium,Beho
+1985,5.99,51.19,Netherlands,Roermond
+1985,6.01,50.773,Netherlands,Vaals
+1985,6.03,50.055,Luxembourg,Clervaux
+1985,6.035,50.63,Belgium,Eupen
+1985,6.04,50.425,Belgium,Malmedy
+1985,6.055,50.866,Netherlands,Kerkrade
+1985,6.072,49.622,Luxembourg,Strassen
+1985,6.075,51.93,Netherlands,Zevenaar
+1985,6.09,50.775,West Germany,Aquisgrana
+1985,6.09,52.51,Netherlands,Zwolle
+1985,6.095,50.87,West Germany,Herzogenrath
+1985,6.1,51.06,West Germany,Heinsberg
+1985,6.1,51.868,Netherlands,Lobith
+1985,6.115,50.675,Belgium,Raeren
+1985,6.127,50.28,Belgium,Sankt Vith
+1985,6.132,49.611,Luxembourg,Lussemburgo citta
+1985,6.14,51.79,West Germany,Kleve
+1985,6.16,49.87,Luxembourg,Diekirch
+1985,6.16,51.37,Netherlands,Venlo
+1985,6.165,51.865,West Germany,Elten
+1985,6.2,49.935,Luxembourg,Vianden
+1985,6.2,50.645,West Germany,Roetgen
+1985,6.205,50.425,Belgium,Butgenbach
+1985,6.21,51.96,Netherlands,Wehl
+1985,6.225,50.52,West Germany,Kalterherberg
+1985,6.25,50.555,West Germany,Monschau
+1985,6.25,51.835,West Germany,Emmerich
+1985,6.26,50.405,Belgium,Bullingen
+1985,6.27,50.46,Belgium,Elsenborn
+1985,6.34,49.555,Luxembourg,Remich
+1985,6.415,49.812,Luxembourg,Echternach
+1985,6.485,51.87,Netherlands,Dinxperlo
+1985,6.56,52.99,Netherlands,Assen
+1985,6.57,53.22,Netherlands,Groninga
+1985,6.72,51.97,Netherlands,Winterswijk
+1985,6.735,52.662,Netherlands,Coevorden
+1985,6.88,52.22,Netherlands,Enschede
+1985,6.9,52.78,Netherlands,Emmen
+1985,6.995,52.262,Netherlands,Losser
+1985,6.995,52.378,Netherlands,Denekamp
+1985,7.03,52.212,West Germany,Gronau
+1985,7.07,52.435,West Germany,Nordhorn
+1985,7.16,52.3,West Germany,Bentheim
+1985,7.2,53.18,Netherlands,Bad Nieuweschans
+1990,2.66,51.07,Belgium,Furnes
+1990,2.73,50.855,Belgium,Poperinge
+1990,2.75,51.125,Belgium,Nieuport
+1990,2.825,50.784,Belgium,Kemmel
+1990,2.88,51.03,Belgium,Diksmuide est
+1990,2.885,50.85,Belgium,Ypres
+1990,2.905,50.765,Belgium,Messines
+1990,2.92,50.915,Belgium,Langemark
+1990,2.95,51.2,Belgium,Ostenda
+1990,3.22,51.21,Belgium,Bruges
+1990,3.26,50.83,Belgium,Courtrai
+1990,3.39,50.6,Belgium,Tournai
+1990,3.49,51.325,Netherlands,Oostburg
+1990,3.62,51.5,Netherlands,Middelburg
+1990,3.72,51.05,Belgium,Gand
+1990,3.84,51.31,Netherlands,Terneuzen
+1990,3.95,50.45,Belgium,Mons
+1990,4.055,51.285,Netherlands,Hulst
+1990,4.32,50.05,Belgium,Chimay
+1990,4.33,52.07,Netherlands,L'Aia
+1990,4.35,50.85,Belgium,Bruxelles
+1990,4.43,51.21,Belgium,Anversa
+1990,4.44,50.41,Belgium,Charleroi
+1990,4.48,51.93,Netherlands,Rotterdam
+1990,4.54,50.19,Belgium,Philippeville
+1990,4.65,52.38,Netherlands,Haarlem
+1990,4.7,50.88,Belgium,Lovanio
+1990,4.78,51.59,Netherlands,Breda
+1990,4.82,53.08,Netherlands,Texel
+1990,4.87,50.46,Belgium,Namur
+1990,4.9,52.37,Netherlands,Amsterdam
+1990,4.93,50.26,Belgium,Dinant
+1990,4.94,51.32,Belgium,Turnhout
+1990,5.07,49.8,Belgium,Bouillon
+1990,5.09,51.56,Netherlands,Tilburg
+1990,5.12,52.09,Netherlands,Utrecht
+1990,5.3,51.69,Netherlands,'s-Hertogenbosch
+1990,5.31,51.23,Belgium,Lommel
+1990,5.32,51.285,Netherlands,Luyksgestel
+1990,5.34,50.93,Belgium,Hasselt
+1990,5.435,49.84,Belgium,Neufchateau
+1990,5.48,51.44,Netherlands,Eindhoven
+1990,5.53,49.57,Belgium,Virton
+1990,5.57,50.64,Belgium,Liegi
+1990,5.575,50.18,Belgium,La Roche
+1990,5.65,51.79,Netherlands,Ravenstein
+1990,5.69,50.85,Netherlands,Maastricht
+1990,5.71,51.25,Netherlands,Weert
+1990,5.715,50.0,Belgium,Bastogne
+1990,5.75,50.885,Netherlands,Meerssen
+1990,5.8,53.2,Netherlands,Leeuwarden
+1990,5.81,49.685,Belgium,Arlon
+1990,5.85,51.835,Netherlands,Nimega
+1990,5.855,51.0,Netherlands,Sittard
+1990,5.86,50.49,Belgium,Spa
+1990,5.86,50.59,Belgium,Verviers
+1990,5.905,51.005,Germany,Selfkant (Tuddern)
+1990,5.91,51.99,Netherlands,Arnhem
+1990,5.92,50.725,Belgium,Homburg
+1990,5.93,50.395,Belgium,Stavelot
+1990,5.94,51.935,Netherlands,Huissen
+1990,5.96,50.71,Belgium,Montzen
+1990,5.965,50.66,Belgium,Welkenraedt
+1990,5.975,50.885,Netherlands,Heerlen
+1990,5.975,51.525,Netherlands,Venray
+1990,5.975,51.695,Netherlands,Gennep
+1990,5.985,49.51,Luxembourg,Esch
+1990,5.99,50.215,Belgium,Beho
+1990,5.99,51.19,Netherlands,Roermond
+1990,6.01,50.773,Netherlands,Vaals
+1990,6.03,50.055,Luxembourg,Clervaux
+1990,6.035,50.63,Belgium,Eupen
+1990,6.04,50.425,Belgium,Malmedy
+1990,6.055,50.866,Netherlands,Kerkrade
+1990,6.072,49.622,Luxembourg,Strassen
+1990,6.075,51.93,Netherlands,Zevenaar
+1990,6.09,50.775,Germany,Aquisgrana
+1990,6.09,52.51,Netherlands,Zwolle
+1990,6.095,50.87,Germany,Herzogenrath
+1990,6.1,51.06,Germany,Heinsberg
+1990,6.1,51.868,Netherlands,Lobith
+1990,6.115,50.675,Belgium,Raeren
+1990,6.127,50.28,Belgium,Sankt Vith
+1990,6.132,49.611,Luxembourg,Lussemburgo citta
+1990,6.14,51.79,Germany,Kleve
+1990,6.16,49.87,Luxembourg,Diekirch
+1990,6.16,51.37,Netherlands,Venlo
+1990,6.165,51.865,Germany,Elten
+1990,6.2,49.935,Luxembourg,Vianden
+1990,6.2,50.645,Germany,Roetgen
+1990,6.205,50.425,Belgium,Butgenbach
+1990,6.21,51.96,Netherlands,Wehl
+1990,6.225,50.52,Germany,Kalterherberg
+1990,6.25,50.555,Germany,Monschau
+1990,6.25,51.835,Germany,Emmerich
+1990,6.26,50.405,Belgium,Bullingen
+1990,6.27,50.46,Belgium,Elsenborn
+1990,6.34,49.555,Luxembourg,Remich
+1990,6.415,49.812,Luxembourg,Echternach
+1990,6.485,51.87,Netherlands,Dinxperlo
+1990,6.56,52.99,Netherlands,Assen
+1990,6.57,53.22,Netherlands,Groninga
+1990,6.72,51.97,Netherlands,Winterswijk
+1990,6.735,52.662,Netherlands,Coevorden
+1990,6.88,52.22,Netherlands,Enschede
+1990,6.9,52.78,Netherlands,Emmen
+1990,6.995,52.262,Netherlands,Losser
+1990,6.995,52.378,Netherlands,Denekamp
+1990,7.03,52.212,Germany,Gronau
+1990,7.07,52.435,Germany,Nordhorn
+1990,7.16,52.3,Germany,Bentheim
+1990,7.2,53.18,Netherlands,Bad Nieuweschans
+1995,2.66,51.07,Belgium,Furnes
+1995,2.73,50.855,Belgium,Poperinge
+1995,2.75,51.125,Belgium,Nieuport
+1995,2.825,50.784,Belgium,Kemmel
+1995,2.88,51.03,Belgium,Diksmuide est
+1995,2.885,50.85,Belgium,Ypres
+1995,2.905,50.765,Belgium,Messines
+1995,2.92,50.915,Belgium,Langemark
+1995,2.95,51.2,Belgium,Ostenda
+1995,3.22,51.21,Belgium,Bruges
+1995,3.26,50.83,Belgium,Courtrai
+1995,3.39,50.6,Belgium,Tournai
+1995,3.49,51.325,Netherlands,Oostburg
+1995,3.62,51.5,Netherlands,Middelburg
+1995,3.72,51.05,Belgium,Gand
+1995,3.84,51.31,Netherlands,Terneuzen
+1995,3.95,50.45,Belgium,Mons
+1995,4.055,51.285,Netherlands,Hulst
+1995,4.32,50.05,Belgium,Chimay
+1995,4.33,52.07,Netherlands,L'Aia
+1995,4.35,50.85,Belgium,Bruxelles
+1995,4.43,51.21,Belgium,Anversa
+1995,4.44,50.41,Belgium,Charleroi
+1995,4.48,51.93,Netherlands,Rotterdam
+1995,4.54,50.19,Belgium,Philippeville
+1995,4.65,52.38,Netherlands,Haarlem
+1995,4.7,50.88,Belgium,Lovanio
+1995,4.78,51.59,Netherlands,Breda
+1995,4.82,53.08,Netherlands,Texel
+1995,4.87,50.46,Belgium,Namur
+1995,4.9,52.37,Netherlands,Amsterdam
+1995,4.93,50.26,Belgium,Dinant
+1995,4.94,51.32,Belgium,Turnhout
+1995,5.07,49.8,Belgium,Bouillon
+1995,5.09,51.56,Netherlands,Tilburg
+1995,5.12,52.09,Netherlands,Utrecht
+1995,5.3,51.69,Netherlands,'s-Hertogenbosch
+1995,5.31,51.23,Belgium,Lommel
+1995,5.32,51.285,Netherlands,Luyksgestel
+1995,5.34,50.93,Belgium,Hasselt
+1995,5.435,49.84,Belgium,Neufchateau
+1995,5.48,51.44,Netherlands,Eindhoven
+1995,5.53,49.57,Belgium,Virton
+1995,5.57,50.64,Belgium,Liegi
+1995,5.575,50.18,Belgium,La Roche
+1995,5.65,51.79,Netherlands,Ravenstein
+1995,5.69,50.85,Netherlands,Maastricht
+1995,5.71,51.25,Netherlands,Weert
+1995,5.715,50.0,Belgium,Bastogne
+1995,5.75,50.885,Netherlands,Meerssen
+1995,5.8,53.2,Netherlands,Leeuwarden
+1995,5.81,49.685,Belgium,Arlon
+1995,5.85,51.835,Netherlands,Nimega
+1995,5.855,51.0,Netherlands,Sittard
+1995,5.86,50.49,Belgium,Spa
+1995,5.86,50.59,Belgium,Verviers
+1995,5.905,51.005,Germany,Selfkant (Tuddern)
+1995,5.91,51.99,Netherlands,Arnhem
+1995,5.92,50.725,Belgium,Homburg
+1995,5.93,50.395,Belgium,Stavelot
+1995,5.94,51.935,Netherlands,Huissen
+1995,5.96,50.71,Belgium,Montzen
+1995,5.965,50.66,Belgium,Welkenraedt
+1995,5.975,50.885,Netherlands,Heerlen
+1995,5.975,51.525,Netherlands,Venray
+1995,5.975,51.695,Netherlands,Gennep
+1995,5.985,49.51,Luxembourg,Esch
+1995,5.99,50.215,Belgium,Beho
+1995,5.99,51.19,Netherlands,Roermond
+1995,6.01,50.773,Netherlands,Vaals
+1995,6.03,50.055,Luxembourg,Clervaux
+1995,6.035,50.63,Belgium,Eupen
+1995,6.04,50.425,Belgium,Malmedy
+1995,6.055,50.866,Netherlands,Kerkrade
+1995,6.072,49.622,Luxembourg,Strassen
+1995,6.075,51.93,Netherlands,Zevenaar
+1995,6.09,50.775,Germany,Aquisgrana
+1995,6.09,52.51,Netherlands,Zwolle
+1995,6.095,50.87,Germany,Herzogenrath
+1995,6.1,51.06,Germany,Heinsberg
+1995,6.1,51.868,Netherlands,Lobith
+1995,6.115,50.675,Belgium,Raeren
+1995,6.127,50.28,Belgium,Sankt Vith
+1995,6.132,49.611,Luxembourg,Lussemburgo citta
+1995,6.14,51.79,Germany,Kleve
+1995,6.16,49.87,Luxembourg,Diekirch
+1995,6.16,51.37,Netherlands,Venlo
+1995,6.165,51.865,Germany,Elten
+1995,6.2,49.935,Luxembourg,Vianden
+1995,6.2,50.645,Germany,Roetgen
+1995,6.205,50.425,Belgium,Butgenbach
+1995,6.21,51.96,Netherlands,Wehl
+1995,6.225,50.52,Germany,Kalterherberg
+1995,6.25,50.555,Germany,Monschau
+1995,6.25,51.835,Germany,Emmerich
+1995,6.26,50.405,Belgium,Bullingen
+1995,6.27,50.46,Belgium,Elsenborn
+1995,6.34,49.555,Luxembourg,Remich
+1995,6.415,49.812,Luxembourg,Echternach
+1995,6.485,51.87,Netherlands,Dinxperlo
+1995,6.56,52.99,Netherlands,Assen
+1995,6.57,53.22,Netherlands,Groninga
+1995,6.72,51.97,Netherlands,Winterswijk
+1995,6.735,52.662,Netherlands,Coevorden
+1995,6.88,52.22,Netherlands,Enschede
+1995,6.9,52.78,Netherlands,Emmen
+1995,6.995,52.262,Netherlands,Losser
+1995,6.995,52.378,Netherlands,Denekamp
+1995,7.03,52.212,Germany,Gronau
+1995,7.07,52.435,Germany,Nordhorn
+1995,7.16,52.3,Germany,Bentheim
+1995,7.2,53.18,Netherlands,Bad Nieuweschans
+2000,2.66,51.07,Belgium,Furnes
+2000,2.73,50.855,Belgium,Poperinge
+2000,2.75,51.125,Belgium,Nieuport
+2000,2.825,50.784,Belgium,Kemmel
+2000,2.88,51.03,Belgium,Diksmuide est
+2000,2.885,50.85,Belgium,Ypres
+2000,2.905,50.765,Belgium,Messines
+2000,2.92,50.915,Belgium,Langemark
+2000,2.95,51.2,Belgium,Ostenda
+2000,3.22,51.21,Belgium,Bruges
+2000,3.26,50.83,Belgium,Courtrai
+2000,3.39,50.6,Belgium,Tournai
+2000,3.49,51.325,Netherlands,Oostburg
+2000,3.62,51.5,Netherlands,Middelburg
+2000,3.72,51.05,Belgium,Gand
+2000,3.84,51.31,Netherlands,Terneuzen
+2000,3.95,50.45,Belgium,Mons
+2000,4.055,51.285,Netherlands,Hulst
+2000,4.32,50.05,Belgium,Chimay
+2000,4.33,52.07,Netherlands,L'Aia
+2000,4.35,50.85,Belgium,Bruxelles
+2000,4.43,51.21,Belgium,Anversa
+2000,4.44,50.41,Belgium,Charleroi
+2000,4.48,51.93,Netherlands,Rotterdam
+2000,4.54,50.19,Belgium,Philippeville
+2000,4.65,52.38,Netherlands,Haarlem
+2000,4.7,50.88,Belgium,Lovanio
+2000,4.78,51.59,Netherlands,Breda
+2000,4.82,53.08,Netherlands,Texel
+2000,4.87,50.46,Belgium,Namur
+2000,4.9,52.37,Netherlands,Amsterdam
+2000,4.93,50.26,Belgium,Dinant
+2000,4.94,51.32,Belgium,Turnhout
+2000,5.07,49.8,Belgium,Bouillon
+2000,5.09,51.56,Netherlands,Tilburg
+2000,5.12,52.09,Netherlands,Utrecht
+2000,5.3,51.69,Netherlands,'s-Hertogenbosch
+2000,5.31,51.23,Belgium,Lommel
+2000,5.32,51.285,Netherlands,Luyksgestel
+2000,5.34,50.93,Belgium,Hasselt
+2000,5.435,49.84,Belgium,Neufchateau
+2000,5.48,51.44,Netherlands,Eindhoven
+2000,5.53,49.57,Belgium,Virton
+2000,5.57,50.64,Belgium,Liegi
+2000,5.575,50.18,Belgium,La Roche
+2000,5.65,51.79,Netherlands,Ravenstein
+2000,5.69,50.85,Netherlands,Maastricht
+2000,5.71,51.25,Netherlands,Weert
+2000,5.715,50.0,Belgium,Bastogne
+2000,5.75,50.885,Netherlands,Meerssen
+2000,5.8,53.2,Netherlands,Leeuwarden
+2000,5.81,49.685,Belgium,Arlon
+2000,5.85,51.835,Netherlands,Nimega
+2000,5.855,51.0,Netherlands,Sittard
+2000,5.86,50.49,Belgium,Spa
+2000,5.86,50.59,Belgium,Verviers
+2000,5.905,51.005,Germany,Selfkant (Tuddern)
+2000,5.91,51.99,Netherlands,Arnhem
+2000,5.92,50.725,Belgium,Homburg
+2000,5.93,50.395,Belgium,Stavelot
+2000,5.94,51.935,Netherlands,Huissen
+2000,5.96,50.71,Belgium,Montzen
+2000,5.965,50.66,Belgium,Welkenraedt
+2000,5.975,50.885,Netherlands,Heerlen
+2000,5.975,51.525,Netherlands,Venray
+2000,5.975,51.695,Netherlands,Gennep
+2000,5.985,49.51,Luxembourg,Esch
+2000,5.99,50.215,Belgium,Beho
+2000,5.99,51.19,Netherlands,Roermond
+2000,6.01,50.773,Netherlands,Vaals
+2000,6.03,50.055,Luxembourg,Clervaux
+2000,6.035,50.63,Belgium,Eupen
+2000,6.04,50.425,Belgium,Malmedy
+2000,6.055,50.866,Netherlands,Kerkrade
+2000,6.072,49.622,Luxembourg,Strassen
+2000,6.075,51.93,Netherlands,Zevenaar
+2000,6.09,50.775,Germany,Aquisgrana
+2000,6.09,52.51,Netherlands,Zwolle
+2000,6.095,50.87,Germany,Herzogenrath
+2000,6.1,51.06,Germany,Heinsberg
+2000,6.1,51.868,Netherlands,Lobith
+2000,6.115,50.675,Belgium,Raeren
+2000,6.127,50.28,Belgium,Sankt Vith
+2000,6.132,49.611,Luxembourg,Lussemburgo citta
+2000,6.14,51.79,Germany,Kleve
+2000,6.16,49.87,Luxembourg,Diekirch
+2000,6.16,51.37,Netherlands,Venlo
+2000,6.165,51.865,Germany,Elten
+2000,6.2,49.935,Luxembourg,Vianden
+2000,6.2,50.645,Germany,Roetgen
+2000,6.205,50.425,Belgium,Butgenbach
+2000,6.21,51.96,Netherlands,Wehl
+2000,6.225,50.52,Germany,Kalterherberg
+2000,6.25,50.555,Germany,Monschau
+2000,6.25,51.835,Germany,Emmerich
+2000,6.26,50.405,Belgium,Bullingen
+2000,6.27,50.46,Belgium,Elsenborn
+2000,6.34,49.555,Luxembourg,Remich
+2000,6.415,49.812,Luxembourg,Echternach
+2000,6.485,51.87,Netherlands,Dinxperlo
+2000,6.56,52.99,Netherlands,Assen
+2000,6.57,53.22,Netherlands,Groninga
+2000,6.72,51.97,Netherlands,Winterswijk
+2000,6.735,52.662,Netherlands,Coevorden
+2000,6.88,52.22,Netherlands,Enschede
+2000,6.9,52.78,Netherlands,Emmen
+2000,6.995,52.262,Netherlands,Losser
+2000,6.995,52.378,Netherlands,Denekamp
+2000,7.03,52.212,Germany,Gronau
+2000,7.07,52.435,Germany,Nordhorn
+2000,7.16,52.3,Germany,Bentheim
+2000,7.2,53.18,Netherlands,Bad Nieuweschans
+2005,2.66,51.07,Belgium,Furnes
+2005,2.73,50.855,Belgium,Poperinge
+2005,2.75,51.125,Belgium,Nieuport
+2005,2.825,50.784,Belgium,Kemmel
+2005,2.88,51.03,Belgium,Diksmuide est
+2005,2.885,50.85,Belgium,Ypres
+2005,2.905,50.765,Belgium,Messines
+2005,2.92,50.915,Belgium,Langemark
+2005,2.95,51.2,Belgium,Ostenda
+2005,3.22,51.21,Belgium,Bruges
+2005,3.26,50.83,Belgium,Courtrai
+2005,3.39,50.6,Belgium,Tournai
+2005,3.49,51.325,Netherlands,Oostburg
+2005,3.62,51.5,Netherlands,Middelburg
+2005,3.72,51.05,Belgium,Gand
+2005,3.84,51.31,Netherlands,Terneuzen
+2005,3.95,50.45,Belgium,Mons
+2005,4.055,51.285,Netherlands,Hulst
+2005,4.32,50.05,Belgium,Chimay
+2005,4.33,52.07,Netherlands,L'Aia
+2005,4.35,50.85,Belgium,Bruxelles
+2005,4.43,51.21,Belgium,Anversa
+2005,4.44,50.41,Belgium,Charleroi
+2005,4.48,51.93,Netherlands,Rotterdam
+2005,4.54,50.19,Belgium,Philippeville
+2005,4.65,52.38,Netherlands,Haarlem
+2005,4.7,50.88,Belgium,Lovanio
+2005,4.78,51.59,Netherlands,Breda
+2005,4.82,53.08,Netherlands,Texel
+2005,4.87,50.46,Belgium,Namur
+2005,4.9,52.37,Netherlands,Amsterdam
+2005,4.93,50.26,Belgium,Dinant
+2005,4.94,51.32,Belgium,Turnhout
+2005,5.07,49.8,Belgium,Bouillon
+2005,5.09,51.56,Netherlands,Tilburg
+2005,5.12,52.09,Netherlands,Utrecht
+2005,5.3,51.69,Netherlands,'s-Hertogenbosch
+2005,5.31,51.23,Belgium,Lommel
+2005,5.32,51.285,Netherlands,Luyksgestel
+2005,5.34,50.93,Belgium,Hasselt
+2005,5.435,49.84,Belgium,Neufchateau
+2005,5.48,51.44,Netherlands,Eindhoven
+2005,5.53,49.57,Belgium,Virton
+2005,5.57,50.64,Belgium,Liegi
+2005,5.575,50.18,Belgium,La Roche
+2005,5.65,51.79,Netherlands,Ravenstein
+2005,5.69,50.85,Netherlands,Maastricht
+2005,5.71,51.25,Netherlands,Weert
+2005,5.715,50.0,Belgium,Bastogne
+2005,5.75,50.885,Netherlands,Meerssen
+2005,5.8,53.2,Netherlands,Leeuwarden
+2005,5.81,49.685,Belgium,Arlon
+2005,5.85,51.835,Netherlands,Nimega
+2005,5.855,51.0,Netherlands,Sittard
+2005,5.86,50.49,Belgium,Spa
+2005,5.86,50.59,Belgium,Verviers
+2005,5.905,51.005,Germany,Selfkant (Tuddern)
+2005,5.91,51.99,Netherlands,Arnhem
+2005,5.92,50.725,Belgium,Homburg
+2005,5.93,50.395,Belgium,Stavelot
+2005,5.94,51.935,Netherlands,Huissen
+2005,5.96,50.71,Belgium,Montzen
+2005,5.965,50.66,Belgium,Welkenraedt
+2005,5.975,50.885,Netherlands,Heerlen
+2005,5.975,51.525,Netherlands,Venray
+2005,5.975,51.695,Netherlands,Gennep
+2005,5.985,49.51,Luxembourg,Esch
+2005,5.99,50.215,Belgium,Beho
+2005,5.99,51.19,Netherlands,Roermond
+2005,6.01,50.773,Netherlands,Vaals
+2005,6.03,50.055,Luxembourg,Clervaux
+2005,6.035,50.63,Belgium,Eupen
+2005,6.04,50.425,Belgium,Malmedy
+2005,6.055,50.866,Netherlands,Kerkrade
+2005,6.072,49.622,Luxembourg,Strassen
+2005,6.075,51.93,Netherlands,Zevenaar
+2005,6.09,50.775,Germany,Aquisgrana
+2005,6.09,52.51,Netherlands,Zwolle
+2005,6.095,50.87,Germany,Herzogenrath
+2005,6.1,51.06,Germany,Heinsberg
+2005,6.1,51.868,Netherlands,Lobith
+2005,6.115,50.675,Belgium,Raeren
+2005,6.127,50.28,Belgium,Sankt Vith
+2005,6.132,49.611,Luxembourg,Lussemburgo citta
+2005,6.14,51.79,Germany,Kleve
+2005,6.16,49.87,Luxembourg,Diekirch
+2005,6.16,51.37,Netherlands,Venlo
+2005,6.165,51.865,Germany,Elten
+2005,6.2,49.935,Luxembourg,Vianden
+2005,6.2,50.645,Germany,Roetgen
+2005,6.205,50.425,Belgium,Butgenbach
+2005,6.21,51.96,Netherlands,Wehl
+2005,6.225,50.52,Germany,Kalterherberg
+2005,6.25,50.555,Germany,Monschau
+2005,6.25,51.835,Germany,Emmerich
+2005,6.26,50.405,Belgium,Bullingen
+2005,6.27,50.46,Belgium,Elsenborn
+2005,6.34,49.555,Luxembourg,Remich
+2005,6.415,49.812,Luxembourg,Echternach
+2005,6.485,51.87,Netherlands,Dinxperlo
+2005,6.56,52.99,Netherlands,Assen
+2005,6.57,53.22,Netherlands,Groninga
+2005,6.72,51.97,Netherlands,Winterswijk
+2005,6.735,52.662,Netherlands,Coevorden
+2005,6.88,52.22,Netherlands,Enschede
+2005,6.9,52.78,Netherlands,Emmen
+2005,6.995,52.262,Netherlands,Losser
+2005,6.995,52.378,Netherlands,Denekamp
+2005,7.03,52.212,Germany,Gronau
+2005,7.07,52.435,Germany,Nordhorn
+2005,7.16,52.3,Germany,Bentheim
+2005,7.2,53.18,Netherlands,Bad Nieuweschans
+2010,2.66,51.07,Belgium,Furnes
+2010,2.73,50.855,Belgium,Poperinge
+2010,2.75,51.125,Belgium,Nieuport
+2010,2.825,50.784,Belgium,Kemmel
+2010,2.88,51.03,Belgium,Diksmuide est
+2010,2.885,50.85,Belgium,Ypres
+2010,2.905,50.765,Belgium,Messines
+2010,2.92,50.915,Belgium,Langemark
+2010,2.95,51.2,Belgium,Ostenda
+2010,3.22,51.21,Belgium,Bruges
+2010,3.26,50.83,Belgium,Courtrai
+2010,3.39,50.6,Belgium,Tournai
+2010,3.49,51.325,Netherlands,Oostburg
+2010,3.62,51.5,Netherlands,Middelburg
+2010,3.72,51.05,Belgium,Gand
+2010,3.84,51.31,Netherlands,Terneuzen
+2010,3.95,50.45,Belgium,Mons
+2010,4.055,51.285,Netherlands,Hulst
+2010,4.32,50.05,Belgium,Chimay
+2010,4.33,52.07,Netherlands,L'Aia
+2010,4.35,50.85,Belgium,Bruxelles
+2010,4.43,51.21,Belgium,Anversa
+2010,4.44,50.41,Belgium,Charleroi
+2010,4.48,51.93,Netherlands,Rotterdam
+2010,4.54,50.19,Belgium,Philippeville
+2010,4.65,52.38,Netherlands,Haarlem
+2010,4.7,50.88,Belgium,Lovanio
+2010,4.78,51.59,Netherlands,Breda
+2010,4.82,53.08,Netherlands,Texel
+2010,4.87,50.46,Belgium,Namur
+2010,4.9,52.37,Netherlands,Amsterdam
+2010,4.93,50.26,Belgium,Dinant
+2010,4.94,51.32,Belgium,Turnhout
+2010,5.07,49.8,Belgium,Bouillon
+2010,5.09,51.56,Netherlands,Tilburg
+2010,5.12,52.09,Netherlands,Utrecht
+2010,5.3,51.69,Netherlands,'s-Hertogenbosch
+2010,5.31,51.23,Belgium,Lommel
+2010,5.32,51.285,Netherlands,Luyksgestel
+2010,5.34,50.93,Belgium,Hasselt
+2010,5.435,49.84,Belgium,Neufchateau
+2010,5.48,51.44,Netherlands,Eindhoven
+2010,5.53,49.57,Belgium,Virton
+2010,5.57,50.64,Belgium,Liegi
+2010,5.575,50.18,Belgium,La Roche
+2010,5.65,51.79,Netherlands,Ravenstein
+2010,5.69,50.85,Netherlands,Maastricht
+2010,5.71,51.25,Netherlands,Weert
+2010,5.715,50.0,Belgium,Bastogne
+2010,5.75,50.885,Netherlands,Meerssen
+2010,5.8,53.2,Netherlands,Leeuwarden
+2010,5.81,49.685,Belgium,Arlon
+2010,5.85,51.835,Netherlands,Nimega
+2010,5.855,51.0,Netherlands,Sittard
+2010,5.86,50.49,Belgium,Spa
+2010,5.86,50.59,Belgium,Verviers
+2010,5.905,51.005,Germany,Selfkant (Tuddern)
+2010,5.91,51.99,Netherlands,Arnhem
+2010,5.92,50.725,Belgium,Homburg
+2010,5.93,50.395,Belgium,Stavelot
+2010,5.94,51.935,Netherlands,Huissen
+2010,5.96,50.71,Belgium,Montzen
+2010,5.965,50.66,Belgium,Welkenraedt
+2010,5.975,50.885,Netherlands,Heerlen
+2010,5.975,51.525,Netherlands,Venray
+2010,5.975,51.695,Netherlands,Gennep
+2010,5.985,49.51,Luxembourg,Esch
+2010,5.99,50.215,Belgium,Beho
+2010,5.99,51.19,Netherlands,Roermond
+2010,6.01,50.773,Netherlands,Vaals
+2010,6.03,50.055,Luxembourg,Clervaux
+2010,6.035,50.63,Belgium,Eupen
+2010,6.04,50.425,Belgium,Malmedy
+2010,6.055,50.866,Netherlands,Kerkrade
+2010,6.072,49.622,Luxembourg,Strassen
+2010,6.075,51.93,Netherlands,Zevenaar
+2010,6.09,50.775,Germany,Aquisgrana
+2010,6.09,52.51,Netherlands,Zwolle
+2010,6.095,50.87,Germany,Herzogenrath
+2010,6.1,51.06,Germany,Heinsberg
+2010,6.1,51.868,Netherlands,Lobith
+2010,6.115,50.675,Belgium,Raeren
+2010,6.127,50.28,Belgium,Sankt Vith
+2010,6.132,49.611,Luxembourg,Lussemburgo citta
+2010,6.14,51.79,Germany,Kleve
+2010,6.16,49.87,Luxembourg,Diekirch
+2010,6.16,51.37,Netherlands,Venlo
+2010,6.165,51.865,Germany,Elten
+2010,6.2,49.935,Luxembourg,Vianden
+2010,6.2,50.645,Germany,Roetgen
+2010,6.205,50.425,Belgium,Butgenbach
+2010,6.21,51.96,Netherlands,Wehl
+2010,6.225,50.52,Germany,Kalterherberg
+2010,6.25,50.555,Germany,Monschau
+2010,6.25,51.835,Germany,Emmerich
+2010,6.26,50.405,Belgium,Bullingen
+2010,6.27,50.46,Belgium,Elsenborn
+2010,6.34,49.555,Luxembourg,Remich
+2010,6.415,49.812,Luxembourg,Echternach
+2010,6.485,51.87,Netherlands,Dinxperlo
+2010,6.56,52.99,Netherlands,Assen
+2010,6.57,53.22,Netherlands,Groninga
+2010,6.72,51.97,Netherlands,Winterswijk
+2010,6.735,52.662,Netherlands,Coevorden
+2010,6.88,52.22,Netherlands,Enschede
+2010,6.9,52.78,Netherlands,Emmen
+2010,6.995,52.262,Netherlands,Losser
+2010,6.995,52.378,Netherlands,Denekamp
+2010,7.03,52.212,Germany,Gronau
+2010,7.07,52.435,Germany,Nordhorn
+2010,7.16,52.3,Germany,Bentheim
+2010,7.2,53.18,Netherlands,Bad Nieuweschans
+2015,2.66,51.07,Belgium,Furnes
+2015,2.73,50.855,Belgium,Poperinge
+2015,2.75,51.125,Belgium,Nieuport
+2015,2.825,50.784,Belgium,Kemmel
+2015,2.88,51.03,Belgium,Diksmuide est
+2015,2.885,50.85,Belgium,Ypres
+2015,2.905,50.765,Belgium,Messines
+2015,2.92,50.915,Belgium,Langemark
+2015,2.95,51.2,Belgium,Ostenda
+2015,3.22,51.21,Belgium,Bruges
+2015,3.26,50.83,Belgium,Courtrai
+2015,3.39,50.6,Belgium,Tournai
+2015,3.49,51.325,Netherlands,Oostburg
+2015,3.62,51.5,Netherlands,Middelburg
+2015,3.72,51.05,Belgium,Gand
+2015,3.84,51.31,Netherlands,Terneuzen
+2015,3.95,50.45,Belgium,Mons
+2015,4.055,51.285,Netherlands,Hulst
+2015,4.32,50.05,Belgium,Chimay
+2015,4.33,52.07,Netherlands,L'Aia
+2015,4.35,50.85,Belgium,Bruxelles
+2015,4.43,51.21,Belgium,Anversa
+2015,4.44,50.41,Belgium,Charleroi
+2015,4.48,51.93,Netherlands,Rotterdam
+2015,4.54,50.19,Belgium,Philippeville
+2015,4.65,52.38,Netherlands,Haarlem
+2015,4.7,50.88,Belgium,Lovanio
+2015,4.78,51.59,Netherlands,Breda
+2015,4.82,53.08,Netherlands,Texel
+2015,4.87,50.46,Belgium,Namur
+2015,4.9,52.37,Netherlands,Amsterdam
+2015,4.93,50.26,Belgium,Dinant
+2015,4.94,51.32,Belgium,Turnhout
+2015,5.07,49.8,Belgium,Bouillon
+2015,5.09,51.56,Netherlands,Tilburg
+2015,5.12,52.09,Netherlands,Utrecht
+2015,5.3,51.69,Netherlands,'s-Hertogenbosch
+2015,5.31,51.23,Belgium,Lommel
+2015,5.32,51.285,Netherlands,Luyksgestel
+2015,5.34,50.93,Belgium,Hasselt
+2015,5.435,49.84,Belgium,Neufchateau
+2015,5.48,51.44,Netherlands,Eindhoven
+2015,5.53,49.57,Belgium,Virton
+2015,5.57,50.64,Belgium,Liegi
+2015,5.575,50.18,Belgium,La Roche
+2015,5.65,51.79,Netherlands,Ravenstein
+2015,5.69,50.85,Netherlands,Maastricht
+2015,5.71,51.25,Netherlands,Weert
+2015,5.715,50.0,Belgium,Bastogne
+2015,5.75,50.885,Netherlands,Meerssen
+2015,5.8,53.2,Netherlands,Leeuwarden
+2015,5.81,49.685,Belgium,Arlon
+2015,5.85,51.835,Netherlands,Nimega
+2015,5.855,51.0,Netherlands,Sittard
+2015,5.86,50.49,Belgium,Spa
+2015,5.86,50.59,Belgium,Verviers
+2015,5.905,51.005,Germany,Selfkant (Tuddern)
+2015,5.91,51.99,Netherlands,Arnhem
+2015,5.92,50.725,Belgium,Homburg
+2015,5.93,50.395,Belgium,Stavelot
+2015,5.94,51.935,Netherlands,Huissen
+2015,5.96,50.71,Belgium,Montzen
+2015,5.965,50.66,Belgium,Welkenraedt
+2015,5.975,50.885,Netherlands,Heerlen
+2015,5.975,51.525,Netherlands,Venray
+2015,5.975,51.695,Netherlands,Gennep
+2015,5.985,49.51,Luxembourg,Esch
+2015,5.99,50.215,Belgium,Beho
+2015,5.99,51.19,Netherlands,Roermond
+2015,6.01,50.773,Netherlands,Vaals
+2015,6.03,50.055,Luxembourg,Clervaux
+2015,6.035,50.63,Belgium,Eupen
+2015,6.04,50.425,Belgium,Malmedy
+2015,6.055,50.866,Netherlands,Kerkrade
+2015,6.072,49.622,Luxembourg,Strassen
+2015,6.075,51.93,Netherlands,Zevenaar
+2015,6.09,50.775,Germany,Aquisgrana
+2015,6.09,52.51,Netherlands,Zwolle
+2015,6.095,50.87,Germany,Herzogenrath
+2015,6.1,51.06,Germany,Heinsberg
+2015,6.1,51.868,Netherlands,Lobith
+2015,6.115,50.675,Belgium,Raeren
+2015,6.127,50.28,Belgium,Sankt Vith
+2015,6.132,49.611,Luxembourg,Lussemburgo citta
+2015,6.14,51.79,Germany,Kleve
+2015,6.16,49.87,Luxembourg,Diekirch
+2015,6.16,51.37,Netherlands,Venlo
+2015,6.165,51.865,Germany,Elten
+2015,6.2,49.935,Luxembourg,Vianden
+2015,6.2,50.645,Germany,Roetgen
+2015,6.205,50.425,Belgium,Butgenbach
+2015,6.21,51.96,Netherlands,Wehl
+2015,6.225,50.52,Germany,Kalterherberg
+2015,6.25,50.555,Germany,Monschau
+2015,6.25,51.835,Germany,Emmerich
+2015,6.26,50.405,Belgium,Bullingen
+2015,6.27,50.46,Belgium,Elsenborn
+2015,6.34,49.555,Luxembourg,Remich
+2015,6.415,49.812,Luxembourg,Echternach
+2015,6.485,51.87,Netherlands,Dinxperlo
+2015,6.56,52.99,Netherlands,Assen
+2015,6.57,53.22,Netherlands,Groninga
+2015,6.72,51.97,Netherlands,Winterswijk
+2015,6.735,52.662,Netherlands,Coevorden
+2015,6.88,52.22,Netherlands,Enschede
+2015,6.9,52.78,Netherlands,Emmen
+2015,6.995,52.262,Netherlands,Losser
+2015,6.995,52.378,Netherlands,Denekamp
+2015,7.03,52.212,Germany,Gronau
+2015,7.07,52.435,Germany,Nordhorn
+2015,7.16,52.3,Germany,Bentheim
+2015,7.2,53.18,Netherlands,Bad Nieuweschans
+2020,2.66,51.07,Belgium,Furnes
+2020,2.73,50.855,Belgium,Poperinge
+2020,2.75,51.125,Belgium,Nieuport
+2020,2.825,50.784,Belgium,Kemmel
+2020,2.88,51.03,Belgium,Diksmuide est
+2020,2.885,50.85,Belgium,Ypres
+2020,2.905,50.765,Belgium,Messines
+2020,2.92,50.915,Belgium,Langemark
+2020,2.95,51.2,Belgium,Ostenda
+2020,3.22,51.21,Belgium,Bruges
+2020,3.26,50.83,Belgium,Courtrai
+2020,3.39,50.6,Belgium,Tournai
+2020,3.49,51.325,Netherlands,Oostburg
+2020,3.62,51.5,Netherlands,Middelburg
+2020,3.72,51.05,Belgium,Gand
+2020,3.84,51.31,Netherlands,Terneuzen
+2020,3.95,50.45,Belgium,Mons
+2020,4.055,51.285,Netherlands,Hulst
+2020,4.32,50.05,Belgium,Chimay
+2020,4.33,52.07,Netherlands,L'Aia
+2020,4.35,50.85,Belgium,Bruxelles
+2020,4.43,51.21,Belgium,Anversa
+2020,4.44,50.41,Belgium,Charleroi
+2020,4.48,51.93,Netherlands,Rotterdam
+2020,4.54,50.19,Belgium,Philippeville
+2020,4.65,52.38,Netherlands,Haarlem
+2020,4.7,50.88,Belgium,Lovanio
+2020,4.78,51.59,Netherlands,Breda
+2020,4.82,53.08,Netherlands,Texel
+2020,4.87,50.46,Belgium,Namur
+2020,4.9,52.37,Netherlands,Amsterdam
+2020,4.93,50.26,Belgium,Dinant
+2020,4.94,51.32,Belgium,Turnhout
+2020,5.07,49.8,Belgium,Bouillon
+2020,5.09,51.56,Netherlands,Tilburg
+2020,5.12,52.09,Netherlands,Utrecht
+2020,5.3,51.69,Netherlands,'s-Hertogenbosch
+2020,5.31,51.23,Belgium,Lommel
+2020,5.32,51.285,Netherlands,Luyksgestel
+2020,5.34,50.93,Belgium,Hasselt
+2020,5.435,49.84,Belgium,Neufchateau
+2020,5.48,51.44,Netherlands,Eindhoven
+2020,5.53,49.57,Belgium,Virton
+2020,5.57,50.64,Belgium,Liegi
+2020,5.575,50.18,Belgium,La Roche
+2020,5.65,51.79,Netherlands,Ravenstein
+2020,5.69,50.85,Netherlands,Maastricht
+2020,5.71,51.25,Netherlands,Weert
+2020,5.715,50.0,Belgium,Bastogne
+2020,5.75,50.885,Netherlands,Meerssen
+2020,5.8,53.2,Netherlands,Leeuwarden
+2020,5.81,49.685,Belgium,Arlon
+2020,5.85,51.835,Netherlands,Nimega
+2020,5.855,51.0,Netherlands,Sittard
+2020,5.86,50.49,Belgium,Spa
+2020,5.86,50.59,Belgium,Verviers
+2020,5.905,51.005,Germany,Selfkant (Tuddern)
+2020,5.91,51.99,Netherlands,Arnhem
+2020,5.92,50.725,Belgium,Homburg
+2020,5.93,50.395,Belgium,Stavelot
+2020,5.94,51.935,Netherlands,Huissen
+2020,5.96,50.71,Belgium,Montzen
+2020,5.965,50.66,Belgium,Welkenraedt
+2020,5.975,50.885,Netherlands,Heerlen
+2020,5.975,51.525,Netherlands,Venray
+2020,5.975,51.695,Netherlands,Gennep
+2020,5.985,49.51,Luxembourg,Esch
+2020,5.99,50.215,Belgium,Beho
+2020,5.99,51.19,Netherlands,Roermond
+2020,6.01,50.773,Netherlands,Vaals
+2020,6.03,50.055,Luxembourg,Clervaux
+2020,6.035,50.63,Belgium,Eupen
+2020,6.04,50.425,Belgium,Malmedy
+2020,6.055,50.866,Netherlands,Kerkrade
+2020,6.072,49.622,Luxembourg,Strassen
+2020,6.075,51.93,Netherlands,Zevenaar
+2020,6.09,50.775,Germany,Aquisgrana
+2020,6.09,52.51,Netherlands,Zwolle
+2020,6.095,50.87,Germany,Herzogenrath
+2020,6.1,51.06,Germany,Heinsberg
+2020,6.1,51.868,Netherlands,Lobith
+2020,6.115,50.675,Belgium,Raeren
+2020,6.127,50.28,Belgium,Sankt Vith
+2020,6.132,49.611,Luxembourg,Lussemburgo citta
+2020,6.14,51.79,Germany,Kleve
+2020,6.16,49.87,Luxembourg,Diekirch
+2020,6.16,51.37,Netherlands,Venlo
+2020,6.165,51.865,Germany,Elten
+2020,6.2,49.935,Luxembourg,Vianden
+2020,6.2,50.645,Germany,Roetgen
+2020,6.205,50.425,Belgium,Butgenbach
+2020,6.21,51.96,Netherlands,Wehl
+2020,6.225,50.52,Germany,Kalterherberg
+2020,6.25,50.555,Germany,Monschau
+2020,6.25,51.835,Germany,Emmerich
+2020,6.26,50.405,Belgium,Bullingen
+2020,6.27,50.46,Belgium,Elsenborn
+2020,6.34,49.555,Luxembourg,Remich
+2020,6.415,49.812,Luxembourg,Echternach
+2020,6.485,51.87,Netherlands,Dinxperlo
+2020,6.56,52.99,Netherlands,Assen
+2020,6.57,53.22,Netherlands,Groninga
+2020,6.72,51.97,Netherlands,Winterswijk
+2020,6.735,52.662,Netherlands,Coevorden
+2020,6.88,52.22,Netherlands,Enschede
+2020,6.9,52.78,Netherlands,Emmen
+2020,6.995,52.262,Netherlands,Losser
+2020,6.995,52.378,Netherlands,Denekamp
+2020,7.03,52.212,Germany,Gronau
+2020,7.07,52.435,Germany,Nordhorn
+2020,7.16,52.3,Germany,Bentheim
+2020,7.2,53.18,Netherlands,Bad Nieuweschans
+2025,2.66,51.07,Belgium,Furnes
+2025,2.73,50.855,Belgium,Poperinge
+2025,2.75,51.125,Belgium,Nieuport
+2025,2.825,50.784,Belgium,Kemmel
+2025,2.88,51.03,Belgium,Diksmuide est
+2025,2.885,50.85,Belgium,Ypres
+2025,2.905,50.765,Belgium,Messines
+2025,2.92,50.915,Belgium,Langemark
+2025,2.95,51.2,Belgium,Ostenda
+2025,3.22,51.21,Belgium,Bruges
+2025,3.26,50.83,Belgium,Courtrai
+2025,3.39,50.6,Belgium,Tournai
+2025,3.49,51.325,Netherlands,Oostburg
+2025,3.62,51.5,Netherlands,Middelburg
+2025,3.72,51.05,Belgium,Gand
+2025,3.84,51.31,Netherlands,Terneuzen
+2025,3.95,50.45,Belgium,Mons
+2025,4.055,51.285,Netherlands,Hulst
+2025,4.32,50.05,Belgium,Chimay
+2025,4.33,52.07,Netherlands,L'Aia
+2025,4.35,50.85,Belgium,Bruxelles
+2025,4.43,51.21,Belgium,Anversa
+2025,4.44,50.41,Belgium,Charleroi
+2025,4.48,51.93,Netherlands,Rotterdam
+2025,4.54,50.19,Belgium,Philippeville
+2025,4.65,52.38,Netherlands,Haarlem
+2025,4.7,50.88,Belgium,Lovanio
+2025,4.78,51.59,Netherlands,Breda
+2025,4.82,53.08,Netherlands,Texel
+2025,4.87,50.46,Belgium,Namur
+2025,4.9,52.37,Netherlands,Amsterdam
+2025,4.93,50.26,Belgium,Dinant
+2025,4.94,51.32,Belgium,Turnhout
+2025,5.07,49.8,Belgium,Bouillon
+2025,5.09,51.56,Netherlands,Tilburg
+2025,5.12,52.09,Netherlands,Utrecht
+2025,5.3,51.69,Netherlands,'s-Hertogenbosch
+2025,5.31,51.23,Belgium,Lommel
+2025,5.32,51.285,Netherlands,Luyksgestel
+2025,5.34,50.93,Belgium,Hasselt
+2025,5.435,49.84,Belgium,Neufchateau
+2025,5.48,51.44,Netherlands,Eindhoven
+2025,5.53,49.57,Belgium,Virton
+2025,5.57,50.64,Belgium,Liegi
+2025,5.575,50.18,Belgium,La Roche
+2025,5.65,51.79,Netherlands,Ravenstein
+2025,5.69,50.85,Netherlands,Maastricht
+2025,5.71,51.25,Netherlands,Weert
+2025,5.715,50.0,Belgium,Bastogne
+2025,5.75,50.885,Netherlands,Meerssen
+2025,5.8,53.2,Netherlands,Leeuwarden
+2025,5.81,49.685,Belgium,Arlon
+2025,5.85,51.835,Netherlands,Nimega
+2025,5.855,51.0,Netherlands,Sittard
+2025,5.86,50.49,Belgium,Spa
+2025,5.86,50.59,Belgium,Verviers
+2025,5.905,51.005,Germany,Selfkant (Tuddern)
+2025,5.91,51.99,Netherlands,Arnhem
+2025,5.92,50.725,Belgium,Homburg
+2025,5.93,50.395,Belgium,Stavelot
+2025,5.94,51.935,Netherlands,Huissen
+2025,5.96,50.71,Belgium,Montzen
+2025,5.965,50.66,Belgium,Welkenraedt
+2025,5.975,50.885,Netherlands,Heerlen
+2025,5.975,51.525,Netherlands,Venray
+2025,5.975,51.695,Netherlands,Gennep
+2025,5.985,49.51,Luxembourg,Esch
+2025,5.99,50.215,Belgium,Beho
+2025,5.99,51.19,Netherlands,Roermond
+2025,6.01,50.773,Netherlands,Vaals
+2025,6.03,50.055,Luxembourg,Clervaux
+2025,6.035,50.63,Belgium,Eupen
+2025,6.04,50.425,Belgium,Malmedy
+2025,6.055,50.866,Netherlands,Kerkrade
+2025,6.072,49.622,Luxembourg,Strassen
+2025,6.075,51.93,Netherlands,Zevenaar
+2025,6.09,50.775,Germany,Aquisgrana
+2025,6.09,52.51,Netherlands,Zwolle
+2025,6.095,50.87,Germany,Herzogenrath
+2025,6.1,51.06,Germany,Heinsberg
+2025,6.1,51.868,Netherlands,Lobith
+2025,6.115,50.675,Belgium,Raeren
+2025,6.127,50.28,Belgium,Sankt Vith
+2025,6.132,49.611,Luxembourg,Lussemburgo citta
+2025,6.14,51.79,Germany,Kleve
+2025,6.16,49.87,Luxembourg,Diekirch
+2025,6.16,51.37,Netherlands,Venlo
+2025,6.165,51.865,Germany,Elten
+2025,6.2,49.935,Luxembourg,Vianden
+2025,6.2,50.645,Germany,Roetgen
+2025,6.205,50.425,Belgium,Butgenbach
+2025,6.21,51.96,Netherlands,Wehl
+2025,6.225,50.52,Germany,Kalterherberg
+2025,6.25,50.555,Germany,Monschau
+2025,6.25,51.835,Germany,Emmerich
+2025,6.26,50.405,Belgium,Bullingen
+2025,6.27,50.46,Belgium,Elsenborn
+2025,6.34,49.555,Luxembourg,Remich
+2025,6.415,49.812,Luxembourg,Echternach
+2025,6.485,51.87,Netherlands,Dinxperlo
+2025,6.56,52.99,Netherlands,Assen
+2025,6.57,53.22,Netherlands,Groninga
+2025,6.72,51.97,Netherlands,Winterswijk
+2025,6.735,52.662,Netherlands,Coevorden
+2025,6.88,52.22,Netherlands,Enschede
+2025,6.9,52.78,Netherlands,Emmen
+2025,6.995,52.262,Netherlands,Losser
+2025,6.995,52.378,Netherlands,Denekamp
+2025,7.03,52.212,Germany,Gronau
+2025,7.07,52.435,Germany,Nordhorn
+2025,7.16,52.3,Germany,Bentheim
+2025,7.2,53.18,Netherlands,Bad Nieuweschans

@@ -8,8 +8,11 @@ Registro unico, a partire dal 30/12/2026. Ogni confine nuovo o corretto deve ave
 | Italia | 1 | 1850–2025 | **chiuso il 30/12/2026** (punti 0 errori, fuori maschera 0, nessun buco ≥5 km²); Benevento, Pontecorvo, Tenda e Briga, Moncenisio, Valle Stretta, Chaberton e Fiume in APPROX; limiti noti in «Aperto» |
 | Italia | 2 | 1800–1845 | **chiuso il 30/12/2026**: punti 0 errori su 392, fuori maschera 0, bordi non chiusi 0; linee napoleoniche APPROX |
 | Francia, Svizzera, Monaco | unico (3) | 1800–2025 | **chiuso il 30/12/2026**: punti 0 errori (2984; blocco 1: 1035; blocco 2: 392), bordi non chiusi 0, fuori maschera 0, buco più grande 2,8 km²; 147 schede-anno con spunta verde, 0 senza |
+| Belgio, Paesi Bassi, Lussemburgo | unico (4) | 1800–2025 | **chiuso il 31/12/2026**: punti 0 errori (Benelux 5022; Francia 2984; blocco 1: 1035; blocco 2: 392), bordi non chiusi 0, fuori maschera 0, buco più grande 0,3 km²; 132 schede-anno con spunta verde, 0 senza |
 
 Area di lavoro Francia: Francia europea, Svizzera e Monaco di oggi (`dati/maschera_francia.geojson`). I dipartimenti francesi del 1800–1810 in Belgio, Renania e Olanda restano grigi: si faranno con quelle aree.
+
+Area di lavoro Benelux: territorio europeo di Belgio, Paesi Bassi e Lussemburgo, più Elten e il Selfkant (1949–1963) e le strisce sul confine tedesco che la mappa dava allo Stato sbagliato (`dati/maschera_benelux.geojson`). La Germania del 1800–1845 resta grigia.
 
 Area di lavoro Italia: Italia di oggi più Savoia, Nizza, Briga, Tenda, Moncenisio, Istria, Fiume e Zara.
 
@@ -135,6 +138,59 @@ Costruite con `strumenti/francia.py` da `dati/strati_francia.geojson`. Contorni 
 - Alsazia-Lorena: OHM 14.541 km²; nella griglia circa 14.270.
 - Schegge fra linee OHM e linee della mappa (sotto 25 km² nel 1800–1820, sotto 12 nel 1870–1940) date allo Stato vicino da `frammenti_francia.py`.
 
+### Fonti di Belgio, Paesi Bassi e Lussemburgo
+| ID | fonte | serve per | letta | link |
+|---|---|---|---|---|
+| OHM (relazioni) | 2797729, 2800293 (Belgio 1839, 1920); 2883430 (Paesi Bassi); 2748545, 2745649 (Lussemburgo, condominio fluviale); 2692483 (Germania 1920); 2810045, 2810048, 2959057 (Repubblica Batava, Olanda); 2744510 (Cleve); 2877245 (Lussemburgo 1815); 2877303 (Limburgo); 2748553 (amm. militare 1940); 2888164 (Elten, Selfkant); 2857080 (Lussemburgo città) | tutti i confini terrestri tranne la Francia | sì | https://overpass-api.openhistoricalmap.org/api/interpreter |
+| WP-BATAVA | en.wikipedia, Batavian Republic | 19/1/1795, ottobre 1801, 5/6/1806 | estratto | https://en.wikipedia.org/wiki/Batavian_Republic |
+| WP-RAVENSTEIN | en.wikipedia, Ravenstein; De Gids 1908 (trattato del 5/1/1800) | Ravenstein venduta alla Repubblica Batava | estratto | https://en.wikipedia.org/wiki/Ravenstein,_Netherlands |
+| WP-FONT-1807 | en.wikipedia, Treaty of Fontainebleau (November 1807) | Lommel in cambio di Luyksgestel, Vlissingen, enclavi | estratto | https://en.wikipedia.org/wiki/Treaty_of_Fontainebleau_(November_1807) |
+| WP-HOLLAND | en.wikipedia, Kingdom of Holland | marzo 1810, 9/7/1810 | sì | https://en.wikipedia.org/wiki/Kingdom_of_Holland |
+| DBNL-LIEMERS | Ons Erfdeel/Ons, 1978 (dbnl) | enclavi prussiane: promesse nel 1802, consegnate nel 1808 | estratto | https://www.dbnl.org/tekst/_ons003197801_01/_ons003197801_01_0158.php |
+| WP-HULHUIZEN | en.wikipedia, Hulhuizen | enclavi restituite il 1/6/1816 | estratto | https://en.wikipedia.org/wiki/Hulhuizen |
+| T-1816-NL | Trattati di Aquisgrana 26/6/1816 e Cleve 7/10/1816 | confine con la Prussia | estratto (non letto il testo) | https://treatydatabase.overheid.nl/en/Treaty/Details/001156 |
+| WP-UKN | en.wikipedia, United Kingdom of the Netherlands | 16/3/1815, 24/8/1815, 4/10/1830, 19/4/1839, 1843 | sì | https://en.wikipedia.org/wiki/United_Kingdom_of_the_Netherlands |
+| WP-LIMBURG | en.wikipedia, Province of Limburg (1815–1839) | Roermond 9/11 e Venlo 11/11/1830; Maastricht olandese | estratto | https://en.wikipedia.org/wiki/Province_of_Limburg_(1815%E2%80%931839) |
+| MILSPEC-1905 | Militaire Spectator, 1905 | Sint Pieter: unico comune fuori Maastricht rimasto olandese | estratto | https://militairespectator.nl/sites/default/files/bestanden/uitgaven/1905-2.pdf |
+| WP-LUXREV | en.wikipedia, Luxembourg and the Belgian Revolution | tutto il granducato tranne la capitale sotto amministrazione belga | sì | https://en.wikipedia.org/wiki/Luxembourg_and_the_Belgian_Revolution |
+| DERIDDER | A. De Ridder, Histoire diplomatique du traité du 19 avril 1839 (1920) | raggio della fortezza: autorità civile belga, limiti militari | sì (capitolo su Strassen) | https://unionisme.be/livre/de-ridder-traite-belgique-hollande-1839/chapitre/incident-strassen/ |
+| CRISP-LUX | Siebertz e Haidon, Courrier du CRISP 695 | granducato retto dalla costituzione olandese fino al 1830 | estratto | https://shs.cairn.info/article/CRIS_695_0001/pdf?lang=fr |
+| WP-LONDRA | en.wikipedia, Treaty of London (1839) | 19/4/1839 | estratto | https://en.wikipedia.org/wiki/Treaty_of_London_(1839) |
+| WP-PARTLUX | en.wikipedia, Partitions of Luxembourg | divisioni del 1815 e del 1839 | estratto | https://en.wikipedia.org/wiki/Partitions_of_Luxembourg |
+| WP-LIMB-DUC | en.wikipedia, Duchy of Limburg (1839–1867) | Limburgo nella Confederazione, senza Maastricht e Venlo | estratto | https://en.wikipedia.org/wiki/Duchy_of_Limburg_(1839%E2%80%931867) |
+| WP-OCCBE | en.wikipedia, German occupation of Belgium during World War I | 2.598 comuni occupati su 2.636; tre zone | sì | https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I |
+| BRETON | W. Breton, The Belgian Front (Gutenberg 49328) | fronte da Nieuport a Boesinghe | sì | https://gutenberg.org/cache/epub/49328/pg49328-images.html |
+| WWI-YSER | en.wikipedia, Yser Front; Ypres Salient | fronte fermo; saliente dopo maggio 1915 | estratto | https://en.wikipedia.org/wiki/Yser_Front |
+| WP-LUXWW1 | en.wikipedia, German occupation of Luxembourg during World War I | governo rimasto in carica | sì | https://en.wikipedia.org/wiki/German_occupation_of_Luxembourg_during_World_War_I |
+| BRULL-1418 | C. Brüll, Eupen-Malmedy (1914-1918 Online) | cessione del 1920 | estratto | https://orbi.uliege.be/bitstream/2268/173076/1/1914-1918-Online-Eupen-Malmedy-2014-10-08.pdf |
+| WP-VENNBAHN | en.wikipedia, Vennbahn | 10/1/1920; ferrovia belga, 27/3/1920 | estratto | https://en.wikipedia.org/wiki/Vennbahn |
+| WP-EUPEN | en.wikipedia, Eupen-Malmedy | 1920, 1925, 1940, 1945 | sì | https://en.wikipedia.org/wiki/Eupen-Malmedy |
+| CAMERA-BE | Camera dei rappresentanti belga, progetto di legge 1950–52 | elenco dei comuni annessi il 18 e 23/5/1940 | estratto | https://www.dekamer.be/FLWB/Pdf/digidoc/OCR/K3143/K31430206/K31430206.pdf |
+| WP-LUXWW2 | en.wikipedia, German occupation of Luxembourg during World War II | 10/5, 21/7 e 2/8/1940 | sì | https://en.wikipedia.org/wiki/German_occupation_of_Luxembourg_during_World_War_II |
+| WP-ANNESSI | en.wikipedia, Dutch annexation of German territory after the Second World War | Elten 19,54 km², Selfkant 41,34 km², 23/4/1949–1/8/1963 | sì | https://en.wikipedia.org/wiki/Dutch_annexation_of_German_territory_after_the_Second_World_War |
+| WP-BEPLAN | en.wikipedia, Belgian annexation plans after the Second World War | Losheim, Bildchen: aprile 1949–28/8/1958 | estratto | https://en.wikipedia.org/wiki/Belgian_annexation_plans_after_the_Second_World_War |
+| WP-KAMMER | en.wikipedia, Luxembourg annexation plans after the Second World War | Kammerwald, 547 ettari, 1949–1959 | estratto | https://en.wikipedia.org/wiki/Luxembourg_annexation_plans_after_the_Second_World_War |
+| WP-AUSTRNL | en.wikipedia, Austrian Netherlands | annessione definitiva alla Francia dal 1/10/1795 | estratto | https://en.wikipedia.org/wiki/Austrian_Netherlands |
+| ULG-LIEGE | A. Leclère, articolo sul principe-vescovo de Méan (ORBi, ULiège) | decreto del 1/10/1795 per Liegi | estratto | https://orbi.uliege.be/handle/2268/336872 |
+| WP-HAYE | en.wikipedia, Treaty of The Hague (1795) | Maastricht, Venlo e Fiandra zelandese alla Francia | sì | https://en.wikipedia.org/wiki/Treaty_of_The_Hague_(1795) |
+| WP-NL | en.wikipedia, Netherlands | neutralità 1914–18, invasione 10/5/1940, Afsluitdijk 1932, liberazione 5/5/1945 | sì (prima parte) | https://en.wikipedia.org/wiki/Netherlands |
+| WP-RKNL | en.wikipedia, Reichskommissariat Niederlande | 1940–1945, Seyss-Inquart dal 29/5/1940 | sì | https://en.wikipedia.org/wiki/Reichskommissariat_Niederlande |
+| GDW-FALK | Gedenkstätte Deutscher Widerstand, A. von Falkenhausen | comandante militare del Belgio e del nord della Francia 1940–1944 | estratto | https://www.gdw-berlin.de/en/recess/biographies/index_of_persons/biographie/view-bio/alexander-freiherr-von-falkenhausen/ |
+| WP-BEWW2 | en.wikipedia, Belgium in World War II; 1944 in Belgium | amministrazione civile dal 18/7/1944, liberazione da settembre 1944 | estratto | https://en.wikipedia.org/wiki/Belgium_in_World_War_II |
+| WP-L1867 | en.wikipedia, Treaty of London (1867) | 11/5/1867: neutralità, ritiro della guarnigione, unione personale | sì | https://en.wikipedia.org/wiki/Treaty_of_London_(1867) |
+| WP-ADOLPHE | en.wikipedia, Adolphe, Grand Duke of Luxembourg | granduca dal 23/11/1890 | sì | https://en.wikipedia.org/wiki/Adolphe,_Grand_Duke_of_Luxembourg |
+| USHMM-LUX | Holocaust Encyclopedia, Luxembourg | annessione formale nell'agosto 1942 | estratto | https://encyclopedia.ushmm.org/content/en/article/luxembourg |
+
+### Geometrie di Belgio, Paesi Bassi e Lussemburgo
+Costruite con `strumenti/benelux.py` da `dati/strati_benelux.geojson`. Costa e confine con la Francia: quelli già nella mappa. Tutti gli altri confini terrestri: OHM.
+- Controllo delle superfici: Eupen-Malmedy 1.037 km² (circa 1.036 ufficiali, compresa Moresnet); Elten 19,4 e Selfkant 41,6 (WP-ANNESSI: 19,54 e 41,34).
+- **APPROX** limite fra Francia e Repubblica Batava nel 1800–1805 nel nord del Limburgo: OHM usa il confine provinciale successivo e lo segnala come da verificare.
+- **APPROX** Maastricht 1830–1835 (circa 11 km²): poligono a mano, città, Wyck e Sint Pieter.
+- **APPROX** Lussemburgo città 1830–1835 (circa 7 km²): comune del 1849 più 350 m di spalto.
+- **APPROX** fronte del 1915: linea a mano. Nieuport, Ramskapelle, Pervijze, Boezinge, Ypres, Zillebeke, Kemmel, Ploegsteert libere; Lombardsijde, Diksmuide, Langemark, Hill 60, Wijtschate, Messines occupate. Belgio libero circa 840 km². Nessuna carta del fronte letta.
+- **APPROX** comuni «altbelgisch» annessi nel 1940 (circa 200 km²): da OHM 2748553, non confrontati comune per comune con CAMERA-BE.
+- Schegge sotto 6–12 km² date allo Stato vicino da `frammenti_benelux.py`.
+
 ### Geometrie APPROX (blocco 1)
 Costruite con `strumenti/costruisci_I1.py`; i file applicati sono in `nuovi/`.
 - **APPROX** Benevento (circa 151 km²): comuni di oggi di Benevento, San Leucio del Sannio e Sant'Angelo a Cupolo.
@@ -211,6 +267,20 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 | 10/5/1871 | Alsazia-Lorena | Francia → Germania | T-1871 | 1875 |
 | novembre 1918 | Alsazia-Lorena | Germania → Francia | OHM | 1920 |
 | giugno 1940 | Francia | zone di occupazione | WP-LIGNE, PANICACCI | 1940 |
+| 1/10/1795; 16/5/1795 | Belgio, Liegi; Maastricht, Venlo, Fiandra zelandese | → Francia | OHM (date da verificare) | 1800 |
+| 5/1/1800 | Ravenstein e terre vicine | Francia → Repubblica Batava | WP-RAVENSTEIN, OHM | 1800 |
+| 11/11/1807 | Lommel → Francia; Luyksgestel → Olanda | | WP-FONT-1807 | 1810 |
+| marzo e 9/7/1810 | Regno d'Olanda | → Francia | WP-HOLLAND | 1810 |
+| 1815 | Belgio, Paesi Bassi | → Regno dei Paesi Bassi; Lussemburgo granducato | WP-UKN | 1815 |
+| 1815 | Eupen, Malmedy, Sankt Vith | Francia → Prussia | OHM | 1815 |
+| 1/6/1816 | Huissen, Zevenaar, Wehl, Lobith | Prussia → Paesi Bassi | WP-HULHUIZEN | 1820 |
+| 4/10/1830 | Belgio, con Limburgo e Lussemburgo senza le due fortezze | Paesi Bassi → Belgio | WP-UKN, WP-LIMBURG, WP-LUXREV | 1830 |
+| 19/4/1839 (OHM: applicato l'8/6) | Limburgo orientale → Paesi Bassi; Lussemburgo di oggi → granducato | | WP-LONDRA | 1840 |
+| agosto–ottobre 1914 | Belgio, Lussemburgo | occupazione tedesca | WP-OCCBE, WP-LUXWW1 | 1915 |
+| 10/1/1920 | Eupen, Malmedy, Moresnet | Germania → Belgio | WP-VENNBAHN | 1920 |
+| 18–23/5/1940 | Eupen-Malmedy e circa dieci comuni vicini | Belgio → Germania | CAMERA-BE | 1940 |
+| 1944–1945 | gli stessi | Germania → Belgio | WP-EUPEN | 1945 |
+| 23/4/1949; 1/8/1963 | Elten, Selfkant | Germania → Paesi Bassi → Germania | WP-ANNESSI | 1950; 1965 |
 
 ## 4. Errori corretti
 | anni | errore | correzione | fonte |
@@ -236,6 +306,16 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 | 1940 | linea di demarcazione sbagliata: Angoulême, Libourne, Mont-de-Marsan, Moulins, Dole, Gex libere; Loches, Montmorillon, Thonon occupate | nuova linea | WP-LIGNE |
 | 1940 | zona italiana assente | disegnata | PANICACCI |
 | 1850–2025 | valle di Dappes e Noirmont | scambio applicato | T-1862-DAPPES |
+| 1800–1845 | Belgio, Paesi Bassi e Lussemburgo «Not yet researched» | disegnati | OHM |
+| 1850–1915, 1940 | confine Belgio–Germania su un meridiano (circa 6,0 E) | linea del 1815–1839 | OHM |
+| 1920–2025 | Raeren, Elsenborn e parte delle Hautes Fagnes tedesche (circa 120 km²) | Belgio | OHM |
+| 1850–2025 | Echternach tedesca; confine Lussemburgo–Germania spostato | Lussemburgo | OHM |
+| 1850–2025 | confine Paesi Bassi–Germania spostato di 1–2 km (circa 100 km² tolti ai tre Stati in tutto) | nuova linea | OHM |
+| 1915 | Belgio libero disegnato come un rettangolo; Diksmuide e Messines libere | linea dell'Yser | BRETON, WWI-YSER |
+| 1915 | Lussemburgo «German-administered» | «German-occupied»: governo rimasto in carica | WP-LUXWW1 |
+| 1940 | annessi alla Germania solo i cantoni del 1920 | anche Welkenraedt, Montzen, Beho e altri | CAMERA-BE, OHM |
+| 1950–1960 | Elten e Selfkant tedeschi | Paesi Bassi | WP-ANNESSI |
+| 1850–1945 | tre Stati senza scheda | schede nuove | — |
 
 ## 5. Aperto
 - 1915: parti di Ampezzo e del Friuli austriaco occupate dall'Italia dal maggio 1915. Ora sono segnate austriache.
@@ -268,3 +348,16 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 - Zone interdette del 1940 e zona annessa all'Alto comando di Bruxelles: solo la seconda è disegnata, com'era già.
 - Scheda Fricktal: il periodo ora parte dal 1799 (truppe francesi, WP-FRICKTAL); Campo Formio (1797) è la base giuridica. Il DSS non dà la data di inizio dell'occupazione.
 - Controllo nel browser del blocco Francia: fatto senza i fiumi, i laghi e la costa di Natural Earth (CDN non raggiungibile). Da guardare sulla pagina pubblicata.
+- Moresnet neutrale (3,5 km², 1816–1919): sotto soglia. È compresa nella zona di Eupen, quindi prussiana e poi tedesca.
+- Benelux 1830–1835: cittadella di Anversa (olandese fino al dicembre 1832) e forti di Lillo e Liefkenshoek non disegnati. Nel raggio della fortezza di Lussemburgo (quattro leghe, poi due dal 20/5/1831) fr.wikipedia dà l'autorità al granduca, DERIDDER al Belgio: seguito DERIDDER.
+- Granducato di Lussemburgo 1815–1825 disegnato a parte, con tinta chiara olandese: era uno Stato proprio, ma governato come una provincia del regno.
+- Pezzo staccato del Lussemburgo del 1815 vicino a Sugny (circa 32 km², 4,9 E 49,82 N): da OHM, non verificato.
+- Zuiderzee: la mappa la tratta come terra in tutti gli anni; polder e chiusura del 1932 non disegnati. Difetto già presente.
+- Baarle-Hertog: resta un solo pezzetto, com'era nella mappa.
+- Piccole annessioni belghe del 1949 (Losheim, Bildchen) e Kammerwald (547 ettari, Lussemburgo, 1949–1959): non disegnate, manca la geometria. Duivelsberg (3 km²) e Suderwick sotto soglia.
+- 1920: gli ultimi ritocchi del confine presso Monschau sono successivi al 31/12/1920; la linea usata è unica per 1920–1935.
+- 1800–1825: i possedimenti olandesi fuori d'Europa hanno ancora il nome «Netherlands» e nessuna scheda.
+- Colori: trenta nomi dei blocchi Italia e Francia (es. French Empire, Swiss Confederation, Alsace (French occupation)) non hanno il gruppo di colore nei dati. Non cambia i confini; da sistemare a parte.
+- Germania: quando si farà, il confine con Belgio, Paesi Bassi e Lussemburgo è già quello di OHM e non va rifatto.
+- 1815–1845: la striscia di Eupen (prussiana) è colorata mentre il resto della Germania è grigio: si sistema con la Germania.
+- Scheda «Belgium (German military administration)» 1940: il periodo 1940–1944 non dice che dal 18/7/1944 l'amministrazione divenne civile.
