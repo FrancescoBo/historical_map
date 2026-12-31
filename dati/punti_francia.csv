@@ -9,7 +9,7 @@ anno,lon,lat,atteso,etichetta
 1800,1.49,48.44,French Republic,Chartres
 1800,1.87,50.93,French Republic,Calais
 1800,1.9,47.91,French Republic,Orleans
-1800,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1800,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
 1800,2.29,49.89,French Republic,Amiens
 1800,2.35,48.86,French Republic,Paris
 1800,2.74,50.29,French Republic,Arras
@@ -73,7 +73,7 @@ anno,lon,lat,atteso,etichetta
 1805,1.49,48.44,French Empire,Chartres
 1805,1.87,50.93,French Empire,Calais
 1805,1.9,47.91,French Empire,Orleans
-1805,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1805,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
 1805,2.29,49.89,French Empire,Amiens
 1805,2.35,48.86,French Empire,Paris
 1805,2.74,50.29,French Empire,Arras
@@ -137,7 +137,7 @@ anno,lon,lat,atteso,etichetta
 1810,1.49,48.44,French Empire,Chartres
 1810,1.87,50.93,French Empire,Calais
 1810,1.9,47.91,French Empire,Orleans
-1810,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1810,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
 1810,2.29,49.89,French Empire,Amiens
 1810,2.35,48.86,French Empire,Paris
 1810,2.74,50.29,French Empire,Arras
@@ -201,7 +201,7 @@ anno,lon,lat,atteso,etichetta
 1815,1.49,48.44,France,Chartres
 1815,1.87,50.93,France,Calais
 1815,1.9,47.91,France,Orleans
-1815,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1815,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
 1815,2.29,49.89,France,Amiens
 1815,2.35,48.86,France,Paris
 1815,2.74,50.29,France,Arras
@@ -265,7 +265,7 @@ anno,lon,lat,atteso,etichetta
 1820,1.49,48.44,France,Chartres
 1820,1.87,50.93,France,Calais
 1820,1.9,47.91,France,Orleans
-1820,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1820,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
 1820,2.29,49.89,France,Amiens
 1820,2.35,48.86,France,Paris
 1820,2.74,50.29,France,Arras
@@ -329,7 +329,7 @@ anno,lon,lat,atteso,etichetta
 1825,1.49,48.44,France,Chartres
 1825,1.87,50.93,France,Calais
 1825,1.9,47.91,France,Orleans
-1825,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1825,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
 1825,2.29,49.89,France,Amiens
 1825,2.35,48.86,France,Paris
 1825,2.74,50.29,France,Arras
@@ -393,7 +393,7 @@ anno,lon,lat,atteso,etichetta
 1830,1.49,48.44,France,Chartres
 1830,1.87,50.93,France,Calais
 1830,1.9,47.91,France,Orleans
-1830,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1830,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
 1830,2.29,49.89,France,Amiens
 1830,2.35,48.86,France,Paris
 1830,2.74,50.29,France,Arras
@@ -457,7 +457,7 @@ anno,lon,lat,atteso,etichetta
 1835,1.49,48.44,France,Chartres
 1835,1.87,50.93,France,Calais
 1835,1.9,47.91,France,Orleans
-1835,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1835,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
 1835,2.29,49.89,France,Amiens
 1835,2.35,48.86,France,Paris
 1835,2.74,50.29,France,Arras
@@ -521,7 +521,7 @@ anno,lon,lat,atteso,etichetta
 1840,1.49,48.44,France,Chartres
 1840,1.87,50.93,France,Calais
 1840,1.9,47.91,France,Orleans
-1840,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1840,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
 1840,2.29,49.89,France,Amiens
 1840,2.35,48.86,France,Paris
 1840,2.74,50.29,France,Arras
@@ -585,7 +585,7 @@ anno,lon,lat,atteso,etichetta
 1845,1.49,48.44,France,Chartres
 1845,1.87,50.93,France,Calais
 1845,1.9,47.91,France,Orleans
-1845,1.985,42.465,Not yet researched,Llivia (enclave spagnola)
+1845,1.985,42.465,Kingdom of Spain,Llivia (enclave spagnola)
 1845,2.29,49.89,France,Amiens
 1845,2.35,48.86,France,Paris
 1845,2.74,50.29,France,Arras

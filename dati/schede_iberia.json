@@ -1,0 +1,1072 @@
+{
+ "nota": "Testi in inglese. Blocco 5 = Spagna, Portogallo, Andorra, Gibilterra 1800-2025. Controlli superati e testi verificati il 31/12/2026. Applicare DOPO le schede di Italia, Francia e Benelux.",
+ "lineage": {
+  "Minorca (British occupation)": "Spain",
+  "Kingdom of Spain (Napoleonic)": "Spain",
+  "Spain (French military governments)": "Spain",
+  "Portugal (French occupation)": "Portugal",
+  "United Kingdom of Portugal, Brazil and the Algarves": "Portugal",
+  "Terceira (Liberal regency)": "Portugal"
+ },
+ "schede": [
+  {
+   "id": "es-1800",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1800
+   ],
+   "wiki": "History of Spain (1700–1808)",
+   "periodo": "until 1808 (Bourbon monarchy since 1700)",
+   "prima": "Before: allied with France since the Treaty of San Ildefonso (1796) and at war with Britain, which took Minorca in November 1798.",
+   "cambio": "Change: Olivenza was still Portuguese. Future: Spain took it in the war of May–June 1801 and recovered Minorca in 1802.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ES1700",
+    "WP-MINORCA",
+    "WP-ARANCE"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1805",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1805
+   ],
+   "wiki": "History of Spain (1700–1808)",
+   "periodo": "until 1808 (Bourbon monarchy since 1700)",
+   "prima": "Before: took Olivenza from Portugal by the Treaty of Badajoz (6 June 1801); Minorca came back under the Treaty of Amiens (1802).",
+   "cambio": "Change: the fleet was beaten at Trafalgar in 1805. Future: abdications of Bayonne in May 1808 and war against Napoleon.",
+   "spunta": 2,
+   "fonti": [
+    "WP-OLIVENZA",
+    "WP-MINORCA",
+    "WP-ES1700"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1810",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1810
+   ],
+   "wiki": "Siege of Cádiz",
+   "periodo": "1810 – 1814 (Regency and Cortes of Cádiz)",
+   "prima": "Before: the Central Junta dissolved itself in January 1810 and named a Regency, loyal to the captive Ferdinand VII.",
+   "cambio": "Change: the Cortes opened on 24 September 1810; Cádiz was besieged from February 1810 to August 1812 but never fell. The front is approximate. Future: Ferdinand VII returned in 1814.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ES1808",
+    "OMAN",
+    "CUENCA-1810"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1815",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1815,
+    1820
+   ],
+   "wiki": "History of Spain (1808–1874)",
+   "periodo": "1814 – 1868 (Bourbon monarchy)",
+   "prima": "Before: French rule ended with the Treaty of Valençay (December 1813); Ferdinand VII came back and abolished the constitution in 1814.",
+   "cambio": "Change: the Congress of Vienna (1815) called for the return of Olivenza to Portugal; Spain kept it. The army revolt of January 1820 brought back the constitution. Future: a French army restored the king’s full power in 1823.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ES1808",
+    "WP-NAPSPAIN",
+    "WP-OLIVENZA",
+    "WP-100MILA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1825",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1825,
+    1830
+   ],
+   "wiki": "Hundred Thousand Sons of Saint Louis",
+   "periodo": "1814 – 1868 (Bourbon monarchy)",
+   "prima": "Before: the liberal government of 1820–1823, ended by a French army that crossed the border on 7 April 1823.",
+   "cambio": "Change: 45,000 French soldiers stayed as garrisons and the last left in 1828; Spain was still governed in the name of Ferdinand VII. Future: his death in September 1833 opened the First Carlist War.",
+   "spunta": 2,
+   "fonti": [
+    "WP-100MILA",
+    "WP-CARL1"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1835",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1835
+   ],
+   "wiki": "First Carlist War",
+   "periodo": "1814 – 1868 (Bourbon monarchy)",
+   "prima": "Before: Ferdinand VII died in September 1833 and his brother Carlos disputed the throne of Isabella II.",
+   "cambio": "Change: the Carlists held most of the Basque countryside and inland Navarre, but not Bilbao, San Sebastián, Vitoria and Pamplona; their area is not drawn, for lack of a source for the line. Future: Convention of Vergara, 31 August 1839.",
+   "spunta": 2,
+   "fonti": [
+    "WP-CARL1",
+    "WP-CARL3",
+    "ALBI"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1840",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1840,
+    1845,
+    1850,
+    1855
+   ],
+   "wiki": "History of Spain (1808–1874)",
+   "periodo": "1814 – 1868 (Bourbon monarchy)",
+   "prima": "Before: the First Carlist War ended in the north with the Convention of Vergara (31 August 1839) and elsewhere in July 1840.",
+   "cambio": "Change: the 1845 agreement with Morocco confirmed the limits of Ceuta set in 1782. Future: both Ceuta and Melilla were enlarged by the agreements of 1859–1862.",
+   "spunta": 2,
+   "fonti": [
+    "WP-CARL1",
+    "REMACHA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1860",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1860
+   ],
+   "wiki": "History of Spain (1808–1874)",
+   "periodo": "1814 – 1868 (Bourbon monarchy)",
+   "prima": "Before: Ceuta ended just beyond its isthmus.",
+   "cambio": "Change: after the war with Morocco the treaty of 26 April 1860 enlarged Ceuta, marked out in November 1860. Future: the new limits of Melilla, agreed in 1859, were marked out in June 1862.",
+   "spunta": 2,
+   "fonti": [
+    "REMACHA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1865",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1865
+   ],
+   "wiki": "Treaty of Lisbon (1864)",
+   "periodo": "1814 – 1868 (Bourbon monarchy)",
+   "prima": "Before: the border with Portugal still followed medieval agreements; Melilla was only a fortress until 1862.",
+   "cambio": "Change: the Treaty of Lisbon (29 September 1864) fixed the border from the Minho to the Caia. Future: the Couto Misto was formally absorbed on 23 June 1868.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LISBONA64",
+    "WP-COUTO",
+    "REMACHA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1870",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1870
+   ],
+   "wiki": "History of Spain (1808–1874)",
+   "periodo": "1868 – 1873 (after the Glorious Revolution)",
+   "prima": "Before: Isabella II was overthrown in September 1868; the Couto Misto was absorbed the same year.",
+   "cambio": "Change: the Cortes chose Amadeo of Savoy as king in November 1870. Future: he abdicated in February 1873 and a republic followed, until the end of 1874.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ES1808",
+    "WP-COUTO",
+    "WP-RESTAUR-ES"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1875",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1875
+   ],
+   "wiki": "Restoration (Spain)",
+   "periodo": "1874 – 1931 (Bourbon Restoration)",
+   "prima": "Before: the First Spanish Republic, ended by a military rising on 29 December 1874.",
+   "cambio": "Change: Alfonso XII became king; the Carlists still held much of the Basque provinces and northern Navarre. Future: the Carlist war ended on 28 February 1876.",
+   "spunta": 2,
+   "fonti": [
+    "WP-RESTAUR-ES",
+    "WP-CARL3",
+    "GACETA-1876"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1880",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1880,
+    1885,
+    1890
+   ],
+   "wiki": "Restoration (Spain)",
+   "periodo": "1874 – 1931 (Bourbon Restoration)",
+   "prima": "Before: the Third Carlist War ended on 28 February 1876; a new constitution was adopted on 30 June 1876.",
+   "cambio": "Change: constitutional monarchy under Alfonso XII and his successors. Future: in 1893 Spain and Portugal divided the common land of La Contienda, near Moura.",
+   "spunta": 2,
+   "fonti": [
+    "WP-RESTAUR-ES",
+    "WP-CARL3",
+    "GACETA-1893"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1895",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1895,
+    1900,
+    1905,
+    1910,
+    1915,
+    1920
+   ],
+   "wiki": "Restoration (Spain)",
+   "periodo": "1874 – 1931 (Bourbon Restoration)",
+   "prima": "Before: the agreement of 27 March 1893 divided the 123 km² of La Contienda between Spain and Portugal.",
+   "cambio": "Change: the war with the United States cost Spain its last major overseas colonies in 1898. Future: dictatorship of Primo de Rivera from September 1923.",
+   "spunta": 2,
+   "fonti": [
+    "WP-RESTAUR-ES",
+    "GACETA-1893"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1925",
+   "blocco": 5,
+   "nome": "Kingdom of Spain",
+   "anni": [
+    1925,
+    1930
+   ],
+   "wiki": "Restoration (Spain)",
+   "periodo": "1874 – 1931 (Bourbon Restoration)",
+   "prima": "Before: Miguel Primo de Rivera took power in a coup on 13 September 1923.",
+   "cambio": "Change: he resigned in January 1930. The convention of 29 June 1926 marked out the southern border with Portugal. Future: republic proclaimed on 14 April 1931.",
+   "spunta": 2,
+   "fonti": [
+    "WP-RESTAUR-ES",
+    "WP-2REPES",
+    "WP-CONV1926"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1935",
+   "blocco": 5,
+   "nome": "Second Spanish Republic",
+   "anni": [
+    1935
+   ],
+   "wiki": "Second Spanish Republic",
+   "periodo": "1931 – 1939",
+   "prima": "Before: the monarchy of Alfonso XIII; the republic was proclaimed on 14 April 1931.",
+   "cambio": "Change: constitution of 9 December 1931; home rule for Catalonia in 1932. Future: the army rose on 17 July 1936 and the Civil War ended on 1 April 1939, so its fronts fall between two maps.",
+   "spunta": 2,
+   "fonti": [
+    "WP-2REPES"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1940",
+   "blocco": 5,
+   "nome": "Spain",
+   "anni": [
+    1940,
+    1945,
+    1950,
+    1955,
+    1960,
+    1965,
+    1970
+   ],
+   "wiki": "Francoist Spain",
+   "periodo": "1939 – 1975 (Franco era)",
+   "prima": "Before: the Second Spanish Republic, defeated in the Civil War on 1 April 1939.",
+   "cambio": "Change: Franco was head of state from 1 October 1936; the 1947 succession law declared Spain a kingdom without a king. Future: Franco died on 20 November 1975.",
+   "spunta": 2,
+   "fonti": [
+    "WP-FRANCO"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1975",
+   "blocco": 5,
+   "nome": "Spain",
+   "anni": [
+    1975
+   ],
+   "wiki": "Spanish transition to democracy",
+   "periodo": "1975 – 1978 (transition)",
+   "prima": "Before: Franco died on 20 November 1975.",
+   "cambio": "Change: Juan Carlos I was proclaimed king on 22 November. Future: free elections on 15 June 1977 and a constitution approved by referendum on 6 December 1978.",
+   "spunta": 2,
+   "fonti": [
+    "WP-FRANCO",
+    "WP-TRANSIZ"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "es-1980",
+   "blocco": 5,
+   "nome": "Spain",
+   "anni": [
+    1980,
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "wiki": "Spain",
+   "periodo": "1978 – present (constitutional monarchy)",
+   "prima": "Before: Franco died in November 1975 and Juan Carlos I became king.",
+   "cambio": "Change: the constitution was approved by referendum on 6 December 1978. Portugal does not recognise the border at Olivenza, which Spain has held since 1801.",
+   "spunta": 2,
+   "fonti": [
+    "WP-TRANSIZ",
+    "WP-OLIVENZA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "min-1800",
+   "blocco": 5,
+   "nome": "Minorca (British occupation)",
+   "anni": [
+    1800
+   ],
+   "wiki": "Capture of Minorca (1798)",
+   "periodo": "1798 – 1802",
+   "prima": "Before: Spanish since 1782; British troops landed on 7 November 1798 and took it in just over a week.",
+   "cambio": "Change: run by British governors as a naval base. Future: returned to Spain under the Treaty of Amiens in 1802.",
+   "spunta": 2,
+   "fonti": [
+    "WP-MINORCA",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "nap-1810",
+   "blocco": 5,
+   "nome": "Kingdom of Spain (Napoleonic)",
+   "anni": [
+    1810
+   ],
+   "wiki": "Napoleonic Spain",
+   "periodo": "1808 – 1813",
+   "prima": "Before: the Bourbon kingdom; after the abdications of Bayonne (May 1808) Napoleon gave the crown to his brother Joseph.",
+   "cambio": "Change: in 1810 French troops held most of the interior and Andalusia, but Joseph really governed little beyond New Castile. The front is approximate. Future: he left Spain in June 1813.",
+   "spunta": 2,
+   "fonti": [
+    "WP-NAPSPAIN",
+    "GOB-JOSE",
+    "OMAN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "gov-1810",
+   "blocco": 5,
+   "nome": "Spain (French military governments)",
+   "anni": [
+    1810
+   ],
+   "wiki": "Napoleonic Spain",
+   "periodo": "1810 – 1813",
+   "prima": "Before: nominally part of Joseph Bonaparte’s kingdom.",
+   "cambio": "Change: Napoleon’s decrees of 8 February 1810 (Catalonia, Aragon, Navarre, Biscay) and 29 May 1810 (Burgos, Valladolid) put these provinces under French generals who answered to him, not to Joseph. Future: Catalonia was annexed to France in 1812.",
+   "spunta": 2,
+   "fonti": [
+    "DECR-1810",
+    "DECR-1810B",
+    "OMAN"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "fro-1810",
+   "blocco": 5,
+   "nome": "Portugal (French occupation)",
+   "anni": [
+    1810
+   ],
+   "wiki": "Peninsular War",
+   "periodo": "1810 – 1811",
+   "prima": "Before: Masséna’s army stopped in front of the Lines of Torres Vedras in October 1810.",
+   "cambio": "Change: in mid-November it fell back to Santarém and lived off the land between the Tagus, Leiria and the Zêzere; Almeida had a French garrison. The limits are approximate. Future: Masséna left Portugal in spring 1811.",
+   "spunta": 2,
+   "fonti": [
+    "OMAN",
+    "HOW-MASSENA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1800",
+   "blocco": 5,
+   "nome": "Kingdom of Portugal",
+   "anni": [
+    1800
+   ],
+   "wiki": "Kingdom of Portugal",
+   "periodo": "1139 – 1910",
+   "prima": "Before: the border with Spain, set in 1297, included Olivenza.",
+   "cambio": "Change: a British ally. Future: Spain attacked on 20 May 1801 and Portugal lost Olivenza by the Treaty of Badajoz (6 June 1801).",
+   "spunta": 2,
+   "fonti": [
+    "WP-REGNOPT",
+    "WP-ARANCE",
+    "WP-OLIVENZA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1805",
+   "blocco": 5,
+   "nome": "Kingdom of Portugal",
+   "anni": [
+    1805
+   ],
+   "wiki": "Kingdom of Portugal",
+   "periodo": "1139 – 1910",
+   "prima": "Before: the war of 1801 cost Portugal Olivenza, ceded to Spain by the Treaty of Badajoz (6 June 1801).",
+   "cambio": "Change: no further change of the border. Future: French invasion; the court was in Rio de Janeiro from 1808.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ARANCE",
+    "WP-REGNOPT"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1810",
+   "blocco": 5,
+   "nome": "Kingdom of Portugal",
+   "anni": [
+    1810
+   ],
+   "wiki": "Peninsular War",
+   "periodo": "1139 – 1910",
+   "prima": "Before: the court had been in Rio de Janeiro since 1808.",
+   "cambio": "Change: Masséna’s French army invaded in 1810 and was stopped at the Lines of Torres Vedras; in December it stood at Santarém. Future: it left Portugal in spring 1811.",
+   "spunta": 2,
+   "fonti": [
+    "OMAN",
+    "HOW-MASSENA",
+    "WP-REGNOPT"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1815",
+   "blocco": 5,
+   "nome": "United Kingdom of Portugal, Brazil and the Algarves",
+   "anni": [
+    1815,
+    1820
+   ],
+   "wiki": "United Kingdom of Portugal, Brazil and the Algarves",
+   "periodo": "1815 – 1825",
+   "prima": "Before: the Kingdom of Portugal, whose court had moved to Rio de Janeiro in 1808.",
+   "cambio": "Change: Brazil was raised to a kingdom equal to Portugal on 16 December 1815. Future: John VI returned to Lisbon in July 1821; Brazil declared independence on 7 September 1822.",
+   "spunta": 2,
+   "fonti": [
+    "WP-UKPBA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1825",
+   "blocco": 5,
+   "nome": "Kingdom of Portugal",
+   "anni": [
+    1825
+   ],
+   "wiki": "Kingdom of Portugal",
+   "periodo": "1139 – 1910",
+   "prima": "Before: the United Kingdom of Portugal, Brazil and the Algarves.",
+   "cambio": "Change: Portugal recognised the independence of Brazil by the treaty of 29 August 1825, ratified on 15 November. Future: Miguel took the throne in 1828 and civil war followed.",
+   "spunta": 2,
+   "fonti": [
+    "WP-UKPBA",
+    "WP-LIBERALI"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1830",
+   "blocco": 5,
+   "nome": "Kingdom of Portugal",
+   "anni": [
+    1830
+   ],
+   "wiki": "Liberal Wars",
+   "periodo": "1139 – 1910",
+   "prima": "Before: Miguel took the throne in 1828 from his niece Maria II.",
+   "cambio": "Change: he held the whole country except the island of Terceira. Future: the liberals landed near Porto in July 1832, took Lisbon on 24 July 1833 and won in May 1834.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LIBERALI",
+    "ANGRA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "ter-1830",
+   "blocco": 5,
+   "nome": "Terceira (Liberal regency)",
+   "anni": [
+    1830
+   ],
+   "wiki": "Liberal Wars",
+   "periodo": "1828 – 1832",
+   "prima": "Before: part of Portugal; it stayed loyal to Maria II when Miguel took the throne in 1828.",
+   "cambio": "Change: a regency in the queen’s name sat at Angra from 15 March 1830, on the only land in liberal hands. Future: it took the other Azores in 1831 and sent the expedition to Porto in 1832.",
+   "spunta": 2,
+   "fonti": [
+    "ANGRA",
+    "WP-LADEIRA",
+    "WP-LIBERALI"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1835",
+   "blocco": 5,
+   "nome": "Kingdom of Portugal",
+   "anni": [
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860
+   ],
+   "wiki": "Kingdom of Portugal",
+   "periodo": "1139 – 1910",
+   "prima": "Before: the civil war between Miguel and the liberals ended at Évora Monte on 26 May 1834.",
+   "cambio": "Change: constitutional monarchy under Maria II and her heirs. Future: the Treaty of Lisbon (29 September 1864) redrew the northern and central border with Spain.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LIBERALI",
+    "WP-LISBONA64"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1865",
+   "blocco": 5,
+   "nome": "Kingdom of Portugal",
+   "anni": [
+    1865
+   ],
+   "wiki": "Treaty of Lisbon (1864)",
+   "periodo": "1139 – 1910",
+   "prima": "Before: the border with Spain still followed medieval agreements.",
+   "cambio": "Change: the Treaty of Lisbon (29 September 1864) fixed it from the mouth of the Minho to the Caia; the annexes were approved in November 1866. Future: the Couto Misto went to Spain in 1868.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LISBONA64",
+    "WP-COUTO"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1870",
+   "blocco": 5,
+   "nome": "Kingdom of Portugal",
+   "anni": [
+    1870,
+    1875,
+    1880,
+    1885,
+    1890
+   ],
+   "wiki": "Kingdom of Portugal",
+   "periodo": "1139 – 1910",
+   "prima": "Before: the Treaty of Lisbon (1864) fixed the border with Spain down to the Caia; Olivenza was left out.",
+   "cambio": "Change: south of Olivenza the line was still open, with common land near Moura. Future: that land was divided in 1893.",
+   "spunta": 2,
+   "fonti": [
+    "WP-LISBONA64",
+    "WP-CONFINE",
+    "GACETA-1893"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1895",
+   "blocco": 5,
+   "nome": "Kingdom of Portugal",
+   "anni": [
+    1895,
+    1900,
+    1905
+   ],
+   "wiki": "Kingdom of Portugal",
+   "periodo": "1139 – 1910",
+   "prima": "Before: the agreement of 27 March 1893 divided the common land of Moura, Aroche and Encinasola.",
+   "cambio": "Change: constitutional monarchy, last years. Future: the revolution of 5 October 1910 brought in the republic.",
+   "spunta": 2,
+   "fonti": [
+    "GACETA-1893",
+    "WP-REGNOPT"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1910",
+   "blocco": 5,
+   "nome": "Portugal",
+   "anni": [
+    1910,
+    1915,
+    1920,
+    1925
+   ],
+   "wiki": "First Portuguese Republic",
+   "periodo": "1910 – 1926 (First Republic)",
+   "prima": "Before: the monarchy, overthrown on 5 October 1910.",
+   "cambio": "Change: republican constitution of 21 August 1911. Future: a coup on 28 May 1926 ended the First Republic; a month later a convention marked out the southern border with Spain.",
+   "spunta": 2,
+   "fonti": [
+    "WP-1REPPT",
+    "WP-CONV1926"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1930",
+   "blocco": 5,
+   "nome": "Portugal",
+   "anni": [
+    1930
+   ],
+   "wiki": "Estado Novo (Portugal)",
+   "periodo": "1926 – 1933 (military dictatorship)",
+   "prima": "Before: the First Republic, ended by the coup of 28 May 1926.",
+   "cambio": "Change: the convention of 29 June 1926 fixed the border with Spain south of Olivenza. Future: Salazar became prime minister in 1932 and the Estado Novo began in April 1933.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ESTADONOVO",
+    "WP-CONV1926"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1935",
+   "blocco": 5,
+   "nome": "Portugal",
+   "anni": [
+    1935,
+    1940,
+    1945,
+    1950,
+    1955,
+    1960,
+    1965,
+    1970
+   ],
+   "wiki": "Estado Novo (Portugal)",
+   "periodo": "1933 – 1974 (Estado Novo)",
+   "prima": "Before: the military dictatorship set up by the coup of 28 May 1926.",
+   "cambio": "Change: authoritarian constitution of 1933; Salazar governed until 1968. Neutral in the Second World War. Future: overthrown on 25 April 1974.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ESTADONOVO"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1975",
+   "blocco": 5,
+   "nome": "Portugal",
+   "anni": [
+    1975
+   ],
+   "wiki": "Carnation Revolution",
+   "periodo": "1974 – 1976 (transition)",
+   "prima": "Before: the Estado Novo, overthrown by the Carnation Revolution of 25 April 1974.",
+   "cambio": "Change: the first free election was held on 25 April 1975; Cape Verde, Mozambique, São Tomé and Príncipe and Angola became independent that year. Future: new constitution in 1976.",
+   "spunta": 2,
+   "fonti": [
+    "WP-GAROFANI"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "pt-1980",
+   "blocco": 5,
+   "nome": "Portugal",
+   "anni": [
+    1980,
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "wiki": "Portugal",
+   "periodo": "1976 – present (republic since 1910)",
+   "prima": "Before: the Estado Novo dictatorship, overthrown on 25 April 1974.",
+   "cambio": "Change: democratic constitution of 1976. Portugal still claims Olivenza, held by Spain since 1801, and that stretch of border has never been marked out.",
+   "spunta": 2,
+   "fonti": [
+    "WP-GAROFANI",
+    "WP-OLIVENZA",
+    "WP-CONFINE"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "cm-1800",
+   "blocco": 5,
+   "nome": "Couto Misto",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865
+   ],
+   "wiki": "Couto Misto",
+   "periodo": "until 1868",
+   "prima": "Before: three villages between Galicia and Portugal (Santiago, Rubiás and Meaus) that belonged fully to neither kingdom.",
+   "cambio": "Change: they ran their own affairs. The Treaty of Lisbon of 29 September 1864 assigned the villages to Spain. Future: formal annexation on 23 June 1868.",
+   "spunta": 2,
+   "fonti": [
+    "WP-COUTO",
+    "WP-LISBONA64",
+    "OHM"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "car-1875",
+   "blocco": 5,
+   "nome": "Carlist State (not recognized)",
+   "anni": [
+    1875
+   ],
+   "wiki": "Third Carlist War",
+   "periodo": "1873 – 1876",
+   "prima": "Before: Basque provinces and northern Navarre, where the Carlists rose again from 1872; Estella became their capital.",
+   "cambio": "Change: they still held Biscay and Gipuzkoa except the capitals and nearby land; the line in Navarre and Álava is approximate. Future: Estella fell in February 1876 and the war ended on 28 February.",
+   "spunta": 2,
+   "fonti": [
+    "GACETA-1876",
+    "PARDO",
+    "PERULA",
+    "NARR-MIL",
+    "WP-CARL3"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "and-1800",
+   "blocco": 5,
+   "nome": "Andorra",
+   "anni": [
+    1800,
+    1805,
+    1810
+   ],
+   "wiki": "Andorra",
+   "periodo": "1278 – 1993 (co-principality)",
+   "prima": "Before: shared since 1278 by the count of Foix, whose rights had passed to France, and the bishop of Urgell.",
+   "cambio": "Change: the French side lapsed after the Revolution and was restored by Napoleon. Future: attached to a French department in 1812–1813, again independent in 1814.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ANDORRA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "and-1815",
+   "blocco": 5,
+   "nome": "Andorra",
+   "anni": [
+    1815,
+    1820,
+    1825,
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900,
+    1905,
+    1910,
+    1915,
+    1920,
+    1925,
+    1930,
+    1935,
+    1940,
+    1945,
+    1950,
+    1955,
+    1960,
+    1965,
+    1970,
+    1975,
+    1980,
+    1985,
+    1990
+   ],
+   "wiki": "Andorra",
+   "periodo": "1278 – 1993 (co-principality)",
+   "prima": "Before: attached to a French department under Napoleon in 1812–1813; restored in 1814.",
+   "cambio": "Change: ruled jointly by the French head of state and the bishop of Urgell; France occupied it briefly in 1933. Future: constitution approved in March 1993.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ANDORRA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "and-1995",
+   "blocco": 5,
+   "nome": "Andorra",
+   "anni": [
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "wiki": "Andorra",
+   "periodo": "1993 – present (parliamentary co-principality)",
+   "prima": "Before: shared since 1278 between the bishop of Urgell and a lord to the north, later the French head of state.",
+   "cambio": "Change: the constitution approved in March 1993 made it a parliamentary democracy; the bishop of Urgell and the president of France remain co-princes.",
+   "spunta": 2,
+   "fonti": [
+    "WP-ANDORRA"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "gib-1800",
+   "blocco": 5,
+   "nome": "Gibraltar (United Kingdom)",
+   "anni": [
+    1800,
+    1805,
+    1810,
+    1815,
+    1820,
+    1825
+   ],
+   "wiki": "Gibraltar",
+   "periodo": "1713 – present (British)",
+   "prima": "Before: taken from Spain by an Anglo-Dutch force on 4 August 1704.",
+   "cambio": "Change: ceded to Great Britain by the Treaty of Utrecht in 1713; a fortress and naval base. Future: Crown colony on 25 June 1830.",
+   "spunta": 2,
+   "fonti": [
+    "WP-GIB"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "gib-1830",
+   "blocco": 5,
+   "nome": "Gibraltar (United Kingdom)",
+   "anni": [
+    1830,
+    1835,
+    1840,
+    1845,
+    1850,
+    1855,
+    1860,
+    1865,
+    1870,
+    1875,
+    1880,
+    1885,
+    1890,
+    1895,
+    1900,
+    1905,
+    1910,
+    1915,
+    1920,
+    1925,
+    1930,
+    1935,
+    1940,
+    1945,
+    1950,
+    1955,
+    1960,
+    1965
+   ],
+   "wiki": "Gibraltar",
+   "periodo": "1713 – present (British)",
+   "prima": "Before: ceded to Great Britain by the Treaty of Utrecht in 1713.",
+   "cambio": "Change: Crown colony from 25 June 1830. Future: in the 1967 referendum voters chose to stay British.",
+   "spunta": 2,
+   "fonti": [
+    "WP-GIB"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "gib-1970",
+   "blocco": 5,
+   "nome": "Gibraltar (United Kingdom)",
+   "anni": [
+    1970,
+    1975,
+    1980
+   ],
+   "wiki": "Gibraltar",
+   "periodo": "1713 – present (British)",
+   "prima": "Before: in the 1967 referendum voters chose to stay British; a new constitution followed in 1969.",
+   "cambio": "Change: Spain closed the border completely. Future: it reopened partly in 1982 and fully in 1985.",
+   "spunta": 2,
+   "fonti": [
+    "WP-GIB"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  },
+  {
+   "id": "gib-1985",
+   "blocco": 5,
+   "nome": "Gibraltar (United Kingdom)",
+   "anni": [
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "wiki": "Gibraltar",
+   "periodo": "1713 – present (British)",
+   "prima": "Before: the border closed by Spain after 1969 reopened fully in 1985.",
+   "cambio": "Change: Spain still claims the territory. The United Kingdom and Spain agreed in principle on an open border on 31 December 2020, with a political agreement on 11 June 2025. Future: treaty signed in July 2026.",
+   "spunta": 2,
+   "fonti": [
+    "WP-GIB"
+   ],
+   "testo_verificato": true,
+   "confine_verificato": true
+  }
+ ]
+}

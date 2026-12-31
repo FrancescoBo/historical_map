@@ -52,6 +52,8 @@ In inglese, come il sito. Tre righe: periodo · `Before:` · `Change:` (con `Fut
 | `strumenti/francia.py`, `frammenti_francia.py`, `buchi_francia.py` | costruzione e controlli del blocco Francia |
 | `dati/*_benelux.*` | strati, maschera, area, punti e schede di Belgio, Paesi Bassi e Lussemburgo |
 | `strumenti/benelux.py`, `frammenti_benelux.py`, `buchi_benelux.py` | costruzione e controlli del blocco Benelux |
+| `dati/*_iberia.*` | strati, maschera, area, punti e schede di Spagna, Portogallo, Andorra e Gibilterra |
+| `strumenti/iberia.py`, `frammenti_iberia.py`, `buchi_iberia.py` | costruzione e controlli del blocco Iberia |
 | `strumenti/mappa.py` | legge e riscrive i dati dentro `index.html` |
 | `strumenti/schede.py` | inserisce schede e spunte |
 
@@ -70,6 +72,10 @@ python3 strumenti/mappa.py anelli nuovo.html                                    
 python3 strumenti/schede.py nuovo.html finale.html dati/schede_italia.json 1
 ```
 In `aggiorna`, dentro un file le zone successive sovrascrivono le precedenti. Il mare resta mare. Dal 30/12/2026 `aggiorna` non ridisegna più le celle che la zona nuova tocca soltanto sul bordo: così un blocco già chiuso confinante resta identico.
+
+Dal 31/12/2026 conviene aggiungere `fermo` in fondo ad `aggiorna`: `python3 strumenti/mappa.py aggiorna index.html nuovo.html nuovi/ fermo`. I vecchi confini, per esempio quelli di un blocco chiuso, non vengono riagganciati alla griglia. Senza `fermo` il comando funziona come prima.
+
+Nei territori occupati `KEYS` contiene chi controlla e non lo Stato occupato: altrimenti la pagina può colorarli con il colore sbagliato.
 
 I nomi nuovi devono avere anche `GROUP` e `KEYS` nei dati (e `SUBJECTO`, `CONTESTED` se occupati o dipendenti), altrimenti la pagina non li colora con il loro Stato: vedi la fine di `frammenti_benelux.py`.
 

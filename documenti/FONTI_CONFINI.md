@@ -9,10 +9,13 @@ Registro unico, a partire dal 30/12/2026. Ogni confine nuovo o corretto deve ave
 | Italia | 2 | 1800–1845 | **chiuso il 30/12/2026**: punti 0 errori su 392, fuori maschera 0, bordi non chiusi 0; linee napoleoniche APPROX |
 | Francia, Svizzera, Monaco | unico (3) | 1800–2025 | **chiuso il 30/12/2026**: punti 0 errori (2984; blocco 1: 1035; blocco 2: 392), bordi non chiusi 0, fuori maschera 0, buco più grande 2,8 km²; 147 schede-anno con spunta verde, 0 senza |
 | Belgio, Paesi Bassi, Lussemburgo | unico (4) | 1800–2025 | **chiuso il 31/12/2026**: punti 0 errori (Benelux 5022; Francia 2984; blocco 1: 1035; blocco 2: 392), bordi non chiusi 0, fuori maschera 0, buco più grande 0,3 km²; 132 schede-anno con spunta verde, 0 senza |
+| Spagna, Portogallo, Andorra, Gibilterra | unico (5) | 1800–2025 | **chiuso il 31/12/2026**: punti 0 errori (Iberia 9281; Benelux 5022; Francia 2984; blocco 1: 1035; blocco 2: 392), bordi non chiusi 0, fuori maschera 0, buco più grande 0,3 km²; 204 schede-anno con spunta verde, 0 senza |
 
 Area di lavoro Francia: Francia europea, Svizzera e Monaco di oggi (`dati/maschera_francia.geojson`). I dipartimenti francesi del 1800–1810 in Belgio, Renania e Olanda restano grigi: si faranno con quelle aree.
 
 Area di lavoro Benelux: territorio europeo di Belgio, Paesi Bassi e Lussemburgo, più Elten e il Selfkant (1949–1963) e le strisce sul confine tedesco che la mappa dava allo Stato sbagliato (`dati/maschera_benelux.geojson`). La Germania del 1800–1845 resta grigia.
+
+Area di lavoro Iberia: Spagna, Portogallo, Andorra e Gibilterra, con Baleari, Canarie, Azzorre, Madera, Ceuta e Melilla (`dati/maschera_iberia.geojson`). Escluse le altre colonie e il Marocco, grigio nel 1800–1845. Il confine con la Francia è quello del blocco 3.
 
 Area di lavoro Italia: Italia di oggi più Savoia, Nizza, Briga, Tenda, Moncenisio, Istria, Fiume e Zara.
 
@@ -191,6 +194,60 @@ Costruite con `strumenti/benelux.py` da `dati/strati_benelux.geojson`. Costa e c
 - **APPROX** comuni «altbelgisch» annessi nel 1940 (circa 200 km²): da OHM 2748553, non confrontati comune per comune con CAMERA-BE.
 - Schegge sotto 6–12 km² date allo Stato vicino da `frammenti_benelux.py`.
 
+### Fonti di Spagna, Portogallo, Andorra e Gibilterra
+| ID | fonte | serve per | letta | link |
+|---|---|---|---|---|
+| OHM (relazioni) | 2943761 (Portogallo), 2878364 e 2860981 (Olivenza), 2860344 (Spagna, Ceuta), 2835764 (Couto Misto), 2739874 (Andorra), 2692855 (Gibilterra). Quasi nessuna indica una fonte. Province del 1810: serie 2974xxx, 2855683, 2856453, 2856466, 2803889, fonte dichiarata per la serie 2974xxx: Nomenclátor de Floridablanca. Province dal 1833: 2855691, 2856465, 2974359 | tutti i confini terrestri tranne la Francia | sì | https://overpass-api.openhistoricalmap.org/api/interpreter |
+| WP-ARANCE | en.wikipedia, War of the Oranges | 20/5–6/6/1801 | sì | https://en.wikipedia.org/wiki/War_of_the_Oranges |
+| WP-OLIVENZA | en.wikipedia, Olivenza | 1297, 1801, Congresso di Vienna, rivendicazione | sì | https://en.wikipedia.org/wiki/Olivenza |
+| WP-MINORCA | en.wikipedia, Capture of Minorca (1798) | britannica dal novembre 1798 al 1802 | estratto | https://en.wikipedia.org/wiki/Capture_of_Minorca_(1798) |
+| DECR-1810 | Decreto imperiale dell'8/2/1810 (Gazeta de la Regencia, 2/5/1810; UNAM) | quattro governi militari | estratto | https://www.boe.es/gazeta/dias/1810/05/02/pdfs/GEI-1810-20E.pdf |
+| DECR-1810B | Il sistema napoleonico nello spazio basco (Redalyc); Universidad de Burgos | decreto del 29/5/1810: quinto governo Burgos, Aranda, Soria; sesto Valladolid, Palencia, León, Benavente, Toro, Zamora | estratto | https://www.redalyc.org/pdf/2590/259027580003.pdf |
+| GOB-JOSE | Hispanopedia, Gobierno de José I | autorità effettiva solo in Castiglia la Nuova | estratto | https://es.hispanopedia.com/wiki/Gobierno_de_Jos%C3%A9_I_Bonaparte |
+| OMAN | C. Oman, A History of the Peninsular War, voll. III e IV (Gutenberg 55231, 56812) | posizioni di Masséna, León, Asturie, Aragona, Catalogna, Estremadura a fine 1810 | sì (capitoli su autunno e inverno 1810–11) | https://gutenberg.org/cache/epub/56812/pg56812-images.html |
+| HOW-MASSENA | historyofwar.org, Masséna's invasion of Portugal | settembre 1810–marzo 1811 | estratto | https://www.historyofwar.org/articles/campaign_massena_portugal.html |
+| CUENCA-1810 | CECAL, Don Pedro Villacampa | Cuenca spagnola tra il 1810 e il 1811 | estratto | https://cecalbarracin.org/wp-content/uploads/2009/07/rehalda_10_r_guirao_don_pedro.pdf |
+| WP-NAPSPAIN | en.wikipedia, Napoleonic Spain | 1808–1813 | sì | https://en.wikipedia.org/wiki/Napoleonic_Spain |
+| WP-ES1700 | en.wikipedia, History of Spain (1700–1808) | schede 1800–1805 | sì | https://en.wikipedia.org/wiki/History_of_Spain_(1700%E2%80%931808) |
+| WP-ES1808 | en.wikipedia, History of Spain (1808–1874) | schede 1810–1870 | sì | https://en.wikipedia.org/wiki/History_of_Spain_(1808%E2%80%931874) |
+| WP-100MILA | en.wikipedia, Hundred Thousand Sons of Saint Louis | 7/4/1823; 45.000 uomini fino al 1828 | sì | https://en.wikipedia.org/wiki/Hundred_Thousand_Sons_of_Saint_Louis |
+| WP-UKPBA | en.wikipedia, United Kingdom of Portugal, Brazil and the Algarves | 16/12/1815–15/11/1825 | sì | https://en.wikipedia.org/wiki/United_Kingdom_of_Portugal,_Brazil_and_the_Algarves |
+| WP-LIBERALI | en.wikipedia, Liberal Wars | 1828–26/5/1834 | sì | https://en.wikipedia.org/wiki/Liberal_Wars |
+| ANGRA | Voce Regency of Angra (copia 2023); archontology.org | reggenza a Terceira dal 15/3/1830 | estratto | https://archontology.org/nations/portugal/port009/01_usurpation.php |
+| WP-LADEIRA | en.wikipedia, Battle of Ladeira da Velha | altre Azzorre prese nel 1831 | estratto | https://en.wikipedia.org/wiki/Battle_of_Ladeira_da_Velha |
+| WP-CARL1 | en.wikipedia, First Carlist War | 29/9/1833–6/7/1840; Vergara 31/8/1839 | sì (prima parte) | https://en.wikipedia.org/wiki/First_Carlist_War |
+| ALBI | J. Albi, Revista de Historia Militar, extra II 2022 | 1835: linee fortificate di Córdova, senza tracciato | sì (prima parte) | https://publicaciones.defensa.gob.es/media/downloadable/files/links/r/h/rhm_extra_ii_2022_.pdf |
+| WP-CARL3 | en.wikipedia, Third Carlist War | 1872–28/2/1876 | sì | https://en.wikipedia.org/wiki/Third_Carlist_War |
+| GACETA-1876 | Gaceta de Madrid, 20/4/1876, rapporto del generale Quesada | Biscaglia e Guipúzcoa tutte carliste salvo i capoluoghi e dintorni; Álava la meno dominata | sì (prima parte) | https://boe.es/gazeta/dias/1876/04/20/pdfs/GMD-1876-111.pdf |
+| PARDO | J. Pardo San Gil, Oarso 1992 | linea in Guipúzcoa, ferma dal settembre 1875 | sì | https://static.errenteria.eus/web/eu/herria/artxiboa/Oarso/oarso1992/026_027-guerra.pdf |
+| PERULA | Dialnet 9592501, sul generale Pérula | Navarra: Alzuza, Huarte, San Cristóbal, Lumbier, Oteiza, Estella | sì | https://dialnet.unirioja.es/descarga/articulo/9592501.pdf |
+| NARR-MIL | arrecaballo.es, quarto trimestre 1875 (dalla Narración militar) | Álava e Navarra | sì | https://arrecaballo.es/guerras-carlistas/tercera-guerra-carlista-en-1875-y-final/operaciones-en-el-norte-en-el-cuarto-trimestre-de-1875/ |
+| WP-COUTO | en.wikipedia, Couto Misto | 29/9/1864; annessione 23/6/1868 | sì | https://en.wikipedia.org/wiki/Couto_Misto |
+| WP-LISBONA64 | en.wikipedia, Treaty of Lisbon (1864) | dal Minho al Caia; annessi 4/11/1866 | sì | https://en.wikipedia.org/wiki/Treaty_of_Lisbon_(1864) |
+| WP-CONFINE | en.wikipedia, Portugal–Spain border | termini 802–899 mai posti | sì | https://en.wikipedia.org/wiki/Portugal%E2%80%93Spain_border |
+| WP-CONV1926 | en.wikipedia, Convention of Limits (1926) | 29/6/1926, dal Cuncos alla foce del Guadiana | sì | https://en.wikipedia.org/wiki/Convention_of_Limits_(1926) |
+| GACETA-1893 | Gaceta de Madrid, 14/6/1893 | La Contienda, 123 km², divisa il 27/3/1893 | estratto | https://www.boe.es/gazeta/dias/1893/06/14/pdfs/GMD-1893-165.pdf |
+| REMACHA | J. R. Remacha, Las fronteras de Ceuta y Melilla | 1782, 1845, 24/8/1859, 26/4/1860, 17/11/1860, giugno 1862 | estratto | https://dadun.unav.edu/bitstream/10171/19948/1/ADI_X_1994_07.pdf |
+| WP-RESTAUR-ES | en.wikipedia, Restoration (Spain) | 1874–1931 | sì | https://en.wikipedia.org/wiki/Restoration_(Spain) |
+| WP-2REPES | en.wikipedia, Second Spanish Republic | 14/4/1931–1/4/1939 | sì | https://en.wikipedia.org/wiki/Second_Spanish_Republic |
+| WP-FRANCO | en.wikipedia, Francoist Spain | 1936–1975 | sì (prima parte) | https://en.wikipedia.org/wiki/Francoist_Spain |
+| WP-TRANSIZ | en.wikipedia, Spanish transition to democracy | 1975–1978 | sì | https://en.wikipedia.org/wiki/Spanish_transition_to_democracy |
+| WP-REGNOPT | en.wikipedia, Kingdom of Portugal | 1139–5/10/1910 | sì | https://en.wikipedia.org/wiki/Kingdom_of_Portugal |
+| WP-1REPPT | en.wikipedia, First Portuguese Republic | 1910–1926 | sì | https://en.wikipedia.org/wiki/First_Portuguese_Republic |
+| WP-ESTADONOVO | en.wikipedia, Estado Novo (Portugal) | 1926–1974 | sì (prima parte) | https://en.wikipedia.org/wiki/Estado_Novo_(Portugal) |
+| WP-GAROFANI | en.wikipedia, Carnation Revolution | 1974–1976 | sì | https://en.wikipedia.org/wiki/Carnation_Revolution |
+| WP-ANDORRA | en.wikipedia, History of Andorra | 1278, 1812–1814, 1993 | sì | https://en.wikipedia.org/wiki/History_of_Andorra |
+| WP-GIB | en.wikipedia, Gibraltar | 1704, 1713, 1830, 1967–1985, 2020–2026 | sì (prima parte) | https://en.wikipedia.org/wiki/Gibraltar |
+
+### Geometrie di Spagna, Portogallo, Andorra e Gibilterra
+Costruite con `strumenti/iberia.py` da `dati/strati_iberia.geojson`. Coste e confine con la Francia: quelli già nella mappa.
+- Confine Spagna–Portogallo: OHM in tutti gli anni. La linea vecchia metteva nello Stato sbagliato dieci località (vedi sezione 4). Portogallo continentale 88.770 km² (prima 87.903).
+- Olivenza e Táliga, 462 km²: portoghesi solo nel 1800. Couto Misto 23,2 km²: a sé fino al 1865.
+- **APPROX** 1810, zone francesi: province OHM del 1810 più linee a mano (Asturie, Bierzo e Sanabria, Huelva occidentale, Cadice, Campo di Gibilterra, Catalogna, Portogallo, Almeida, Tortosa). Dove le fonti non dicono chi controlla, la zona resta alla Reggenza. Controllo francese fuori dalle città spesso solo nominale.
+- **APPROX** 1875, zona carlista (circa 7.700 km²): province OHM, linea in Guipúzcoa da PARDO, linea a mano in Navarra e Álava. I tratti incerti (Aoiz, Salazar, Salvatierra, Campezo, Los Arcos) restano al governo.
+- **APPROX** Ceuta fino al 1855: tagliata a 5,345° O, poco oltre l'istmo. Melilla fino al 1860: segno simbolico di 2 km², la fortezza era molto più piccola.
+- Andorra: lato spagnolo da OHM, lato francese quello della mappa. Gibilterra: 5,2 km² (prima 2,7); il resto dei 6,8 km² è mare nella costa della mappa, in parte terreno riempito.
+
 ### Geometrie APPROX (blocco 1)
 Costruite con `strumenti/costruisci_I1.py`; i file applicati sono in `nuovi/`.
 - **APPROX** Benevento (circa 151 km²): comuni di oggi di Benevento, San Leucio del Sannio e Sant'Angelo a Cupolo.
@@ -282,6 +339,15 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 | 1944–1945 | gli stessi | Germania → Belgio | WP-EUPEN | 1945 |
 | 23/4/1949; 1/8/1963 | Elten, Selfkant | Germania → Paesi Bassi → Germania | WP-ANNESSI | 1950; 1965 |
 
+| novembre 1798; 1802 | Minorca | Spagna → Regno Unito → Spagna | WP-MINORCA | 1800, 1805 |
+| 6/6/1801 | Olivenza | Portogallo → Spagna | WP-ARANCE | 1805 |
+| 8/2 e 29/5/1810 | Catalogna, Aragona, Navarra, Biscaglia; Burgos, Valladolid | Giuseppe Bonaparte → governi militari francesi | DECR-1810, DECR-1810B | 1810 |
+| 16/12/1815; 15/11/1825 | Portogallo | → Regno Unito con il Brasile → di nuovo regno | WP-UKPBA | 1815, 1825 |
+| 15/3/1830–1832 | Terceira | reggenza liberale contro Michele | ANGRA | 1830 |
+| 26/4 e 17/11/1860; giugno 1862 | Ceuta; Melilla | ampliamento | REMACHA | 1860, 1865 |
+| 23/6/1868 | Couto Misto | → Spagna | WP-COUTO | 1870 |
+| 1873–28/2/1876 | Paesi Baschi, Navarra | zona carlista | GACETA-1876, PARDO | 1875 |
+
 ## 4. Errori corretti
 | anni | errore | correzione | fonte |
 |---|---|---|---|
@@ -316,6 +382,12 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 | 1940 | annessi alla Germania solo i cantoni del 1920 | anche Welkenraedt, Montzen, Beho e altri | CAMERA-BE, OHM |
 | 1950–1960 | Elten e Selfkant tedeschi | Paesi Bassi | WP-ANNESSI |
 | 1850–1945 | tre Stati senza scheda | schede nuove | — |
+
+- Iberia, 1850–2025: Miranda do Douro, Vilar Formoso, Barrancos, Juromenha, Caia e Tourém erano spagnole; Salvaterra de Miño, Arbo, Goián e Feces de Abaixo portoghesi. Corretto con OHM. Farga de Moles era andorrana.
+- Iberia: Couto Misto già spagnolo nel 1850; Gibilterra di 2,7 km²; Ceuta di 41 km² (ora 31,5, contro 19 reali) e già ampliata nel 1850.
+- Trenta nomi dei blocchi Italia e Francia senza gruppo di colore: aggiunti `GROUP` e `KEYS` in `frammenti_iberia.py`, nessuna linea toccata.
+- `punti_francia.csv`: Llívia nel 1800–1845 era attesa «Not yet researched»; ora «Kingdom of Spain» (10 righe).
+- `mappa.py aggiorna` spostava di una maglia qualche vertice dei confini da non toccare: ora c'è l'opzione `fermo`.
 
 ## 5. Aperto
 - 1915: parti di Ampezzo e del Friuli austriaco occupate dall'Italia dal maggio 1915. Ora sono segnate austriache.
@@ -357,7 +429,18 @@ sardegna-1860, parma-1850, modena-1850, toscana-1850, papato-1860, duesicilie, i
 - Piccole annessioni belghe del 1949 (Losheim, Bildchen) e Kammerwald (547 ettari, Lussemburgo, 1949–1959): non disegnate, manca la geometria. Duivelsberg (3 km²) e Suderwick sotto soglia.
 - 1920: gli ultimi ritocchi del confine presso Monschau sono successivi al 31/12/1920; la linea usata è unica per 1920–1935.
 - 1800–1825: i possedimenti olandesi fuori d'Europa hanno ancora il nome «Netherlands» e nessuna scheda.
-- Colori: trenta nomi dei blocchi Italia e Francia (es. French Empire, Swiss Confederation, Alsace (French occupation)) non hanno il gruppo di colore nei dati. Non cambia i confini; da sistemare a parte.
 - Germania: quando si farà, il confine con Belgio, Paesi Bassi e Lussemburgo è già quello di OHM e non va rifatto.
 - 1815–1845: la striscia di Eupen (prussiana) è colorata mentre il resto della Germania è grigio: si sistema con la Germania.
 - Scheda «Belgium (German military administration)» 1940: il periodo 1940–1944 non dice che dal 18/7/1944 l'amministrazione divenne civile.
+- Confine franco-spagnolo: otto punti dei Pirenei, circa 1,5 km² in tutto, cambiano di al massimo una maglia, perché lì la vecchia linea incrociava sé stessa. Nessuna località cambia Stato.
+- Confine franco-spagnolo (blocco chiuso, non toccato): Luzaide/Valcarlos risulta francese e Pas de la Casa (Andorra) francese. Da correggere se si riapre quel confine.
+- 1835: zona carlista non disegnata, nessuna fonte letta dà la linea. Possibile fonte: Bullón de Mendoza (1992), non consultato.
+- 1875: Guetaria, governativa e isolata, sotto soglia. Balmaseda carlista fino a gennaio 1876.
+- 1825: guarnigioni francesi considerate presenza militare, non amministrazione (interpretazione): nessuna zona disegnata.
+- 1810: Morella (presidio francese) e l'assedio di Astorga non disegnati. Nel 1810 non sono controllati dodici punti di confine o di Huelva, per mancanza di fonti.
+- La Contienda di Moura (123 km², indivisa fino al 1893): manca la geometria, usata la linea di oggi. Stesso limite per i villaggi promiscui del 1864 (Soutelinho, Cambedo, Lama de Arcos).
+- Le linee OHM del confine Spagna–Portogallo non dichiarano la fonte: controllate solo con le località.
+- Andorra: 449 km² contro 468, per il lato francese. Su History of Andorra la restaurazione napoleonica è del 1809, altrove del 1806: la scheda non dà l'anno.
+- Ceuta 31,5 e Melilla 19,6 km² contro 19 e 12,3: la costa della mappa è semplificata. Fino al 1845 il Marocco è grigio. Isole Chafarinas spagnole solo dal 1850 (occupate nel 1848).
+- La pagina allarga i colori fino alla costa Natural Earth: a forte ingrandimento, vicino a Bilbao, Irún (1875) e Ceuta, può comparire una striscia del colore vicino. I dati sono giusti.
+- 1940–1975: il nome resta «Spain», com'era nella mappa, e non «Spanish State».

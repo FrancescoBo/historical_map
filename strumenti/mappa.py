@@ -7,7 +7,7 @@ Formato: riga `const PK_B64="..."` = base64(gzip(JSON {g, arcs, L, R, props, yea
 Uso da riga di comando:
   python3 mappa.py info      index.html
   python3 mappa.py estrai    index.html CARTELLA [anno ...]       -> CARTELLA/<anno>.geojson
-  python3 mappa.py aggiorna  index.html nuovo.html CARTELLA_NUOVI -> applica CARTELLA_NUOVI/<anno>.geojson
+  python3 mappa.py aggiorna  index.html nuovo.html CARTELLA_NUOVI -> applica CARTELLA_NUOVI/<anno>.geojson ('fermo' in fondo: i vecchi confini non si spostano di una maglia)
   python3 mappa.py confronta vecchio.html nuovo.html maschera.geojson -> confini identici fuori maschera, tutti gli anni
   python3 mappa.py anelli    index.html                           -> bordi non chiusi: deve dare 0 (SEMPRE dopo aggiorna)
   python3 mappa.py punti     index.html punti.csv                 -> punti.csv: anno,lon,lat,atteso,etichetta
@@ -94,10 +94,11 @@ def _areali(g):
     if g.geom_type in ('Polygon', 'MultiPolygon'): return g
     return unary_union([x for x in getattr(g, 'geoms', []) if x.geom_type in ('Polygon', 'MultiPolygon')])
 def _coperta(g, x): return x.area > (.5*g.area if g.area > 60 else 0) or not x.buffer(-.75).is_empty
-def aggiorna(D, nuovi):
-    """nuovi: {anno: [(NAME, geom in gradi)]}. Spezza le celle toccate e riassegna la tabella; il mare resta mare."""
+def aggiorna(D, nuovi, fermo=False):
+    """nuovi: {anno: [(NAME, geom in gradi)]}. Spezza le celle toccate e riassegna la tabella; il mare resta mare.
+    fermo=True: i vertici dei vecchi confini restano identici (con False l'aggancio alla griglia puo' spostarne qualcuno di una maglia)"""
     k = 1/D['g']
-    N = {y: [(n, _areali(set_precision(_areali(scale(g, k, k, origin=(0, 0))), 1))) for n, g in v] for y, v in nuovi.items()}
+    N = {y: [(n, _areali(set_precision(_areali(scale(g, k, k, origin=(0, 0))), 1, mode='pointwise' if fermo else 'valid_output'))) for n, g in v] for y, v in nuovi.items()}
     tutte = unary_union([g for v in N.values() for _, g in v]); x0, y0, x1, y1 = tutte.bounds
     qui = set()
     for a, l, r in zip(D['arcs'], D['L'], D['R']):
@@ -112,18 +113,18 @@ def aggiorna(D, nuovi):
     linee = [LineString(punti(D['arcs'][i])) for i in vecchie]
     for v in N.values():
         for _, g in v:
-            b = g.boundary.intersection(dom)
+            b = g.boundary if fermo else g.boundary.intersection(dom)
             linee += [x for x in getattr(b, 'geoms', [b]) if x.length > 0]
-    rete = shapely.line_merge(shapely.unary_union(np.array(linee, dtype=object), grid_size=1))
+    rete = shapely.line_merge(shapely.unary_union(np.array(linee, dtype=object)) if fermo else shapely.unary_union(np.array(linee, dtype=object), grid_size=1))
     # i nodi condivisi con gli archi non toccati devono restare estremi di arco, altrimenti gli anelli esterni si spezzano
     nodi = set()
     for i in tieni: o = punti(D['arcs'][i]); nodi |= {o[0], o[-1]}
     archi = []
     for x in getattr(rete, 'geoms', [rete]):
-        o = [(int(round(u)), int(round(v))) for u, v in x.coords]; s = 0
+        o = [(int(round(u)), int(round(v))) for u, v in x.coords]; s = 0; w = list(x.coords) if fermo else o   # w: coordinate usate per i poligoni e i lati
         for i in range(1, len(o)):
             if i == len(o)-1 or o[i] in nodi:
-                if o[s:i+1] and len(set(o[s:i+1])) > 1: archi.append(LineString(o[s:i+1]))
+                if o[s:i+1] and len(set(w[s:i+1])) > 1: archi.append(LineString(w[s:i+1]))
                 s = i
     pol = _poli(archi); ids = list(C); T = STRtree([C[c] for c in ids])
     nuove, padre = [], []
@@ -161,13 +162,21 @@ def aggiorna(D, nuovi):
                 if To.geometries[j].distance(pt) < 1.5: return ide[j]
         return -1
     for a in archi:
-        o = [(int(round(x)), int(round(y))) for x, y in a.coords]
+        o = list(a.coords) if fermo else [(int(round(x)), int(round(y))) for x, y in a.coords]
         s = max(range(len(o)-1), key=lambda i: (o[i+1][0]-o[i][0])**2+(o[i+1][1]-o[i][1])**2)
         (ax, ay), (bx, by) = o[s], o[s+1]; dx, dy = bx-ax, by-ay; ll = (dx*dx+dy*dy)**.5
         if not ll: continue
         mx, my = (ax+bx)/2, (ay+by)/2; e = 1e-3
         l, r = chi(Point(mx-dy/ll*e, my+dx/ll*e)), chi(Point(mx+dy/ll*e, my-dx/ll*e))
-        if l != r: A.append(delta(o)); L.append(l); R.append(r)
+        o = delta(o)
+        if l != r and len(o) > 2: A.append(o); L.append(l); R.append(r)
+    if fermo:                                  # nodi superflui a meta' di un vecchio segmento: si torna al segmento originale
+        VS = {(q, r) for i in vecchie for o in [punti(D['arcs'][i])] for a, b in zip(o, o[1:]) for q, r in ((a, b), (b, a))}; VV = {q for q, _ in VS}
+        for k in range(len(tieni), len(A)):
+            o = punti(A[k]); i = 0; n = [o[0]]
+            while i < len(o)-1:
+                j = next((j for j in (4, 3, 2) if i+j < len(o) and (o[i], o[i+j]) in VS and not VV & set(o[i+1:i+j])), 1); i += j; n.append(o[i])
+            A[k] = delta(n)
     D['arcs'], D['L'], D['R'] = A, L, R
     return compatta(D)
 def compatta(D):
@@ -269,7 +278,7 @@ if __name__ == '__main__':
         h, D = leggi(a[0]); N = {}
         for f in sorted(os.listdir(a[2])):
             if f.endswith('.geojson'): N[int(f[:4])] = [(x['properties']['NAME'], shape(x['geometry'])) for x in json.load(open(f'{a[2]}/{f}'))['features']]
-        scrivi(h, aggiorna(D, N), a[1]); print('scritto', a[1], 'anni', sorted(N))
+        scrivi(h, aggiorna(D, N, 'fermo' in a[3:]), a[1]); print('scritto', a[1], 'anni', sorted(N))
     elif cmd == 'confronta':
         _, D0 = leggi(a[0]); _, D1 = leggi(a[1]); m = json.load(open(a[2])); fs = m.get('features', [m])
         r, n = confronta(D0, D1, unary_union([shape(f.get('geometry', f)) for f in fs]))
